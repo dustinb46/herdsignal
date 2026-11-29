@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-29",
+  "intro": "A holiday-shortened week left the spot market almost where it started, with no CME sales after Wednesday and most USDA price ranges unchanged. The movement was all in the forward book: 2027 whey contracts being torn up, powder expected looser by January, a trimmed export forecast for next year, and a European farm price that has stopped falling.",
+  "items": [
+    {
+      "section": "Markets",
+      "headline": "Plants have canceled part of their 2027 dry whey contracts over whey stream worries",
+      "body": "USDA's Western dry whey report for the week ending November 27 says dry whey availability tightened further because facilities in other regions reportedly canceled portions of their 2027 contract commitments, citing concerns about having enough whey stream. Some end users have accelerated purchasing to find replacement coverage. The same report says additional whey drying capacity could come online as early as February 2027, and that softening whey protein concentrate prices may push processors to shift dryer capacity back toward dry whey.",
+      "why": "Dry whey sets the other solids price in your milk check, and a market where next year's contracts are being canceled in one direction while new drying capacity and reallocated dryers arrive in the other can reprice that line inside a single quarter.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1046.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Milk price",
+      "headline": "Eastern powder availability is described as very limited, and the price fell anyway",
+      "body": "Low and medium heat nonfat dry milk prices decreased across both the price range and the mostly series in the East and Central regions this week, leaving the range at $1.9800 to $2.1500 per pound. USDA describes Central supplies as tight and Eastern availability as very limited, with regional production also limited, and attributes the decline to more Western product being offered at slightly lower prices. High heat prices held unchanged on limited trading, with production running mostly under contract.",
+      "why": "Powder drives Class IV and the advanced pricing factors behind Class I, so a price that falls while your own region has almost nothing to sell is a reminder that Western supply, not your local plant's inventory, is setting that part of your check.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1049.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Trade",
+      "headline": "USDA cut next year's dairy export value and raised the import side",
+      "body": "The quarterly trade outlook released November 24 puts fiscal 2027 dairy exports at $10.7 billion, $100 million below the August forecast, and raises fiscal 2027 dairy imports by $100 million to $5.7 billion. Forecast cheese imports were trimmed to $1.8 billion. Total agricultural exports in the same revision were raised $2.0 billion to $188.5 billion, so dairy was one of the few lines moving the other way.",
+      "why": "A $5.0 billion net dairy trade position that is narrowing on both ends at once means export demand is carrying less of the clearing burden for 2027 production than the August numbers assumed, and that burden falls back on domestic cheese and powder.",
+      "url": "https://www.ers.usda.gov/media/30437/aes-138.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Global supply",
+      "headline": "Europe's farm milk price turned up in September, and member states say October again",
+      "body": "The EU average farmgate price rose 3.8% from August to 44.55 cents per kilogram in September, still 16.6% below September 2025 and 6.5% under the five year average. Member state estimates point to a further 1.3% rise in October, to 45.12 cents. EU cow's milk collection fell 0.9% in September against a year earlier, with Germany down 4.3%, though January through September deliveries are still 2.6% above last year.",
+      "why": "Europe's farm price is the floor under every export order you compete for, and a price that has stopped falling while collections turn negative shrinks the discount EU sellers can offer on powder and cheese into the same Asian and Middle Eastern accounts US plants are chasing.",
+      "url": "https://agriculture.ec.europa.eu/document/download/a8ba30c6-253c-4a73-bb42-5c057cbddc3e_en?filename=milk-market-situation-factsheet_en.pdf",
+      "source_name": "the European Commission"
+    },
+    {
+      "section": "Processing",
+      "headline": "Export grade butter is tighter than the domestic grade in the Central region",
+      "body": "USDA's Central butter report says export demand for 82 percent butterfat butter remains strong and that contacts report those inventories are tighter than 80 percent butterfat stocks. The same report says Central facilities keep putting more bulk butter into microfixing because the pricing is favorable, while lighter churn schedules through the holiday week left excess cream and pushed multiples lower.",
+      "why": "Two separate butterfat markets, export grade and reprocessing, are bidding for the same cream even in a week when churns slowed, which supports the butterfat in your tank at a point in the year when seasonal cream usually goes begging.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1089.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Herd management",
+      "headline": "A ten year cooling study puts the break even at 0.09 kilograms of milk for sprinklers",
+      "body": "A study of 1,245,602 test day records from 77,245 cows on 186 farms, published November 26, found milk yield fell 0.29% for each unit of three day mean temperature humidity index above 70 (95% interval 0.12% to 0.52%), with no measurable effect below that threshold. Working from Taiwanese herd improvement records for 2014 through 2024, the authors calculated what each cooling investment must return to pay for itself: 0.09 kilograms of milk per cow per operating day for sprinklers added to existing fans, 0.60 for new fans, and 0.69 for fans and sprinklers together.",
+      "why": "Those break even numbers are small enough that the question stops being whether cooling pays and becomes which piece to add first, and the paper's own finding that adding thermal variables moved prediction error only from 5.221 to 5.219 kilograms says cow traits, management, and calving pattern still explain far more of your bulk tank than the weather does.",
+      "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2026.1995122/full",
+      "source_name": "Frontiers in Sustainable Food Systems"
+    },
+    {
+      "section": "Processing",
+      "headline": "Mozzarella is short in the Central region while blocks get bought ahead",
+      "body": "Central cheese manufacturers report tight mozzarella supplies against strong demand, which USDA attributes to scheduled downtime at a regional production facility. Inventories of 40-pound blocks have declined as buyers increase purchases ahead of the December holidays, barrel demand stays strong, and milk in the southern part of the region remains tight and continues to fall short of expectations.",
+      "why": "A single plant's downtime is tightening the largest cheese variety by volume at the same moment block inventories are drawing down, which is the kind of setup that puts a floor under Class III before any demand signal shows up in the sales data.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1083.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Demand",
+      "headline": "Northeast retailers nearly doubled cheese ad placements while regional sales trail last year",
+      "body": "In the Northeast, 6 to 8 ounce conventional shredded cheese was advertised in 4,310 stores last week against 2,246 a year earlier, at a weighted average advertised price of $2.82 compared with $2.37. USDA's Eastern cheese report for the same week says regional cheese demand is only moderate, sales are behind a year earlier, and contacts report no exports, with excess milk moving to balancing plants for powder.",
+      "why": "Retail is promoting far more cheese at a higher shelf price than last year while the plants behind it sell less and ship nothing abroad, which means the gain from this holiday pull is being captured downstream and your milk is being balanced into powder instead.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1084.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Inputs",
+      "headline": "El Nino is still strengthening, and the odds of a record event sit near 60%",
+      "body": "NOAA's November 23 ENSO update puts the latest weekly Nino 3.4 sea surface temperature departure at 2.4 degrees Celsius and Nino 1+2 at 4.9 degrees, with the alert status at El Nino Advisory and a strong to very strong event rated better than a 79% chance through January to March 2027. The agency puts the chance of a three month index reading of 2.5 degrees or more, which would exceed every El Nino back to 1950, at about 60% for the October to December and November to January periods.",
+      "why": "An event this size is the single biggest variable behind next spring's hay crop, Southern Hemisphere milk flows, and the northern tier drought that has already widened across six Midwest dairy states, so forage and feed decisions made in December are being made against an unusually wide weather distribution.",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
+      "source_name": "NOAA's Climate Prediction Center"
+    }
+  ]
+}
