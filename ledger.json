@@ -1858,5 +1858,59 @@
     "headline": "The whey price that pays your other solids has moved 2.4 cents in five weeks",
     "url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
     "topic": "milk check"
+  },
+  {
+    "date": "2026-11-29",
+    "headline": "Plants have canceled part of their 2027 dry whey contracts over whey stream worries",
+    "url": "https://www.ams.usda.gov/mnreports/ams_1046.pdf",
+    "topic": "markets"
+  },
+  {
+    "date": "2026-11-29",
+    "headline": "Eastern powder availability is described as very limited, and the price fell anyway",
+    "url": "https://www.ams.usda.gov/mnreports/ams_1049.pdf",
+    "topic": "milk price"
+  },
+  {
+    "date": "2026-11-29",
+    "headline": "USDA cut next year's dairy export value and raised the import side",
+    "url": "https://www.ers.usda.gov/media/30437/aes-138.pdf",
+    "topic": "trade"
+  },
+  {
+    "date": "2026-11-29",
+    "headline": "Europe's farm milk price turned up in September, and member states say October again",
+    "url": "https://agriculture.ec.europa.eu/document/download/a8ba30c6-253c-4a73-bb42-5c057cbddc3e_en?filename=milk-market-situation-factsheet_en.pdf",
+    "topic": "global supply"
+  },
+  {
+    "date": "2026-11-29",
+    "headline": "Export grade butter is tighter than the domestic grade in the Central region",
+    "url": "https://www.ams.usda.gov/mnreports/ams_1089.pdf",
+    "topic": "processing"
+  },
+  {
+    "date": "2026-11-29",
+    "headline": "A ten year cooling study puts the break even at 0.09 kilograms of milk for sprinklers",
+    "url": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2026.1995122/full",
+    "topic": "herd management"
+  },
+  {
+    "date": "2026-11-29",
+    "headline": "Mozzarella is short in the Central region while blocks get bought ahead",
+    "url": "https://www.ams.usda.gov/mnreports/ams_1083.pdf",
+    "topic": "processing"
+  },
+  {
+    "date": "2026-11-29",
+    "headline": "Northeast retailers nearly doubled cheese ad placements while regional sales trail last year",
+    "url": "https://www.ams.usda.gov/mnreports/ams_1084.pdf",
+    "topic": "demand"
+  },
+  {
+    "date": "2026-11-29",
+    "headline": "El Nino is still strengthening, and the odds of a record event sit near 60%",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
+    "topic": "inputs"
   }
 ]
