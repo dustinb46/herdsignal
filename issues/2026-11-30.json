@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-30",
+  "intro": "Two federal proposals published over the holiday weekend change what a farm can do on its own ground, one on mortality disposal in Virginia and one on field work in Oregon and Washington, and Texas added four more screwworm quarantine orders on Saturday. The physical market split along the same line it has all month: the churn stream is long and cheap while every other dry product, from whole milk powder to lactose, is contracted up and snug.",
+  "items": [
+    {
+      "section": "Animal health",
+      "headline": "Four more screwworm quarantine orders dated Saturday, and one of the detections was a dog",
+      "body": "The Texas Animal Health Commission issued four Executive Director Orders on November 28 after new New World screwworm detections: three bovines in Webb County, which modified infested zones 38, 43 and 46 and extended zone 46 into Jim Hogg County, and a canine in Duval County, which pushed zone 34 to its fourth modification. Parts of 45 Texas counties are now under movement restrictions.",
+      "why": "Any warm blooded animal leaving one of these zones needs an inspection and a treatment certificate from a commission representative or a certified inspector before it moves, and that now includes the farm dog, the bull you were going to haul, and the cull cow on the trailer. Three separate Webb County zones taking new detections on the same day says the fly is established there, not passing through.",
+      "url": "https://www.tahc.texas.gov/emergency/nws.html",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Policy",
+      "headline": "A songbird rule published today pulls the farming exemption back to the Willamette Valley, and Washington loses it",
+      "body": "Fish and Wildlife proposed listing the streaked horned lark as threatened with a section 4(d) rule whose exception for common farming practices applies only to non-Federal land in the Willamette Valley of Oregon. A 2025 federal court order found the 2022 expansion of that exception to the subspecies' whole range in Oregon and Washington arbitrary and capricious, and the agency says the best available information shows the larks occupy agricultural land only in the Willamette Valley. Comments close January 29, 2027, under docket FWS-R1-ES-2026-3862.",
+      "why": "Inside the Willamette Valley the listed practices stay covered, and they are the ordinary ones: planting, harvesting, mowing, tilling, discing, burning, herbicide application, grazing at established levels, and maintaining irrigation and drainage. Outside it, including Washington ground that was covered since 2022, the same field work no longer has a blanket exception from the take prohibition, so forage and silage acres in those areas are the ones to comment on.",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24304/endangered-and-threatened-wildlife-and-plants-threatened-species-status-for-streaked-horned-lark",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Herd management",
+      "headline": "Cows that went chronic subclinical gave up 3.76 kilograms a day and were four times likelier to leave",
+      "body": "A risk-set case-control study across six dairies, published online November 27 in the Journal of Dairy Research, followed 36 cows that started lactation under 200,000 somatic cells and then recorded 200,000 or more in two consecutive months, against 64 that stayed under. Milk after inclusion averaged 21.94 kilograms per cow per day in the chronic group against 25.70 in the controls, clinical mastitis incidence was 52.78% against 20.31%, and the hazard of clinical mastitis was 3.29 times greater. Among multiparous cows the hazard of culling was 4.04 times greater, and parity was the only cow factor associated with going chronic.",
+      "why": "Two consecutive monthly tests above 200,000 is a number you already have from DHIA, and this puts a price on ignoring it: roughly 3.8 kilograms a day for the rest of the lactation, a tripled clinical case risk, and a quadrupled culling risk in older cows. Teat-end hyperkeratosis, udder position, teat length and shape, and body condition all failed to predict it, so the test sheet is the screen, not the barn walk.",
+      "url": "https://www.cambridge.org/core/journals/journal-of-dairy-research/article/abs/impact-of-chronic-subclinical-mastitis-on-milk-production-risk-of-clinical-mastitis-and-involuntary-removal-from-the-herd-a-riskset-casecontrol-study/4F5B1B14776D40009930D6357385C42E",
+      "source_name": "the Journal of Dairy Research"
+    },
+    {
+      "section": "Markets",
+      "headline": "The powder market's one dependable buyer is now called less predictable, with more production coming",
+      "body": "USDA's Western nonfat dry milk report for week 48 says spot availability continues to improve, that contacts anticipate increased production after the holiday period as seasonal milk volumes expand, and that this will contribute to additional downward pressure on prices into early 2027. Export demand from Mexico remains an important market factor, but the report describes Mexican buyers' purchasing patterns as less predictable in recent weeks. The Western low and medium heat range held at $1.9000 to $2.1300, with the bottom of the mostly series one cent lower.",
+      "why": "Class IV skim solids are what powder pays for, and the report is naming both sides of the squeeze at once: more milk into driers after New Year and a wobbling buyer on the other end. If you are pricing any Class IV exposure past January, that is the combination to hedge against rather than the current flat range.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1048.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Inventories",
+      "headline": "The one powder that carries butterfat is tight, and plants are capping how much they make",
+      "body": "USDA's dry whole milk report for week 48 says contract purchasers are taking most of recent production and keeping spot inventories tight, while plant managers report somewhat limited production because demand is stronger and inventories of other dry milk products are tight. The 26% butterfat range ran $2.3200 to $2.6300, with the bottom lower on the week and the top unchanged. Spot demand is mixed, with some buyers balking at current prices and others paying near the top of the range to secure loads.",
+      "why": "Dry whole milk is the only powder that moves your butterfat and your skim solids out the door in one bag, and it is trading roughly 30 cents a pound over nonfat while butter sits cheap and buttermilk powder trades at a discount. That tells you the fat surplus is in the churn stream, not in every fat-bearing product, and it is worth asking whether your plant has a dryer that can run whole milk powder instead.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1050.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Trade",
+      "headline": "European cheesemakers are turning customers away and expect to raise prices in December",
+      "body": "USDA's foreign type cheese report for week 48 says demand for cheese in Europe is outpacing production and limiting spot availability, driven mainly by retail interest as grocers prepare for the end of year holidays. Spot inventories are tight enough that contacts report turning away customers looking for additional cheese, prices are picking up, and contacts anticipate further increases into December. Declining regional milk output is contributing to lighter cheese production.",
+      "why": "Europe short of cheese while U.S. cheese stocks at the selected storage centers built 8% this month is the gap export brokers work, and it is the only part of the current cheese picture pulling the other way. Freight is still the limit, but a European market raising prices into December is the reason to ask your plant what its export book looks like for the first quarter.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1092.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Processing",
+      "headline": "Buttermilk powder is expected to keep trading below nonfat dry milk, which is backwards",
+      "body": "USDA's Eastern and Central dry buttermilk report for week 48 says Central region contacts expect buttermilk powder to continue trading at a discount to nonfat dry milk, a view supported by ongoing heavy butter production and ample buttermilk available for drying. The Eastern and Central range was unchanged at $1.8500 to $2.0200 with a steady tone, while the Western range lost 3 cents at the bottom as supplies loosened and spot loads opened up for December delivery.",
+      "why": "Buttermilk powder normally carries a premium over nonfat for its phospholipids, so a sustained discount means the churns are producing more of it than the ingredient trade wants. For a plant that pays you on butterfat, that is byproduct revenue quietly disappearing from the same stream that is already carrying cheap butter, and it is one more reason Class IV plants in the West are steering milk to Class III instead.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1044.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Policy",
+      "headline": "EPA is moving to bless on-farm cattle incinerators without a minor source permit",
+      "body": "EPA proposed approving Virginia SIP Revision A25, which adds bovine incinerators located on a farm to the list of facilities exempt from minor New Source Review permitting under 9VAC5-80-1105, alongside the poultry and swine incinerators already listed, and also lists them as toxic pollutant sources exempt from the federal hazardous air pollutant NSR program. Virginia's air board adopted the change on April 17, 2025, it took effect in the state on July 30, 2025, and the state submitted it on September 8, 2025. Comments close December 28, 2026, under docket EPA-R03-OAR-2026-4951.",
+      "why": "Mortality disposal is getting harder and more expensive everywhere, and an on-farm incinerator you can run without a construction permit is a real option where rendering pickup has thinned out. The exemption is conditional: subsection B.15.g requires on-site records showing the total pathological waste incinerated and fuel used, reported on a calendar year quarterly basis, so the paperwork moves from the permit to your own file cabinet.",
+      "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24043/air-plan-approval-virginia-revision-to-minor-new-source-review-permit-exemptions",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Markets",
+      "headline": "Lactose sellers are already negotiating first quarter 2027, with spot inventories snug",
+      "body": "USDA's Central and Western lactose report for week 48 held both the price range at $0.6300 to $0.8400 and the mostly series at $0.6900 to $0.7900. Spot inventories are somewhat snug, manufacturers are heavily contracted for the rest of the fourth quarter, and some contacts say they are negotiating first quarter 2027 prices now and expect a firmer outlook within weeks. Some international buyers are hesitant at current prices while domestic interest is unchanged.",
+      "why": "Lactose is the other half of what a whey plant earns off your milk, and the first quarter book being written this week is what sets how aggressively that plant bids for Class III milk in January. A seller that is fully contracted through December and still snug on spot has no reason to discount, which supports the whey complex that has been doing the work in your other solids price.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1052.pdf",
+      "source_name": "USDA"
+    }
+  ]
+}
