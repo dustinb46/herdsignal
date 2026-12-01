@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-01",
+  "intro": "October's price and cost numbers landed late Monday, and they describe a month where the milk price improved a little while almost every cost and side revenue around it moved the wrong way. Today's fuel relief rates point the same direction: the money is going out on crop acres, and the dairy side is still waiting to hear whether it counts.",
+  "items": [
+    {
+      "section": "Policy",
+      "headline": "The $8 billion fuel relief program pays by the acre, and the rates are out",
+      "body": "USDA published Harvest Fuel Relief payment rates today for Title I commodities: $11.70 per acre of corn, $7.47 for soybeans, $9.48 for oats, $8.95 for barley and $5.31 for wheat, with rice at $52.56 and peanuts at $31.35. The rates were built from 2026 planted acreage reports filed with the Farm Service Agency by October 16, Economic Research Service cost of production data and Energy Information Administration diesel data. Applications open in January 2027, and the notice says provisions for non-Title I commodities will come later, naming specialty crop growers and fishermen as the examples and giving them until December 10 to send in fuel use data.",
+      "why": "The corn and soybean acres you reported will draw a payment, but the notice never mentions dairy, livestock, hay or forage, so the only money you can currently count on from this program comes off your cropping side.",
+      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24365/harvest-fuel-relief-program-payment-rates-for-title-i-commodities",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Milk price",
+      "headline": "October's all milk price came in at $20.00, and the fat test went to 4.40%",
+      "body": "NASS put the October all milk price at $20.00 per hundredweight, 50 cents above September and 10 cents above October 2025. The average fat test rose to 4.40 percent from 4.28 percent in September and 4.35 percent a year earlier. The dairy index for the month, at 99.5, was up 2.6 percent from September and 0.5 percent from last October.",
+      "why": "Fifty cents of price and twelve points of fat both land in the same check, but the gain only carries you back to roughly where you stood a year ago, so it is a recovery rather than a rally.",
+      "url": "https://release.nass.usda.gov/reports/agpr1126.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Milk price",
+      "headline": "Wisconsin's price fell to $17.80 while Washington and California cleared $21",
+      "body": "In the same report, Wisconsin's October all milk price dropped to $17.80 per hundredweight from $18.30 in September and $19.50 in October 2025, the second lowest of the 24 states listed behind Kansas at $17.60. Washington came in at $21.20, Vermont at $21.20, New York at $21.10 and California at $21.00, while Georgia reached $25.60. Minnesota ($19.10), South Dakota ($18.40), Iowa ($18.30) and New Mexico ($18.10) all sat under the $20.00 national average.",
+      "why": "A $3.40 gap between Wisconsin and Washington in the same month means cheese belt operations are absorbing the weak Class III market while butter, powder and bottling regions are not, so benchmarking your own mailbox price against the national number will mislead you.",
+      "url": "https://release.nass.usda.gov/reports/agpr1126.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Inputs",
+      "headline": "Feed costs are running 14% above last October, and forage is doing most of it",
+      "body": "The October prices paid index for feed came in at 120.3, up 1.9 percent from September and 14 percent from October 2025, with the complete feeds component at 137.1 against 114.3 a year earlier and hay and forages at 120.6 against 105.6. Alfalfa hay averaged $208 per ton nationally, flat on the month but up from $170 last October, and premium and supreme alfalfa across the five largest milk states reached $245 per ton. Corn eased to $4.47 per bushel from $4.81 in September.",
+      "why": "The milk-feed ratio sits at 2.02 against 2.38 last October, so a pound of milk buys less feed than it did a year ago even with the better milk price, and the squeeze is in forage and mixed feeds rather than in grain.",
+      "url": "https://release.nass.usda.gov/reports/agpr1126.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Markets",
+      "headline": "Cull cow prices fell 10% in a month while calves gained $30 per hundredweight",
+      "body": "NASS priced beef cows and cull dairy cows sold for slaughter at $143 per hundredweight in October, down from $159 in September and $162 in October 2025. Calves moved the other way, averaging $483 per hundredweight against $453 in September. On the cost side, the October feeder cattle price rose $31 to $393 per hundredweight.",
+      "why": "Cull income took a $16 per hundredweight cut in a single month, roughly $220 on a 1,400 pound cow, at the same time the calves you sell and the cattle you buy back both got dearer, which changes the arithmetic on holding a marginal cow another lactation.",
+      "url": "https://release.nass.usda.gov/reports/agpr1126.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Two more screwworm orders dated Monday, and 45 Texas counties are now restricted",
+      "body": "The Texas Animal Health Commission posted two executive director orders dated November 30: one covering parts of Atascosa, La Salle, Live Oak and McMullen counties, and a fifth modified order covering Brooks, Duval, Jim Hogg, Jim Wells, Starr and Zapata. The infested zone now takes in parts of 45 counties, and the Monday order pushes it north and east of the border tier, with Bandera, Goliad and Medina also on the restricted list.",
+      "why": "Every warm-blooded animal leaving a zone county needs a certified inspection and a movement and treatment certificate before it goes, so a cull load, a heifer delivery or an incoming bull is now a scheduling problem rather than just a trailer.",
+      "url": "https://www.tahc.texas.gov/emergency/nws.html",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Markets",
+      "headline": "Dry whey lost 4 cents Monday on a single sale, down to 88 cents",
+      "body": "CME spot dry whey closed Monday at $0.88, off 4 cents on one sale. Forty pound cheese blocks gained 2.5 cents to $1.5650 on 23 sales, barrels held at $1.5950 with no sales, butter slipped half a cent to $1.2450 with no sales, and nonfat dry milk added 1.75 cents to $2.03 on one sale.",
+      "why": "Whey is the piece of Class III that has been holding your check up, and a 4 cent break set by one load is thin price discovery to lean on. Powder closing 78.5 cents a pound above butter also keeps the usual relationship between skim and fat upside down, which pulls value toward protein and away from butterfat.",
+      "url": "https://brownfieldagnews.com/news/cheese-blocks-and-nonfat-dry-milk-higher-monday-at-cme/",
+      "source_name": "Brownfield Ag News"
+    },
+    {
+      "section": "Trade",
+      "headline": "Arla held its December price while a UK rival prepares a 7 pence cut",
+      "body": "Arla kept its December conventional price at 40.41 pence per litre and its organic price at 58.25 pence in an announcement made Monday, and First Milk held its manufacturing standard litre at 39 pence including the member premium. Freshways is preparing a 7 pence cut. Arla described supply and demand as balanced, with supplies broadly steady and slight softening in some regions.",
+      "why": "The European farmgate price decides whether EU product undercuts you on the export markets your co-op sells into, and it is holding for another month, though the split between a co-op that can hold and a processor cutting 7 pence says that steadiness is not shared across the sector.",
+      "url": "https://www.farminguk.com/news/arla-holds-december-milk-prices-as-2026-draws-to-a-close_69570.html",
+      "source_name": "FarmingUK"
+    }
+  ]
+}
