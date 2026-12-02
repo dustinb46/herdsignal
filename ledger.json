@@ -2014,5 +2014,53 @@
     "headline": "Arla held its December price while a UK rival prepares a 7 pence cut",
     "url": "https://www.farminguk.com/news/arla-holds-december-milk-prices-as-2026-draws-to-a-close_69570.html",
     "topic": "trade"
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "Global butter dropped 6.1% and whole milk powder 5.2% at Tuesday's auction",
+    "url": "https://www.ams.usda.gov/mnreports/AMS_1604.PDF",
+    "topic": "global supply"
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "Auction cheddar gained 4.1% and now trades 26 cents above CME blocks",
+    "url": "https://www.ams.usda.gov/mnreports/AMS_1604.PDF",
+    "topic": "markets"
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "October's Dairy Margin Coverage margin was $9.09, and Tier I pays 41 cents",
+    "url": "https://www.agproud.com/articles/64508-dmc-margin-triggered-in-october-as-milk-price-improves",
+    "topic": "milk check"
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "The Northeast order cut its shipping percentage from 10% to 6% through August",
+    "url": "https://www.fmmone.com/Misc_Docs/Shipping%20Percent%20Decision%20Dec%202026%20_%20Aug%202027.pdf",
+    "topic": "policy"
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "The Central order waived its administrative assessment for December milk",
+    "url": "https://www.fmmacentral.com/PDFdata/2026%20Waive%20Admin%20Dec%20KC.pdf",
+    "topic": "milk check"
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "A soybean engineered to grow cow casein is in its public comment window until January 11",
+    "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23015/mozza-foods-inc-availability-of-a-petition-for-a-determination-of-nonregulated-status-and-draft",
+    "topic": "technology"
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "Eighty dairy organizations asked Congress on Monday to finish a farm bill this year",
+    "url": "https://kfgo.com/2026/12/01/dairy-unites-behind-call-for-congress-to-pass-a-bipartisan-farm-bill-this-year",
+    "topic": "policy"
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "Soybean meal and corn both closed higher Tuesday while feeder cattle lost $3.12",
+    "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-1-2026",
+    "topic": "inputs"
   }
 ]
