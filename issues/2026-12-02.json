@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-02",
+  "intro": "The world market repriced dairy fat sharply lower on Tuesday and repriced cheese higher, which leaves U.S. cheese cheap by global standards and U.S. powder dear. Meanwhile the money most likely to show up on a December milk check is coming from administrative decisions rather than from the market: a margin payment, a waived order assessment, and a shipping requirement cut by nearly half.",
+  "items": [
+    {
+      "section": "Trade",
+      "headline": "Global butter dropped 6.1% and whole milk powder 5.2% at Tuesday's auction",
+      "body": "USDA's recap of Global Dairy Trade Event 417, held December 1, puts butter at $3,946 per metric ton across all contracts, down 6.1 percent, with the nearby January 2027 contract off 8.9 percent at $3,855. Whole milk powder fell 5.2 percent to $3,855 per ton ($1.7486 per pound), with every contract month down between 4.7 and 5.4 percent. Anhydrous milk fat lost 2.7 percent and skim milk powder slipped 0.8 percent to $4,160 per ton.",
+      "why": "The fat side of the world market just took its first real break in months, and at $1.79 per pound the auction's butter is still 53 cents above CME spot butter at $1.26, so the correction narrows the gap that has been pulling export butter out of the United States rather than closing it.",
+      "url": "https://www.ams.usda.gov/mnreports/AMS_1604.PDF",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Markets",
+      "headline": "Auction cheddar gained 4.1% and now trades 26 cents above CME blocks",
+      "body": "In the same auction, cheddar ran the other way from fat, up 4.1 percent to $3,969 per metric ton, which is $1.8003 per pound, with the February 2027 contract up 7.0 percent. Mozzarella added 1.0 percent and buttermilk powder 3.1 percent. CME spot 40 pound blocks closed Tuesday at $1.5425, down 2.25 cents on two sales, with barrels unchanged at $1.5950 and dry whey unchanged at 88 cents.",
+      "why": "World cheddar is now priced about 26 cents a pound above the domestic block market, which is the kind of spread that pulls cheese into export channels and eventually supports Class III. It also means the weakness in your cheese price is a domestic problem, not a demand problem abroad.",
+      "url": "https://www.ams.usda.gov/mnreports/AMS_1604.PDF",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Milk check",
+      "headline": "October's Dairy Margin Coverage margin was $9.09, and Tier I pays 41 cents",
+      "body": "The October Dairy Margin Coverage margin came in at $9.09 per hundredweight, up 74 cents from September but still under the $9.50 top coverage level, so producers enrolled at $9.50 in Tier I earn 41 cents per hundredweight before a 5.7 percent sequestration deduction. Total feed cost fell 24 cents to $10.91 per hundredweight, with corn down 34 cents to $4.47 per bushel offsetting soybean meal up $9.51 to $375.46 per ton and dairy alfalfa hay up $4 to $245 per ton.",
+      "why": "Forty one cents on October milk is real money on volume, roughly $4,100 per million pounds before sequestration, and the margin only cleared back under the trigger because corn gave way. If corn firms from here while hay and meal keep climbing, the next margin goes the wrong direction even with a better milk price.",
+      "url": "https://www.agproud.com/articles/64508-dmc-margin-triggered-in-october-as-milk-price-improves",
+      "source_name": "Progressive Dairy"
+    },
+    {
+      "section": "Policy",
+      "headline": "The Northeast order cut its shipping percentage from 10% to 6% through August",
+      "body": "The acting market administrator for Federal Order 1 determined that the shipping percentage under Section 1001.7(c)(1) will drop from 10 percent to 6 percent for December 2026 through August 2027, extending the 6 percent level that already applied in September, October and November. The decision cites pool distributing plant closures and a growing share of area sales being met by partially regulated distributing plants. One cooperative handler had asked for 3 percent, and the administrator said he has seen no indication that Class I needs went unmet at 6 percent over the past two and a half months.",
+      "why": "If you market through a supply plant or a cooperative that pools in the Northeast, the volume you must physically deliver to a bottling plant to stay on the pool just fell by 40 percent, which cuts hauling and cuts the cost of the qualifying agreements handlers have been buying from each other to make the old number.",
+      "url": "https://www.fmmone.com/Misc_Docs/Shipping%20Percent%20Decision%20Dec%202026%20_%20Aug%202027.pdf",
+      "source_name": "the Northeast Federal Milk Marketing Order"
+    },
+    {
+      "section": "Milk check",
+      "headline": "The Central order waived its administrative assessment for December milk",
+      "body": "The market administrator for Central Federal Order No. 32 has waived the administrative assessment rate under Section 1032.85 for all milk pooled during December 2026. The rate returns to 4.0 cents per hundredweight with January 2027 deliveries. The marketing service assessment for the order stays at 5.0 cents per hundredweight.",
+      "why": "Four cents a hundredweight on December milk comes back to you, about $400 per million pounds, and it arrives in the month when your check is usually thinnest. It is also a signal that the order's reserve is full enough to skip a month, which is worth knowing when the same office sets your producer price differential.",
+      "url": "https://www.fmmacentral.com/PDFdata/2026%20Waive%20Admin%20Dec%20KC.pdf",
+      "source_name": "the Central Federal Milk Marketing Order"
+    },
+    {
+      "section": "Technology",
+      "headline": "A soybean engineered to grow cow casein is in its public comment window until January 11",
+      "body": "USDA's Animal and Plant Health Inspection Service is taking comment through January 11, 2027 on a petition from Mozza Foods for a determination of nonregulated status for MF1786-1 soybean, engineered to express the bovine alpha S1, beta and kappa casein proteins plus the FAM20C kinase in its seeds while reducing the plant's own glycinin proteins. The agency has posted the petition and a draft plant pest risk assessment under docket APHIS-2026-0562, which had drawn 34 comments as of this morning.",
+      "why": "This is the cheesemaking protein itself, grown in a row crop rather than fermented in a tank, and a nonregulated determination would clear the agricultural half of its path to market. The comment docket is where the standard of identity and labeling arguments get made on the record, and 34 comments is a small enough number that a producer filing one is still being heard rather than counted.",
+      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23015/mozza-foods-inc-availability-of-a-petition-for-a-determination-of-nonregulated-status-and-draft",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Policy",
+      "headline": "Eighty dairy organizations asked Congress on Monday to finish a farm bill this year",
+      "body": "Eighty organizations spanning dairy farmers, cooperatives, processors, exporters and associations sent a letter to House and Senate leadership and both agriculture committees calling for passage of a bipartisan farm bill before the end of 2026. The named asks are stronger risk management tools, more transparency in milk pricing, an expanded Dairy Nutrition Incentives Program that would help SNAP households buy milk, cheese and yogurt, export promotion and trade programs, protection for common cheese names such as feta, and conservation support. The processor trade group tied the request to more than $15 billion in dairy processing projects planned or underway through 2030.",
+      "why": "A five year bill is what sets the coverage levels and production history rules behind Dairy Margin Coverage, and the current program is the one paying you 41 cents on October milk. Risk management decisions you make for 2028 depend on whether this gets done in the next few weeks or starts over in a new Congress.",
+      "url": "https://kfgo.com/2026/12/01/dairy-unites-behind-call-for-congress-to-pass-a-bipartisan-farm-bill-this-year",
+      "source_name": "KFGO"
+    },
+    {
+      "section": "Inputs",
+      "headline": "Soybean meal and corn both closed higher Tuesday while feeder cattle lost $3.12",
+      "body": "January soybean meal settled at $363.40 per ton, up $2.70, and March corn closed at $4.60 and a half, up 3.75 cents, recovering from Monday's 6.25 cent corn break. January soybeans gained 10 cents to $12.71 and March Chicago wheat added 2.75 cents. On the livestock side, January feeder cattle fell $3.12 to $328.07 and February live cattle lost 85 cents to $223.50.",
+      "why": "Both halves of the ration moved up on the same day, which keeps pressure on a margin that just barely cleared the Tier I trigger. The feeder break cuts the other way: it lowers the cost of buying replacements back, though it also marks down the value of the beef cross calves many operations are now counting on.",
+      "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-1-2026",
+      "source_name": "Brownfield Ag News"
+    }
+  ]
+}
