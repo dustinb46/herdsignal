@@ -2062,5 +2062,53 @@
     "headline": "Soybean meal and corn both closed higher Tuesday while feeder cattle lost $3.12",
     "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-1-2026",
     "topic": "inputs"
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "Nonfat dry milk broke $2 on Wednesday, down 5 cents on four sales",
+    "url": "https://brownfieldagnews.com/news/nonfat-dry-milk-dips-below-2-wednesday-at-cme/",
+    "topic": "markets"
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "The screwworm program got a bilateral structure on Tuesday, and the money for the fly plant runs out this month",
+    "url": "https://www.aphis.usda.gov/news/agency-announcements/united-states-mexico-strengthen-joint-effort-eradicate-new-world",
+    "topic": "animal health"
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "High-protein whey fell 44% off its August peak, and buyers moved to milk protein instead",
+    "url": "https://www.dairyreporter.com/Article/2026/12/01/record-whey-protein-prices-drive-dairy-manufacturers-towards-reformulation/",
+    "topic": "inputs"
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "Irish dairy farm income fell 48% this year, and the 2027 forecast recovers only part of it",
+    "url": "https://teagasc.ie/news--events/news/farm-incomes-fall-sharply-in-2026-due-to-higher-costs-and-lower-farm-gate-prices-with-mixed-prospects-ahead-in-2027/",
+    "topic": "global supply"
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "Recipients that showed metestrous bleeding held 18 points more embryo transfers, on 158 procedures",
+    "url": "https://doi.org/10.1016/j.theriogenology.2026.118373",
+    "topic": "herd management"
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "November Class III came in at $17.75, the biggest one-month jump of 2026",
+    "url": "https://www.ams.usda.gov/mnreports/dymclassprices.pdf",
+    "topic": "milk price"
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "The survey whey price has risen four weeks running while the spot board has not traded",
+    "url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
+    "topic": "milk check"
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "November pulled 21.5 million pounds of butter out of the selected storage centers, 48% of the pile",
+    "url": "https://www.ams.usda.gov/mnreports/ams_1095.pdf",
+    "topic": "inventories"
   }
 ]
