@@ -30,6 +30,13 @@ jobs:
           ref: main
       - name: Build the site
         run: python3 build.py
+      # Hands the newest issue to Kit. Skips itself unless the KIT_API_KEY secret
+      # is set and the newest issue is today's. See send_kit.py.
+      - name: Email today's issue
+        run: python3 send_kit.py
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+          KIT_MODE: ${{ vars.KIT_MODE }}
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site
