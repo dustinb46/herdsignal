@@ -2164,5 +2164,59 @@
     "headline": "Backgrounding beef cross steers on a TMR instead of pellets saved $124 a head",
     "url": "https://doi.org/10.1093/tas/txag183",
     "topic": "beef on dairy"
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "October's federal pool took in a fifth more milk than last year while Class I shrank again",
+    "url": "https://www.ams.usda.gov/mnreports/ams_1054.pdf",
+    "topic": "milk check"
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "Skim milk powder output was cut in half in October, and powder stocks drew down 9.7% in a month",
+    "url": "https://release.nass.usda.gov/reports/dary1226.pdf",
+    "topic": "milk price"
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "American cheese production fell 1.8% in October while Parmesan grew 26.7%",
+    "url": "https://release.nass.usda.gov/reports/dary1226.pdf",
+    "topic": "processing"
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "Blocks gained 3.88 cents on the weekly average while barrels and powder both lost ground",
+    "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+    "topic": "markets"
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "Milk protein concentrate production jumped 56.3%, and the high protein whey beside it is piling up",
+    "url": "https://release.nass.usda.gov/reports/dary1226.pdf",
+    "topic": "inventories"
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "New Zealand powder is up 64% on the year while its butter is down 30%",
+    "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+    "topic": "global supply"
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "Four dairy herds dropped milk and scoured, and the Schmallenberg test came back negative",
+    "url": "https://doi.org/10.1007/s00705-026-06794-z",
+    "topic": "animal health"
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "Bulk tank fatty acids tracked herd conception rate across 30 months on two farms",
+    "url": "https://doi.org/10.1111/asj.70272",
+    "topic": "herd management"
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "Organic cull cows brought $134.60 a hundredweight against $97.07 for conventional",
+    "url": "https://www.ams.usda.gov/mnreports/dybdairyorganic.pdf",
+    "topic": "demand"
   }
 ]

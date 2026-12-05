@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-05",
+  "intro": "October's production and pooling numbers landed this week, and together they explain what the spot market has been doing since Thanksgiving: plants backed out of skim milk powder and American cheese and pushed into milk protein and Italian types, while a fifth more milk than last year came into the federal pool. New Zealand is being paid for the same trade, with processor powder up 64 percent on the year and processor butter down 30 percent.",
+  "items": [
+    {
+      "section": "Milk check",
+      "headline": "October's federal pool took in a fifth more milk than last year while Class I shrank again",
+      "body": "USDA's week 49 summary reports that 13.0 billion pounds of milk were received from federally pooled producers in October, 17.1 percent above the 2025 volume, while regulated handlers pooled 3.4 billion pounds as Class I products, down 5.2 percent from a year earlier. The all market average class utilization was 26 percent Class I, 12 percent Class II, 57 percent Class III and 5 percent Class IV. The weighted average statistical uniform price came in at $18.19 per hundredweight, 10 cents above September and 72 cents above October 2025.",
+      "why": "A 17 percent jump in pooled volume is not more milk existing, it is handlers choosing to pool, and that choice is a bet on where class prices are going. Meanwhile the Class I volume that funds the top of the blend keeps shrinking and Class III is now more than half the pool, so the mix behind your check is changing even in a month when the uniform price moved a dime.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1054.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Milk price",
+      "headline": "Skim milk powder output was cut in half in October, and powder stocks drew down 9.7% in a month",
+      "body": "NASS released October Dairy Products on December 3. Skim milk powder production totaled 21.8 million pounds, 48.2 percent below October 2025, while nonfat dry milk for human food rose 8.3 percent to 133 million pounds. Manufacturers' nonfat dry milk stocks ended the month at 184 million pounds, down 11.3 percent from a year earlier and down 9.7 percent from September, and shipments reached 148 million pounds, up 8.7 percent year over year.",
+      "why": "The cash reports have been calling powder tight with few spot loads available, and the inventory line now says the same thing without relying on contact commentary. A draw that size heading into winter is what a firming Class IV skim price looks like before it prints, and the near disappearance of export spec powder narrows the set of plants that can bid for your skim.",
+      "url": "https://release.nass.usda.gov/reports/dary1226.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Processing",
+      "headline": "American cheese production fell 1.8% in October while Parmesan grew 26.7%",
+      "body": "American type cheese production totaled 482.9 million pounds in October, 1.8 percent below a year earlier, with other American types down 3.7 percent and cheddar down 0.8 percent. Italian types ran the other way at 572.2 million pounds, up 5.7 percent, led by Parmesan at 56.7 million pounds, up 26.7 percent, provolone up 10.0 percent and mozzarella up 3.4 percent. Total cheese output was 1.29 billion pounds, 1.5 percent above October 2025.",
+      "why": "The barrel premium that paid American type plants through November sits on top of a production line that is actually contracting, while the growth is in Italian cheeses that no CME contract prices. Which vat your milk lands in is becoming a bigger factor in what your Class III solids are worth than the headline cheese price is.",
+      "url": "https://release.nass.usda.gov/reports/dary1226.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Markets",
+      "headline": "Blocks gained 3.88 cents on the weekly average while barrels and powder both lost ground",
+      "body": "Cheese 40 pound blocks averaged $1.5555 for the week of November 30 to December 4, up 3.88 cents from the previous week's average, while barrels averaged $1.5830, down 1.37 cents. Grade A nonfat dry milk averaged $1.9615, down 6.60 cents on the week, and extra grade dry whey averaged $0.8880, down 3.20 cents. Butter's weekly average was essentially flat at $1.2535. Friday's closes were blocks $1.5575, barrels $1.5650, nonfat dry milk $1.9200, butter $1.2475 and dry whey $0.9000.",
+      "why": "The barrel over block spread that has been reshuffling plant premiums since early November is down to three quarters of a cent at the close, and the weekly averages say the move is real rather than one thin session. The powder average losing more than six cents in a week while the cash reports call spot loads scarce is the gap to watch into the January contracts.",
+      "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Inventories",
+      "headline": "Milk protein concentrate production jumped 56.3%, and the high protein whey beside it is piling up",
+      "body": "Milk protein concentrate production reached 27.8 million pounds in October, 56.3 percent above October 2025 and 5.1 percent above September. Whey protein concentrate in the 50 to 89.9 percent range rose 10.5 percent to 34.8 million pounds, but manufacturers' stocks of it closed the month at 41.9 million pounds, 48.6 percent above a year earlier. The 25 to 49.9 percent grade went the opposite way, with production down 15.9 percent and stocks down 30.2 percent. Dry whey stocks for human food ended October at 63.4 million pounds, up 23.2 percent year over year.",
+      "why": "The protein premium is shifting out of whey streams and into milk streams, and the inventory numbers show buyers made that switch before the price did. A plant sitting on 49 percent more high protein whey than last year has less room to pay up for your other solids, while one with milk protein capacity has more reason to pay up for your protein test.",
+      "url": "https://release.nass.usda.gov/reports/dary1226.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Global supply",
+      "headline": "New Zealand powder is up 64% on the year while its butter is down 30%",
+      "body": "USDA's international report puts New Zealand processor skim milk powder prices up 64 percent from a year ago and up 1.9 percent from a month ago, while processor butter prices there are down 11.3 percent on the month and down 30 percent year over year. After Global Dairy Trade event 417, a New Zealand group that forecasts milk prices cut its 2026/2027 season forecast to $10.22 per kilogram of milk solids, in a range of $10.07 to $10.51, and the spot value of milk fell to $10.74 per kilogram of milk solids from $11.03.",
+      "why": "The fat for protein inversion running through your own milk check is not a United States quirk, it is the global price structure, and the world's largest powder exporter is being rewarded for exactly what is holding up your skim value. Cheap butter in Oceania also means its churns keep running, which is why the global butter supply that has capped your butterfat price is not about to tighten.",
+      "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Four dairy herds dropped milk and scoured, and the Schmallenberg test came back negative",
+      "body": "Investigators looked into outbreaks of reduced milk yield and diarrhea in four Jersey dairy herds on Jersey in the Channel Islands in July 2026. Feces and sera from two of the farms tested positive by pan-Simbu RT-qPCR and negative for Schmallenberg virus, and next generation sequencing identified Shamonda virus with all three genome segments clustering in European clade II. The authors, publishing online December 4, say the detection points to a wider distribution of that clade in western Europe and has implications for surveillance in the northwest of the continent.",
+      "why": "A herd that loses milk and scours gets worked up for the named disease, and in the Simbu group of viruses that has meant Schmallenberg. Here the Schmallenberg test was clean and the cause was a different virus in the same family, which is worth knowing for any operation importing genetics or cattle out of Europe: a negative on the disease you asked about is not a negative on its relatives.",
+      "url": "https://doi.org/10.1007/s00705-026-06794-z",
+      "source_name": "Archives of Virology"
+    },
+    {
+      "section": "Herd management",
+      "headline": "Bulk tank fatty acids tracked herd conception rate across 30 months on two farms",
+      "body": "A study published December 4 tested monthly conception rates against bulk tank milk components at two dairy farms over 30 months, using quasi-binomial models. Artificial insemination conception rate was positively associated with milk protein concentration, de novo fatty acids and mixed fatty acids, and negatively associated with preformed fatty acids and the temperature humidity index. Embryo transfer conception rate was negatively associated with lactose concentration and with milk yield. In two predictor models the fatty acid associations weakened and lost statistical significance, which the authors read as shared variation with milk protein and seasonal heat.",
+      "why": "The de novo and preformed fatty acid split already shows up on many milk quality reports, and this says those lines may carry a reproductive signal before a pregnancy rate moves. It is two farms and the authors call the work exploratory, so this is a question to put to your own records rather than a threshold to manage toward.",
+      "url": "https://doi.org/10.1111/asj.70272",
+      "source_name": "Animal Science Journal"
+    },
+    {
+      "section": "Demand",
+      "headline": "Organic cull cows brought $134.60 a hundredweight against $97.07 for conventional",
+      "body": "At a Pacific Northwest livestock auction reported by USDA, organic cull cows sold for an overall $134.60 per hundredweight at an average 1,048.6 pounds, while conventional cull cows brought $97.07 per hundredweight at an average 1,234.8 pounds. Among the top 10 of each, organic cows averaged $145.93 per hundredweight at 1,149.0 pounds against $131.06 per hundredweight for conventional cows at 1,558.5 pounds.",
+      "why": "That is a 39 percent premium per hundredweight, and on those averages it more than covers the lighter cow, roughly $1,410 a head against $1,200. At the top of the sale it reverses, because the heavy conventional cows outweighed the organic ones by more than 400 pounds, so for a certified herd the premium is worth the most on the middling culls rather than the best ones.",
+      "url": "https://www.ams.usda.gov/mnreports/dybdairyorganic.pdf",
+      "source_name": "USDA"
+    }
+  ]
+}
