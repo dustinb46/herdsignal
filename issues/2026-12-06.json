@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-06",
+  "intro": "Tightness stopped paying this week: high heat powder, cream and mozzarella are all described as short, and none of them held price. Outside the country the supply story split, with Australia posting its biggest October in three years while USDA marks the EU herd down another 1% going into 2027.",
+  "items": [
+    {
+      "section": "Animal health",
+      "headline": "Screwworm movement restrictions now cover parts of 50 Texas counties",
+      "body": "Friday's Second Modified Executive Director Order covering Dimmit, Frio, La Salle and Zavala counties brought the list of Texas counties with ground inside an established infested zone to 50. The state also reports 34 counties with a confirmed detection in the 2026 outbreak and 137 premises with at least one detection.",
+      "why": "No warm blooded animal can leave an infested zone without prior state authorization and an inspection that puts the treatment product and official ID on a movement certificate, so cull cows, replacement heifers and bull calves all need lead time booked with a certified inspector before the truck is scheduled.",
+      "url": "https://www.tahc.texas.gov/emergency/nws.html",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Policy",
+      "headline": "The fuel relief data deadline is December 10 and dairy is still not in the formula",
+      "body": "USDA extended the data submission deadline for the Harvest Fuel Relief Program to December 10, with payments expected to go out in January. The American Dairy Coalition says the per acre design misses dairy entirely and is asking USDA for a payment per hundredweight of milk marketed plus a per acre payment on non Title 1 hay and perennial forage, arguing producers have averaged roughly $6,000 a month in added expense from higher fuel costs since the start of the year.",
+      "why": "A per acre program pays your corn silage ground and nothing else, so if you crop lightly and haul heavily the relief will not reach the diesel you actually burn, and the December 10 cutoff is the last chance to get acreage data in for the version that exists today.",
+      "url": "https://brownfieldagnews.com/news/adc-says-usdas-harvest-fuel-relief-program-doesnt-account-for-dairy/",
+      "source_name": "Brownfield Ag News"
+    },
+    {
+      "section": "Milk price",
+      "headline": "Midwest cream multiples climbed back off the holiday floor",
+      "body": "USDA reports Central region cream multiples increased after holiday rescheduling and redistribution, with the all classes spot range at 1.1100 to 1.3100 times butterfat, or $1.3894 to $1.6397 a pound. Class II cream runs 1.1600 to 1.3100. Churns are operating seven days a week and buttermakers are still buying 80 percent bulk butter for microfixing.",
+      "why": "The multiple is what your butterfat is worth on the margin once the plant has covered its contracts, and a move back above 1.11 means the holiday downtime discount is gone: cream leaving your tank this week is worth more than it was two weeks ago even with CME butter sitting near $1.25.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1100.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Milk check",
+      "headline": "August mailbox pay averaged $18.89, and the spread between orders is $7.78",
+      "body": "USDA released August mailbox milk prices, the net figure after all marketing costs. The federal order average was $18.89 per hundredweight, down 34 cents from July and down $1.14 from August 2025. Florida reporting areas netted $24.26 while New Mexico netted $16.48 and the Corn Belt states $17.05. Component tests averaged 4.18% butterfat, 3.28% protein and 5.77% other solids.",
+      "why": "Mailbox is the only published number that reflects what actually cleared after hauling, promotion and capital retains, so it is the honest benchmark for your own August check, and a $7.78 gap between the top and bottom reporting areas is a reminder that where your milk is pooled matters as much as what the class prices did.",
+      "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Global supply",
+      "headline": "Australia made 969.3 million litres in October, its biggest October in three years",
+      "body": "Dairy Australia put October output at 969,292 thousand litres, up 3.1% from a year earlier and above both October 2025 (939,997) and October 2024 (944,855). Tasmania led at 126,822 thousand litres, up 9.1%. The 2026/2027 season now stands at 3,133,864 thousand litres through October, up 2.7%.",
+      "why": "Australia is the swing supplier into the Asian markets US plants are courting for powder, cheese and whey, and a season running nearly 3% ahead means your export buyer has another competitively priced option at exactly the point US powder prices are sliding.",
+      "url": "https://assets.dairyaustralia.com.au/api/public/content/National-Milk-Production-Report-Year-to-Date-2026-27",
+      "source_name": "Dairy Australia"
+    },
+    {
+      "section": "Global supply",
+      "headline": "USDA puts the EU herd at 18.8 million cows entering 2027, down another 1%",
+      "body": "USDA's international dairy report has the European dairy herd starting 2027 at about 18.8 million cows, roughly 1% below a year earlier, with higher yields per cow expected to offset only part of the decline. The same report notes bluetongue, Shamonda virus and lumpy skin disease pressured milk deliveries in parts of Europe during 2026 by lowering yields and impairing fertility in affected herds.",
+      "why": "A shrinking European herd is the main reason the world is short of cheese and butterfat right now, and it is the one structural support under export demand for US product while domestic butter sits near its lows.",
+      "url": "https://www.ams.usda.gov/mnreports/dybdairyinternational.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Trade",
+      "headline": "Brazil has already imported 81.8% of a full year of skim powder in ten months",
+      "body": "USDA reports Brazilian skim milk powder imports through October equal 81.8% of the entire 2025 total, with January to October volume up 2.4% from a year earlier, while Brazilian whole milk powder imports rose 22.0%. Argentine whole milk powder stocks at the end of October were 14.2% below a year earlier.",
+      "why": "Brazil is the import outlet that absorbs South American powder surpluses, and a buyer that deep into the market with regional stocks already drawn down is the demand that has to show up if US nonfat dry milk is going to find a floor below $2.",
+      "url": "https://www.ams.usda.gov/mnreports/dybdairyinternational.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Demand",
+      "headline": "Northeast butter went on ad at $2.80 a pound against $3.39 last year",
+      "body": "One pound conventional butter was advertised in 2,008 Northeast stores last week at a weighted average of $2.80 a pound, compared with 2,513 stores and $3.39 a year earlier. Eastern churns are running seven days a week for some manufacturers, and USDA reports buttermakers are not carrying large inventories.",
+      "why": "Retailers are passing the collapse in bulk butter straight through to the shelf rather than holding margin, which is the mechanism that eventually moves volume and clears the fat, but it also means the cheap butter in your butterfat price is now locked into retail ad plans through the holidays.",
+      "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Herd management",
+      "headline": "Injectable trace minerals at scours vaccination did not move colostral antibodies",
+      "body": "A preliminary field study published December 2 gave 14 of 27 pregnant Holstein heifers injectable selenium, copper, zinc and manganese alongside a neonatal calf diarrhea vaccine at about seven months pregnant, with a second dose 21 days later. Serum and colostrum bovine coronavirus antibody titers did not differ significantly from the 13 controls, with only a trend toward higher colostral titers (P = 0.08), and passive transfer to calves showed no significant effect. Colostral titer was strongly associated with calf serum titer (P < 0.001).",
+      "why": "If you are paying for an injectable mineral at dry off expecting it to strengthen the scours vaccine response, this does not support that, and the one relationship that held is the familiar one: what ends up in the calf is what was in the colostrum, so the money is better spent on colostrum quality and delivery.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123467/",
+      "source_name": "PubMed"
+    }
+  ]
+}

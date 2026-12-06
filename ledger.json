@@ -2218,5 +2218,59 @@
     "headline": "Organic cull cows brought $134.60 a hundredweight against $97.07 for conventional",
     "url": "https://www.ams.usda.gov/mnreports/dybdairyorganic.pdf",
     "topic": "demand"
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Screwworm movement restrictions now cover parts of 50 Texas counties",
+    "url": "https://www.tahc.texas.gov/emergency/nws.html",
+    "topic": "animal health"
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "The fuel relief data deadline is December 10 and dairy is still not in the formula",
+    "url": "https://brownfieldagnews.com/news/adc-says-usdas-harvest-fuel-relief-program-doesnt-account-for-dairy/",
+    "topic": "policy"
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Midwest cream multiples climbed back off the holiday floor",
+    "url": "https://www.ams.usda.gov/mnreports/ams_1100.pdf",
+    "topic": "milk price"
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "August mailbox pay averaged $18.89, and the spread between orders is $7.78",
+    "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+    "topic": "milk check"
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Australia made 969.3 million litres in October, its biggest October in three years",
+    "url": "https://assets.dairyaustralia.com.au/api/public/content/National-Milk-Production-Report-Year-to-Date-2026-27",
+    "topic": "global supply"
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "USDA puts the EU herd at 18.8 million cows entering 2027, down another 1%",
+    "url": "https://www.ams.usda.gov/mnreports/dybdairyinternational.pdf",
+    "topic": "global supply"
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Brazil has already imported 81.8% of a full year of skim powder in ten months",
+    "url": "https://www.ams.usda.gov/mnreports/dybdairyinternational.pdf",
+    "topic": "trade"
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Northeast butter went on ad at $2.80 a pound against $3.39 last year",
+    "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+    "topic": "demand"
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Injectable trace minerals at scours vaccination did not move colostral antibodies",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123467/",
+    "topic": "herd management"
   }
 ]
