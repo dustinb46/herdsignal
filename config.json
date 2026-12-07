@@ -8,5 +8,7 @@
   "signup_action": "",
   "cname": "",
   "atlas_url": "https://dairyplant-atlas.up.railway.app",
-  "kit_send_delay_minutes": 30
+  "kit_send_delay_minutes": 30,
+  "kit_embed_uid": "f9eacd5116",
+  "kit_embed_src": "https://herdsignal.kit.com/f9eacd5116/index.js"
 }

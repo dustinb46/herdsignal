@@ -57,6 +57,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .signup input{font:inherit;padding:.55rem .75rem;border:1px solid var(--soft);border-radius:4px;background:transparent;color:inherit;min-width:16rem}
 .signup button{font:700 1rem/1 var(--display);padding:.8rem 1.1rem;border:0;border-radius:4px;background:var(--link);color:var(--bg);cursor:pointer}
 .note{margin:1.5rem 0 0;color:var(--soft);font-size:1rem}
+.signup-embed{margin:1.5rem 0 0}
+.signup-label{margin:0 0 .5rem;font:600 .95rem/1.3 var(--display)}
 .issue{margin-top:3rem;border-top:6px solid var(--ink);padding-top:1.25rem}
 .issue h1,.issue h2.date{font:700 1.6rem/1.2 var(--display);margin:0}
 .intro{font-size:1.3rem;line-height:1.5;margin:1rem 0 0;max-width:40rem}
@@ -333,7 +335,21 @@ def email_issue(cfg, issue):
             "html": "".join(parts)}
 
 
+KIT_SRC = re.compile(r"^https://[a-z0-9-]+\.kit\.com/[0-9a-f]{6,20}/index\.js$")
+KIT_UID = re.compile(r"^[0-9a-f]{6,20}$")
+
+
 def signup(cfg, prefix):
+    uid = cfg.get("kit_embed_uid", "").strip()
+    src = cfg.get("kit_embed_src", "").strip()
+    if uid and src:
+        if not (KIT_UID.match(uid) and KIT_SRC.match(src) and f"/{uid}/" in src):
+            raise SystemExit("config.json: kit_embed_uid/kit_embed_src do not look like a Kit embed")
+        feed = (f' If the form does not load, <a href="{prefix}feed.xml">follow the RSS feed</a>.'
+                if cfg.get("site_url") else "")
+        return ('<div class="signup-embed"><p class="signup-label">Get the brief by email each morning</p>'
+                f'<script async data-uid="{e(uid)}" src="{e(src)}"></script>'
+                f'<noscript><p class="note">The signup form needs JavaScript.{feed}</p></noscript></div>')
     if cfg.get("signup_action"):
         return (f'<form class="signup" method="post" action="{e(cfg["signup_action"])}">'
                 '<label for="email">Get the brief by email each morning</label>'
