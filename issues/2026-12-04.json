@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-04",
+  "intro": "Washington spent the day on who gets to count as milk, and the market spent it on where the milk physically is. The cash powder market in the Central and East is tight and firming while the board falls for a fourth straight session, and California has milk it cannot afford to ship to the Northwest plants that want it.",
+  "items": [
+    {
+      "section": "Policy",
+      "headline": "USDA proposes letting a nondairy beverage count as the milk in every child nutrition program",
+      "body": "A proposed rule published Friday would let operators of the school lunch and breakfast programs, the Special Milk Program, the child and adult care program and the summer program offer fluid milk substitutes that are nutritionally equivalent to milk, to all participants, to meet the fluid milk requirement. Today an operator may provide a substitute only on a written request from a parent, a state licensed healthcare professional or a registered dietitian. Under the proposal no written request is needed, and a school offering substitutes to everyone would not have to notify its state agency. Comments close January 4, 2027, and the 10 grams of added sugars limit would extend to flavored substitutes on July 1, 2027.",
+      "why": "The child nutrition programs are the one outlet where fluid milk is written into the meal, and this would let a competing beverage fill that slot by default rather than by exception. The comment window closing January 4 is the only point at which the question gets argued.",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Four screwworm orders dated Thursday push the restricted zone into the Coastal Bend",
+      "body": "Texas animal health officials posted nine executive director orders dated December 1 through December 3, including new orders covering Jim Wells, Live Oak, Nueces and San Patricio counties and Bee, Goliad and Refugio counties. Parts of 50 Texas counties now carry movement restrictions. The state counts 34 counties with a confirmed detection and 134 premises with at least one, against a first Texas detection confirmed June 3.",
+      "why": "A warm blooded animal leaving an infested zone needs an inspection by a certified inspector and a certificate listing the product used and the animal's official identification, and that certificate has to travel with the animal. Replacement heifers, cull cows and bulls routed through South Texas now need that lead time built into the schedule.",
+      "url": "https://www.tahc.texas.gov/emergency/nws.html",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Milk price",
+      "headline": "Powder sellers in the Central and East raised prices into a board that will not hold, and futures sit below both",
+      "body": "USDA's week 49 report holds the low and medium heat nonfat dry milk range for the Central and East at $1.9800 to $2.1500 and lifts the top of the mostly series, with contacts reporting higher prices after the holiday and describing supplies as tight with few spot loads available. High heat powder fell at both ends to $2.2000 to $2.3000 and is called extremely tight, with most production committed to contracts. Contacts also report powder futures trading below current market prices and anticipate a recalibration.",
+      "why": "Powder sets the skim value in Class IV and has been the mover behind Class I all year, so a cash market, a spot board and a futures curve pointing three different directions is a question about your January mover, not a trading curiosity. The side that recalibrates decides it.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1049.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Markets",
+      "headline": "Barrels broke a three day stand at $1.5950 and powder lost a fourth straight session",
+      "body": "Cheese barrels held at $1.5950 Monday through Wednesday and then fell 3.00 cents Thursday to $1.5650, narrowing the premium over 40 pound blocks to 1.25 cents with blocks at $1.5525. Grade A nonfat dry milk closed Thursday at $1.9075, down 4.25 cents, its fourth consecutive loss from $2.0300 on Monday. Dry whey added 2.00 cents to $0.9000 and butter eased half a cent to $1.2550.",
+      "why": "The barrel premium has been paying the cheddar plants that make barrels and penalizing the ones that make blocks since early November, and it just about closed in a single session. If it stays closed, the plant premium stories of the last month reverse.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Processing",
+      "headline": "California is overflowing with milk while the Pacific Northwest and Mountain States run short",
+      "body": "USDA's Western report describes dramatic shifts this week: contacts say California has excess milk from a combination of planned and unplanned plant downtime, while the Pacific Northwest and Mountain States have tighter than usual supplies after holiday volumes ran out by midweek. Spot cream is readily available in California and minimal in the Pacific Northwest and Mountain States, and in the Southwest manufacturers are keeping cream for internal needs rather than selling it.",
+      "why": "Elevated freight rates have made moving milk and cream between those regions uneconomic, so processors are finding internal uses instead of shipping to the short region. The arbitrage that normally evens out a regional surplus is not running, which means a California producer can face distressed milk pricing in the same week a Northwest plant is bidding up.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1102.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Inputs",
+      "headline": "The same 34% whey protein powder is worth $2.50 or $5.00, depending on what the plant is qualified for",
+      "body": "USDA puts whey protein concentrate 34% at $2.5000 to $3.2000 a pound this week after a 10 cent gain at the bottom of the range, with the mostly series unchanged at $2.7500 to $3.0000. Loads qualified for infant formula are trading in the $4s and $5s, while some feed grade loads are moving below the bottom of the range. Manufacturers generally have no spot loads available and traders call them difficult to find.",
+      "why": "A spread that wide on one commodity is not about the whey, it is about which specifications a plant can certify to. That is a capital decision at the plant taking your milk, and it reaches your other solids check with a lag.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1053.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Demand",
+      "headline": "Western retail cheddar runs to $7.85 a pound while plants make more cheese than the country eats",
+      "body": "USDA's Western cheese report, citing the October Consumer Price Index, puts retail cheddar in the West at $6.16 to $7.85 a pound, the highest in the nation, against a national average of $6.13. The same report says consumer demand continues to support retail sales but that cheese production continues to outpace domestic consumption, and that buyers in Asia and other international markets are actively securing coverage with contracting extending into 2027.",
+      "why": "Strong store level demand at those prices has not pulled the farm price with it, because the volume problem is production against domestic use. What is actually supporting cheese right now is the 2027 export book, so that is the demand worth tracking rather than the retail case.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1085.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Herd management",
+      "headline": "Lameness cut the pregnancy hazard 31% across 15 studies, and conception rate and days open showed nothing",
+      "body": "A systematic review published November 29 pooled 15 independent studies contributing 23 study and outcome estimates. Clinical lameness was associated with a lower hazard of pregnancy, at a hazard ratio of 0.69 with a 95% confidence interval of 0.59 to 0.80. First service conception (odds ratio 0.35, 0.12 to 1.08), days to first service, days open (mean difference 30.98 days, minus 57.84 to 119.80) and services per conception were all non-significant. The authors rate the certainty of evidence low for time to pregnancy and very low for the rest.",
+      "why": "If this holds, lameness costs you open days by slowing the rate at which cows get pregnant, and the single number summaries on a monthly report are too noisy to show it. The practical case for routine locomotion scoring is that nothing else on the sheet will catch the drag.",
+      "url": "https://doi.org/10.3390/vetsci13121306",
+      "source_name": "Veterinary Sciences"
+    },
+    {
+      "section": "Beef on dairy",
+      "headline": "Backgrounding beef cross steers on a TMR instead of pellets saved $124 a head",
+      "body": "In 118 Angus by Holstein steers, a forage based total mixed ration during the 60 day receiving phase cut total cost of production by $124 per head against a pelleted high grain diet, with no difference in carcass value and a tendency toward $105 more net return. The pelleted steers ate more and gained faster during receiving and left it heavier, 320 against 306 kilograms, but there were no differences after that and treatments had little effect on carcass traits. Liver abscess incidence was 2.5% in steers on a low starch starter followed by the TMR, against 24.9% on a high starch starter followed by the TMR.",
+      "why": "For a dairy that raises its own beef cross calves rather than selling them at a few days old, this puts the margin in the 60 days after weaning and not in the finishing phase. The faster gain you can see on the scale costs more than it returns, and the starter you chose months earlier is still showing up in liver scores at harvest.",
+      "url": "https://doi.org/10.1093/tas/txag183",
+      "source_name": "Translational Animal Science"
+    }
+  ]
+}

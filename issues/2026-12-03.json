@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-03",
+  "intro": "November's milk check turned out to be the best of 2026, with Class III posting its largest one-month gain of the year. Almost everything priced after it points the other way: powder broke $2, the butter pile emptied out, and the whey survey and the spot board are now moving in opposite directions.",
+  "items": [
+    {
+      "section": "Milk price",
+      "headline": "November Class III came in at $17.75, the biggest one-month jump of 2026",
+      "body": "USDA announced November Class III at $17.75 per hundredweight, up $2.59 from October. No other month this year moved more than $1.22 in either direction, and $17.75 is the highest Class III price of 2026. Class IV rose 39 cents to $20.93, and the protein price was $3.1882 per pound against a butterfat price of $1.3460.",
+      "why": "The Class IV premium over Class III, which has been pulling money toward powder and butter plants all year, narrowed from $5.38 in October to $3.18. If you have been watching a cheese plant pay under a powder plant, November is the month that gap closed by two thirds.",
+      "url": "https://www.ams.usda.gov/mnreports/dymclassprices.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Markets",
+      "headline": "Nonfat dry milk broke $2 on Wednesday, down 5 cents on four sales",
+      "body": "Nonfat dry milk fell 5 cents to $1.95 per pound at Wednesday's CME spot call, with four sales from $1.95 to $1.9650. Blocks gained 1.75 cents to $1.56 on 17 sales, barrels held at $1.5950 and dry whey held at 88 cents, both with no sales reported, and butter was unchanged at $1.26.",
+      "why": "Powder is the leg of your check that has been carrying Class IV, and it just lost a round number on four loads. December Class IV and the January Class I mover both get built off these weeks, so a $1.95 print is a direct deduction from first quarter milk.",
+      "url": "https://brownfieldagnews.com/news/nonfat-dry-milk-dips-below-2-wednesday-at-cme/",
+      "source_name": "Brownfield Ag News"
+    },
+    {
+      "section": "Animal health",
+      "headline": "The screwworm program got a bilateral structure on Tuesday, and the money for the fly plant runs out this month",
+      "body": "USDA and Mexico announced the New World Screwworm Eradication Program at a commissioners meeting in Mexico City on December 2, setting up an executive board that approves annual work plans and budgets. APHIS has put $25.86 million into renovating the Metapa plant in Chiapas and $8.46 million into running it through December 2026, against a target of 100 million sterile flies a week. APHIS has spent $74.1 million on joint activities since 2025 and has funded more than 600 surge staff hired in Mexico.",
+      "why": "Sterile fly volume out of Metapa is what holds the suppression barrier that cattle port reopenings are being timed against. The operating money named in this announcement expires in the month it was announced, so the 2027 budget is the number that decides whether that barrier holds.",
+      "url": "https://www.aphis.usda.gov/news/agency-announcements/united-states-mexico-strengthen-joint-effort-eradicate-new-world",
+      "source_name": "USDA APHIS"
+    },
+    {
+      "section": "Inputs",
+      "headline": "High-protein whey fell 44% off its August peak, and buyers moved to milk protein instead",
+      "body": "Whey protein concentrate 80% in Europe fell 44.2% from an August peak of 26,500 euros per metric ton to 14,800 euros on November 12, according to Expana data reported this week. Manufacturers that had reformulated around the shortage went to milk protein concentrate and caseinates, and MPC prices ran almost 90% above year-ago levels in October.",
+      "why": "Protein demand did not disappear, it changed which stream it buys. A buyer that moves from WPC to MPC is bidding for your protein off the milk side rather than the whey side, which supports the protein price in your check and takes support away from the other solids price.",
+      "url": "https://www.dairyreporter.com/Article/2026/12/01/record-whey-protein-prices-drive-dairy-manufacturers-towards-reformulation/",
+      "source_name": "DairyReporter"
+    },
+    {
+      "section": "Milk check",
+      "headline": "The survey whey price has risen four weeks running while the spot board has not traded",
+      "body": "The dry whey price in USDA's mandatory survey reached 76.3 cents per pound for the week ending November 28, up 0.6 cents and the fourth straight weekly increase from 73.25 cents on October 31. CME spot dry whey closed Wednesday at 88 cents with no sales reported. Cheddar blocks in the same survey averaged $1.6489, down 4.7 cents, and butter averaged $1.3229.",
+      "why": "The survey, not the spot board, is what sets the other solids price in your check, and it is still climbing while the exchange sits still on no trade. The two numbers are nearly 12 cents apart, so quoting the spot board to yourself overstates what this month actually pays.",
+      "url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Inventories",
+      "headline": "November pulled 21.5 million pounds of butter out of the selected storage centers, 48% of the pile",
+      "body": "Butter in USDA's selected storage centers fell from 44.777 million pounds on November 1 to 23.243 million on November 30, a drawdown of 48% in one month. Cheese in the same centers rose 7% to 85.286 million pounds over the same period.",
+      "why": "Half the butter in those centers left in a month while the spot price never moved off $1.26. That is demand clearing inventory without paying up for it, which is the pattern that keeps a butterfat check weak even as the physical market tightens.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1095.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Global supply",
+      "headline": "Irish dairy farm income fell 48% this year, and the 2027 forecast recovers only part of it",
+      "body": "Teagasc's outlook, published November 30, estimates average Irish dairy farm income at about 81,100 euros for 2026, down 48% from 155,000 euros in 2025. Milk price ran about 18% below last year and Irish milk output fell about 2%. The 2027 forecast is about 105,000 euros, a 30% recovery that still sits well under the 2025 level.",
+      "why": "Ireland is a swing exporter whose farmers are grass-based and price-exposed, so a second year under 2025 money is a reason to expect its output to keep leaking rather than rebound. That is a quiet support under the powder and butter prices you are selling into next year.",
+      "url": "https://teagasc.ie/news--events/news/farm-incomes-fall-sharply-in-2026-due-to-higher-costs-and-lower-farm-gate-prices-with-mixed-prospects-ahead-in-2027/",
+      "source_name": "Teagasc"
+    },
+    {
+      "section": "Herd management",
+      "headline": "Recipients that showed metestrous bleeding held 18 points more embryo transfers, on 158 procedures",
+      "body": "In a three-farm study of 158 embryo transfers in 86 lactating Holstein-Friesian cows, posted December 2, pregnancy per transfer was 57.8% in recipients observed bleeding after estrus and 39.4% in those not observed bleeding. A Bayesian model adjusting for farm, days postpartum, parity and embryo source put the odds ratio at 2.14, with a 95% credible interval of 0.96 to 5.08 and a 96.9% posterior probability above 1. The authors call the finding exploratory, and support weakened when one of the three farms was dropped.",
+      "why": "Embryo cost and a recipient's open days are both real money, and this is a free observation your breeding crew is already in position to make. The wide interval means it is worth recording on your own recipients before it changes who you transfer into, not worth acting on this week.",
+      "url": "https://doi.org/10.1016/j.theriogenology.2026.118373",
+      "source_name": "Theriogenology"
+    }
+  ]
+}
