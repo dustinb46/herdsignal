@@ -36,6 +36,8 @@ TOPIC_OVERLAP = 0.25         # content-word overlap that counts as "same topic"
 BODY_TOPIC_OVERLAP = 0.40    # stricter overlap when only the body figures match
 BODY_FIGURE_SHARE = 0.6      # share of figures repeated when the headline has none
 
+HOME_RECENT = 4              # past issues listed on the home page; the rest live on archive.html
+
 CSS = """
 :root{--bg:#F6F8F9;--ink:#1D2830;--soft:#55646E;--rule:#D3DADF;--tag:#F4C52B;--link:#2A6A3C;
 --display:"Archivo","Arial Narrow","Helvetica Neue",Arial,sans-serif;
@@ -55,6 +57,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .signup input{font:inherit;padding:.55rem .75rem;border:1px solid var(--soft);border-radius:4px;background:transparent;color:inherit;min-width:16rem}
 .signup button{font:700 1rem/1 var(--display);padding:.8rem 1.1rem;border:0;border-radius:4px;background:var(--link);color:var(--bg);cursor:pointer}
 .note{margin:1.5rem 0 0;color:var(--soft);font-size:1rem}
+.signup-embed{margin:1.5rem 0 0}
+.signup-label{margin:0 0 .5rem;font:600 .95rem/1.3 var(--display)}
 .issue{margin-top:3rem;border-top:6px solid var(--ink);padding-top:1.25rem}
 .issue h1,.issue h2.date{font:700 1.6rem/1.2 var(--display);margin:0}
 .intro{font-size:1.3rem;line-height:1.5;margin:1rem 0 0;max-width:40rem}
@@ -73,6 +77,8 @@ font:700 .85rem/1.15 var(--display);padding:.5rem .7rem .5rem 1.7rem;border-radi
 .archive ul{list-style:none;margin:0;padding:0}
 .archive li{display:grid;grid-template-columns:9.5rem 1fr;gap:0 1.5rem;padding:.7rem 0;border-bottom:1px solid var(--rule)}
 .archive time{font:600 1rem/1.6 var(--display);color:var(--soft)}
+.archive h3{font:700 1.15rem/1.2 var(--display);margin:2rem 0 .25rem;color:var(--soft)}
+.archive .more{margin:1rem 0 0;font:600 1rem/1.4 var(--display)}
 footer{margin-top:3rem;color:var(--soft);font-size:.95rem;max-width:38rem}
 footer .disclaimer{font-size:.8rem;line-height:1.45;margin-top:1rem}
 @media (max-width:40rem){.item,.archive li{grid-template-columns:1fr}.item .tag{margin-bottom:.8rem}.signup input{min-width:0;flex:1}}
@@ -287,11 +293,67 @@ def render_items(issue):
     return "".join(out)
 
 
+def email_issue(cfg, issue):
+    """The newest issue as an email: subject, preview line and HTML with inline styles.
+
+    Written to docs/email/latest.json for send_kit.py. Email clients ignore <style>
+    blocks and web fonts, so every style is inline and the fonts fall back to Georgia
+    and Arial. The email service adds the unsubscribe link and postal address.
+    """
+    site = cfg.get("site_url", "").rstrip("/")
+    link = f'{site}/issues/{issue["date"]}.html' if site else ""
+    ink, soft, rule, tag, green = "#1D2830", "#55646E", "#D3DADF", "#F4C52B", "#2A6A3C"
+    sans = "Arial,Helvetica,sans-serif"
+    serif = "Georgia,'Times New Roman',serif"
+    parts = [
+        f'<div style="max-width:600px;margin:0 auto;font:17px/1.55 {serif};color:{ink}">',
+        f'<p style="font:800 30px/1 {sans};letter-spacing:-0.5px;margin:0">{e(cfg["name"])}</p>',
+        f'<p style="font:700 16px/1.3 {sans};color:{soft};margin:6px 0 0">{e(long_date(issue["day"]))}</p>',
+        f'<p style="font-size:19px;line-height:1.5;margin:18px 0 0;padding-top:14px;border-top:5px solid {ink}">'
+        f'{e(issue["intro"])}</p>']
+    for item in issue["items"]:
+        parts.append(
+            f'<div style="padding:22px 0;border-bottom:1px solid {rule}">'
+            f'<span style="display:inline-block;background:{tag};color:{ink};font:700 13px/1 {sans};'
+            f'padding:6px 9px;border-radius:3px">{e(item["section"])}</span>'
+            f'<p style="font:700 21px/1.25 {sans};margin:10px 0 0">{e(item["headline"])}</p>'
+            f'<p style="margin:10px 0 0">{e(item["body"])}</p>'
+            f'<p style="margin:10px 0 0;padding-left:12px;border-left:4px solid {tag}">'
+            f'<b style="font-family:{sans}">Why it matters:</b> {e(item["why"])}</p>'
+            f'<p style="font:500 15px/1.4 {sans};margin:10px 0 0">'
+            f'<a href="{e(item["url"])}" style="color:{green}">Read the source at {e(item["source_name"])}</a></p>'
+            '</div>')
+    foot = [e(cfg["footer"])]
+    if link:
+        foot.append(f'<a href="{e(link)}" style="color:{green}">Read this issue on the web</a>')
+    if cfg.get("disclaimer", "").strip():
+        foot.append(e(cfg["disclaimer"].strip()))
+    parts.append(f'<p style="font:14px/1.5 {sans};color:{soft};margin:22px 0 0">' + "<br><br>".join(foot) + '</p></div>')
+    return {"date": issue["date"],
+            "subject": f'{cfg["name"]}, {issue["day"]:%b} {issue["day"].day}: {issue["items"][0]["headline"]}',
+            "preview": issue["intro"][:150],
+            "html": "".join(parts)}
+
+
+KIT_SRC = re.compile(r"^https://[a-z0-9-]+\.kit\.com/[0-9a-f]{6,20}/index\.js$")
+KIT_UID = re.compile(r"^[0-9a-f]{6,20}$")
+
+
 def signup(cfg, prefix):
+    uid = cfg.get("kit_embed_uid", "").strip()
+    src = cfg.get("kit_embed_src", "").strip()
+    if uid and src:
+        if not (KIT_UID.match(uid) and KIT_SRC.match(src) and f"/{uid}/" in src):
+            raise SystemExit("config.json: kit_embed_uid/kit_embed_src do not look like a Kit embed")
+        feed = (f' If the form does not load, <a href="{prefix}feed.xml">follow the RSS feed</a>.'
+                if cfg.get("site_url") else "")
+        return ('<div class="signup-embed"><p class="signup-label">Get the brief by email each morning</p>'
+                f'<script async data-uid="{e(uid)}" src="{e(src)}"></script>'
+                f'<noscript><p class="note">The signup form needs JavaScript.{feed}</p></noscript></div>')
     if cfg.get("signup_action"):
         return (f'<form class="signup" method="post" action="{e(cfg["signup_action"])}">'
                 '<label for="email">Get the brief by email each morning</label>'
-                '<input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>'
+                '<input id="email" name="email_address" type="email" autocomplete="email" placeholder="you@example.com" required>'
                 '<button type="submit">Subscribe</button></form>')
     feed = f' Until then, <a href="{prefix}feed.xml">follow the RSS feed</a>.' if cfg.get("site_url") else ""
     return f'<p class="note">Email delivery is not open yet.{feed}</p>'
@@ -313,6 +375,10 @@ def page(cfg, title, desc, body, prefix, path):
 
 def footer(cfg):
     out = f'<footer><p>{e(cfg["footer"])}</p>'
+    atlas = cfg.get("atlas_url", "").strip()
+    if atlas:
+        out += (f'<p>Where the milk goes: <a href="{e(atlas)}">Dairy Plant Atlas</a>, '
+                'a map of U.S. dairy plants, plant changes and traced recalls.</p>')
     email = cfg.get("contact_email", "").strip()
     if email:
         out += f'<p>Questions or corrections: <a href="mailto:{e(email)}">{e(email)}</a></p>'
@@ -335,21 +401,43 @@ def build():
         body = (f'<header class="mast small"><p class="name"><a href="../">{e(cfg["name"])}</a></p></header>'
                 f'<section class="issue"><h1>{e(long_date(issue["day"]))}</h1>'
                 f'<p class="intro">{e(issue["intro"])}</p>{render_items(issue)}</section>'
-                '<p class="note"><a href="../">Latest brief and all past issues</a></p>')
+                '<p class="note"><a href="../">Latest brief</a> · <a href="../archive.html">All issues</a></p>')
         title = f'{cfg["name"]}: {long_date(issue["day"])}'
         (OUT / "issues" / f"{d}.html").write_text(
             page(cfg, title, issue["items"][0]["headline"], body, "../", f"issues/{d}.html"), encoding="utf-8")
 
     latest = issues[0]
-    rows = "".join(
-        f'<li><time datetime="{i["date"]}">{i["day"]:%b} {i["day"].day}, {i["day"].year}</time>'
-        f'<a href="issues/{i["date"]}.html">{e(i["items"][0]["headline"])}</a></li>' for i in issues)
+
+    def row(i, prefix=""):
+        return (f'<li><time datetime="{i["date"]}">{i["day"]:%b} {i["day"].day}, {i["day"].year}</time>'
+                f'<a href="{prefix}issues/{i["date"]}.html">{e(i["items"][0]["headline"])}</a></li>')
+
+    recent = "".join(row(i) for i in issues[1:1 + HOME_RECENT])
+    more = (f'<p class="more"><a href="archive.html">All {len(issues)} issues, by month</a></p>'
+            if len(issues) > 1 + HOME_RECENT else "")
     body = (f'<header class="mast"><h1 class="name">{e(cfg["name"])}</h1>'
             f'<p class="pitch">{e(cfg["tagline"])}</p>{signup(cfg, "")}</header>'
             f'<section class="issue"><h2 class="date">{e(long_date(latest["day"]))}</h2>'
             f'<p class="intro">{e(latest["intro"])}</p>{render_items(latest)}</section>'
-            f'<section class="archive"><h2>Past issues</h2><ul>{rows}</ul></section>')
+            + (f'<section class="archive"><h2>Recent issues</h2><ul>{recent}</ul>{more}</section>' if recent else ""))
     (OUT / "index.html").write_text(page(cfg, cfg["name"], cfg["tagline"], body, "", ""), encoding="utf-8")
+
+    months, current = [], None
+    for i in issues:
+        label = f'{i["day"]:%B} {i["day"].year}'
+        if label != current:
+            months.append(f'{"</ul>" if current else ""}<h3>{label}</h3><ul>')
+            current = label
+        months.append(row(i))
+    body = (f'<header class="mast small"><p class="name"><a href="./">{e(cfg["name"])}</a></p></header>'
+            f'<section class="archive"><h2>All issues</h2>{"".join(months)}</ul></section>'
+            '<p class="note"><a href="./">Latest brief</a></p>')
+    (OUT / "archive.html").write_text(
+        page(cfg, f'{cfg["name"]}: all issues', cfg["tagline"], body, "", "archive.html"), encoding="utf-8")
+
+    email_dir = OUT / "email"
+    email_dir.mkdir(exist_ok=True)
+    (email_dir / "latest.json").write_text(json.dumps(email_issue(cfg, latest)), encoding="utf-8")
 
     site = cfg.get("site_url", "").rstrip("/")
     if site:

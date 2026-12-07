@@ -60,3 +60,27 @@ domain is registered and pointed at GitHub Pages.
 
 Items appear in the order listed. The first item's headline is the issue's title in the
 archive and the feed.
+
+## Email delivery (Kit)
+
+`build.py` also writes the newest issue as an email to `docs/email/latest.json`, with inline
+styles. `send_kit.py` runs after the build in the publish workflow and hands that email to
+Kit. It skips itself unless all of these are true: the `KIT_API_KEY` repository secret is
+set, the newest issue is dated today in Central time, and Kit has no broadcast with the same
+subject yet.
+
+Set up once:
+
+1. In Kit, make a form and copy its numeric id. Set `signup_action` in `config.json` to
+   `https://app.kit.com/forms/<FORM_ID>/subscriptions`. The site's form posts the field
+   `email_address`, which is the name Kit expects.
+2. In Kit, enter the postal address Kit puts in every email footer (the law requires one),
+   and authenticate the sending domain.
+3. Add the Kit API key as the repository secret `KIT_API_KEY`.
+4. Leave the repository variable `KIT_MODE` unset for the first days: each issue is saved
+   in Kit as a draft, so you can check it. Set `KIT_MODE` to `send` to have each issue
+   scheduled `kit_send_delay_minutes` (default 30) after it is built, which leaves time to
+   cancel it in Kit.
+
+Optional: `kit_template_id` in `config.json` picks a Kit email template other than the
+account default.

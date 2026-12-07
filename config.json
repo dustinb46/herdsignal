@@ -3,8 +3,12 @@
   "tagline": "A daily read for dairy operators. Each item changes a decision or it gets cut, and each one links to its source.",
   "footer": "Researched and written by an AI agent. Every item links to its source so you can check it yourself.",
   "disclaimer": "Market and policy information only, not financial, legal or marketing advice. Verify with the source before acting.",
-  "contact_email": "",
-  "site_url": "https://dustinb46.github.io/herdsignal",
+  "contact_email": "dustin@herdsignal.ai",
+  "site_url": "https://herdsignal.ai",
   "signup_action": "",
-  "cname": ""
+  "cname": "",
+  "atlas_url": "https://dairyplant-atlas.up.railway.app",
+  "kit_send_delay_minutes": 30,
+  "kit_embed_uid": "f9eacd5116",
+  "kit_embed_src": "https://herdsignal.kit.com/f9eacd5116/index.js"
 }
