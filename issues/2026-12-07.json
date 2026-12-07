@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-07",
+  "intro": "The year's books are starting to close, and three separate sets of them landed in the same week: USDA's December farm income forecast, the October federal order pool, and Europe's October farmgate price. Each one says the same thing in a different currency, that revenue slipped while the cost side and the pooling map kept moving.",
+  "items": [
+    {
+      "section": "Farm economy",
+      "headline": "USDA's December forecast cuts milk receipts $1.2 billion while farm expenses rise 5.6%",
+      "body": "USDA's Economic Research Service updated its 2026 farm sector forecast on December 2. Milk cash receipts are forecast to fall $1.2 billion, or 2.5 percent, from 2025 on lower prices, while total production expenses are forecast to rise $26.5 billion (5.6 percent) to $497.9 billion. Direct government farm payments are forecast at $43.6 billion, up $15.7 billion from 2025, and net farm income at $143.6 billion, down 11.8 percent.",
+      "why": "This is the official read on the gap you have been living with all year: a revenue line down 2.5 percent against a cost line up 5.6 percent, with government payments, not the market, filling the difference. If you are building a 2027 cash flow or taking it to a lender, those are the sector numbers it will be measured against.",
+      "url": "https://www.ers.usda.gov/topics/farm-economy/farm-sector-income-finances/farm-sector-income-forecast",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Milk price",
+      "headline": "The Pacific Northwest order pooled 22% less milk in October and its Class I use fell 45%",
+      "body": "USDA's October market summary shows the Pacific Northwest order (124) took in 407.1 million pounds of producer milk, down 22.1 percent from a year earlier, with Class I use at 77.4 million pounds, down 45.0 percent. The Mideast order fell 18.3 percent on receipts and 14.7 percent on Class I, while Upper Midwest receipts rose 73.6 percent and Southwest receipts rose 49.6 percent. October statistical uniform prices ranged from $15.91 in the Upper Midwest to $24.30 in Florida.",
+      "why": "Where milk is pooled decides whose producer price differential you are paid on, and these are not small shifts. A handler moving milk in or out of a pool changes your uniform price without any change in what your cows did, and an $8.39 spread between the highest and lowest order is the size of the prize.",
+      "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Global supply",
+      "headline": "Europe's farmgate rebound is stalling: October up 3.5%, November estimated up 0.5%",
+      "body": "The European Commission's Milk Market Observatory, in tables published December 4, puts the EU average raw milk price at 46.06 euros per 100 kilograms in October, up 3.5 percent from September after a 3.7 percent gain the month before. Its November estimate is 46.30 euros, a gain of just 0.5 percent. October still sat 12.1 percent below October 2025.",
+      "why": "Europe's farmgate price is the signal its farmers respond to, and a rebound that flattens at 0.5 percent is unlikely to pull much more milk out of a herd that USDA already expects to shrink another 1 percent next year. That keeps a lid on the EU supply that competes with you for Asian cheese and powder business.",
+      "url": "https://agriculture.ec.europa.eu/document/download/cd84dd7e-e105-4057-82d9-e1f9bcb5c153_en?filename=eu-raw-milk-prices_en.pdf",
+      "source_name": "the European Commission"
+    },
+    {
+      "section": "Policy",
+      "headline": "Texas now licenses screwworm inspectors, and its vet certificate rules carry penalties",
+      "body": "The Texas Animal Health Commission adopted rule changes that took effect November 26 and announced them December 1. A new subchapter sets the application, training and recordkeeping standards for an authorized New World screwworm Certified Inspector, with stated grounds for suspension and revocation. The old fees chapter was repealed and replaced with a chapter on certificates of veterinary inspection that covers electronic CVIs, state fees, and enforcement and penalty rules.",
+      "why": "Inspection is the bottleneck on moving animals out of a screwworm zone, and a licensed inspector pool is how that capacity grows. The same package puts your paperwork on electronic CVIs and attaches penalties to getting it wrong, which is worth reading before your next load crosses a restricted county line.",
+      "url": "https://www.tahc.texas.gov/news/2026/2026-12-01_430CommMtg_RuleAdopt.pdf",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Trade",
+      "headline": "A New Zealand forecaster cut its payout to $10.22 and the spot value of milk fell to $10.74",
+      "body": "Following Global Dairy Trade event 417, a New Zealand group that forecasts milk prices lowered its 2026/2027 season forecast to $10.22 per kilogram of milksolids, from a range of $10.07 to $10.51, down from the $10.55 it carried two weeks earlier. The spot value of New Zealand milk fell to $10.74 per kilogram of milksolids from $11.03. The overall GDT index at that event fell 3.6 percent, with butter down 6.1 percent and whole milk powder down 5.2 percent.",
+      "why": "The world's biggest exporter sets its own supply response off this number, and a payout forecast coming down 33 cents in two weeks on a falling fat market is the first thing that would slow New Zealand milk next season. With spot value still above the forecast, the cut is about where the market is heading, not where it is.",
+      "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Animal health",
+      "headline": "In 317 coliform mastitis cases, no arm cured more than a third of the infections",
+      "body": "A randomized trial allocated 317 cases of moderate clinical coliform mastitis to intramammary cefquinome (108 quarters), intramammary colistin sulphate (104), or both (105). Bacteriological cure at seven days was 21.1 percent, 31.1 percent and 20.8 percent, and clinical cure was 48.1 percent, 58.7 percent and 50.5 percent, with none of the differences statistically significant. On disk diffusion, 94.6 percent of the isolates were intermediate or resistant to colistin, and subsequent culling rates did not differ between groups.",
+      "why": "A fifth to a third bacteriological cure is the ceiling you are buying when you treat a moderate coliform case blind, and the authors' conclusion is that on-farm culture to direct the treatment beats broad-spectrum therapy, especially where cephalosporin resistance is present. Colistin is not an approved intramammary route in the United States, so the usable finding here is the cure rate, not the drug.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133825/",
+      "source_name": "PubMed"
+    },
+    {
+      "section": "Organic",
+      "headline": "Northeast organic reduced fat use rose 14.7% in October while organic whole milk slipped",
+      "body": "Federal Order 1 reports organic utilization by its regulated plants. In October 2026, organic reduced fat milk utilization was 20.33 million pounds, up from 17.73 million a year earlier, while organic whole milk was 18.48 million pounds, down from 18.73 million. The butterfat test on the reduced fat milk fell to 1.40 percent from 1.56 percent.",
+      "why": "Reduced fat has quietly passed whole milk as the larger organic fluid category in the Northeast order, and it is being standardized leaner than last year. That pulls organic cream out of the bottling plant and into whatever else the handler can sell it into, which is where your organic butterfat premium is decided.",
+      "url": "https://www.ams.usda.gov/mnreports/dybdairyorganic.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Technology",
+      "headline": "A milk ketone chip read beta-hydroxybutyrate off a smartphone photo",
+      "body": "Researchers built a microfluidic chip that measures beta-hydroxybutyrate in milk two ways at once, electrochemically and by color, using a single dye as both the electron mediator and the visual probe. Reported detection limits were 0.005 millimolar electrochemically and 0.009 millimolar from a smartphone image, with recoveries of 95.87 to 101.99 percent in spiked milk and an R-squared of 0.94 between the phone reading and the lab method.",
+      "why": "Milk ketone testing today either goes to a lab or rides on an in-line analyzer you do not own, and the usual knock on milk-based electrochemical sensors is that fat and protein foul the electrode. A matrix-tolerant chip that a phone can read is the shape of a parlor-side ketosis screen, though this is a bench result on spiked samples, not a validated cow-side test.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131623/",
+      "source_name": "PubMed"
+    }
+  ]
+}

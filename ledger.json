@@ -2272,5 +2272,53 @@
     "headline": "Injectable trace minerals at scours vaccination did not move colostral antibodies",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43123467/",
     "topic": "herd management"
+  },
+  {
+    "date": "2026-12-07",
+    "headline": "USDA's December forecast cuts milk receipts $1.2 billion while farm expenses rise 5.6%",
+    "url": "https://www.ers.usda.gov/topics/farm-economy/farm-sector-income-finances/farm-sector-income-forecast",
+    "topic": "farm economy"
+  },
+  {
+    "date": "2026-12-07",
+    "headline": "The Pacific Northwest order pooled 22% less milk in October and its Class I use fell 45%",
+    "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+    "topic": "milk price"
+  },
+  {
+    "date": "2026-12-07",
+    "headline": "Europe's farmgate rebound is stalling: October up 3.5%, November estimated up 0.5%",
+    "url": "https://agriculture.ec.europa.eu/document/download/cd84dd7e-e105-4057-82d9-e1f9bcb5c153_en?filename=eu-raw-milk-prices_en.pdf",
+    "topic": "global supply"
+  },
+  {
+    "date": "2026-12-07",
+    "headline": "Texas now licenses screwworm inspectors, and its vet certificate rules carry penalties",
+    "url": "https://www.tahc.texas.gov/news/2026/2026-12-01_430CommMtg_RuleAdopt.pdf",
+    "topic": "policy"
+  },
+  {
+    "date": "2026-12-07",
+    "headline": "A New Zealand forecaster cut its payout to $10.22 and the spot value of milk fell to $10.74",
+    "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+    "topic": "trade"
+  },
+  {
+    "date": "2026-12-07",
+    "headline": "In 317 coliform mastitis cases, no arm cured more than a third of the infections",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133825/",
+    "topic": "animal health"
+  },
+  {
+    "date": "2026-12-07",
+    "headline": "Northeast organic reduced fat use rose 14.7% in October while organic whole milk slipped",
+    "url": "https://www.ams.usda.gov/mnreports/dybdairyorganic.pdf",
+    "topic": "organic"
+  },
+  {
+    "date": "2026-12-07",
+    "headline": "A milk ketone chip read beta-hydroxybutyrate off a smartphone photo",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131623/",
+    "topic": "technology"
   }
 ]
