@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-08",
+  "intro": "Congress put a negotiated farm bill on the table over the weekend, and its dairy subtitle does more to the machinery behind your milk check than to the safety net sitting on top of it. The rest of the day is counts that moved: Irish milk down again, 108,189 more cows consented in New Zealand's biggest dairy region, 137 screwworm premises in Texas, and a butter market making fresh lows on the first session of the week.",
+  "items": [
+    {
+      "section": "Policy",
+      "headline": "Negotiated farm bill text is out, and the dairy subtitle kills the DMC administrative fee",
+      "body": "On December 6 the chairmen and ranking members of the House and Senate agriculture committees released negotiated text for the Farm, Food, and National Security Act of 2026 and called on Congress to pass it. The dairy subtitle terminates the administrative fee for operations participating in Dairy Margin Coverage, removes the sunset date on the Dairy Forward Pricing Program and reauthorizes the Dairy Indemnity Payment Program and the Dairy Promotion and Research Board through 2031. A separate section directs Dairy Revenue Protection to apply its yield adjustment factor on a national basis starting with the 2028 reinsurance year.",
+      "why": "This is the first text both chambers' leaders have agreed on, so it is the version your 2027 signup decisions should be read against. A free DMC enrollment and a national yield adjustment factor on Dairy Revenue Protection change the arithmetic on both of the federal tools most operations actually carry, and neither change exists until a floor vote happens.",
+      "url": "https://www.agriculture.senate.gov/newsroom/rep/press/release/senate-and-house-ag-committee-leaders-release-negotiated-farm-bill-call-on-congress-to-act",
+      "source_name": "the Senate Agriculture Committee"
+    },
+    {
+      "section": "Milk check",
+      "headline": "The farm bill would make processors file their costs, and put the make allowance record on a two-year clock",
+      "body": "Section 1202 of the negotiated text requires manufacturers to report production cost and yield information for all products produced in the same facility to the Agricultural Marketing Service. It also requires the Secretary to publish a report every two years on the data used to set minimum prices for Class III or Class IV milk under a federal milk marketing order, to inform any future changes to make allowances.",
+      "why": "Make allowances are the processing costs subtracted from product prices before your Class III and Class IV milk is priced, and the ones in force were built from numbers processors volunteered. A mandatory, facility-level cost and yield filing plus a standing biennial report is the evidence base any future hearing on those deductions would argue from, which means the next move in make allowances gets decided on audited data rather than on who showed up.",
+      "url": "https://www.agriculture.senate.gov/imo/media/doc/new_section_farm_bill.pdf",
+      "source_name": "the Senate Agriculture Committee"
+    },
+    {
+      "section": "Inputs",
+      "headline": "The bill creates a feed additive category that skips the animal drug route",
+      "body": "Section 12626 of the bill text adds a new term to the Federal Food, Drug, and Cosmetic Act: a zootechnical animal food substance, defined as something added to animals' feed or drinking water that is intended to affect the byproducts of digestion, reduce foodborne pathogens of human health significance, or alter the animal's gastrointestinal microbiome, and that achieves its effect solely within the gastrointestinal tract. Such a substance is deemed a food additive and enters commerce under section 409 rather than as a new animal drug. Hormones, ionophores, and anything intended to diagnose, treat or prevent disease are excluded.",
+      "why": "Methane inhibitors and gut microbiome products have been queued behind the new animal drug application process, which is the slow and expensive path, and that queue is why your nutritionist's list of available additives is shorter than the research literature. Routing them through a food additive petition is the change that decides how quickly the next one can actually be sold to you.",
+      "url": "https://www.agriculture.senate.gov/imo/media/doc/farm_food_and_national_security_act_of_2026.pdf",
+      "source_name": "the Senate Agriculture Committee"
+    },
+    {
+      "section": "Food safety",
+      "headline": "FDA calls six months of one plant's milk powder adulterated and says the recall was too narrow",
+      "body": "FDA published a warning letter on December 1 covering a cooperative's Turlock, California milk powder plant, inspected January 6 through February 10, 2026. The agency determined that powders processed there from August 7, 2025 to February 5, 2026 are adulterated, citing a failure to follow written corrective action procedures after a dryer fire suppression activation, a baghouse breach and a sifter repair. The firm's own records showed at least 53 laboratory-confirmed Salmonella detections in the plant environment over that window, and ten lots of nonfat dry milk tested positive for Salmonella Cubana. FDA twice recommended recalling everything made in the window, the firm recalled two production periods instead, and the letter states that FDA does not find the technical information provided sufficient to support limiting the recommended recall scope.",
+      "why": "This is the clearest statement yet of what FDA expects after a wet or thermal event in a dryer: cleaning and sanitizing, a root cause investigation, and a recall scoped to the whole affected production window rather than to the lots that happened to test positive. If your milk goes to a powder plant, that standard is now the one your buyer's insurer, auditor and customers will read it against.",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/california-dairies-inc-728169-07242026",
+      "source_name": "FDA"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Texas is up to 137 screwworm premises across 34 counties",
+      "body": "The Texas Animal Health Commission's status page puts the 2026 outbreak at 34 Texas counties with a confirmed New World screwworm detection and 137 premises with at least one detection. Movement restrictions remain in place in parts of 50 counties, and the most recent zone action, a second modified executive director order dated December 4, covers Dimmit, Frio, La Salle and Zavala counties.",
+      "why": "The county list tells you where the paperwork applies, but the premises count is the better read on how dense detections are getting inside those zones, and it is the number that drives demand for the inspectors who have to clear your animals. Zone boundaries are still being redrawn order by order rather than on a schedule, so the map you checked last week is not the one your next load moves under.",
+      "url": "https://www.tahc.texas.gov/emergency/nws.html",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Global supply",
+      "headline": "Irish milk intake fell 4.5% in October while the fat test rose to 5.08%",
+      "body": "Ireland's Central Statistics Office reported on December 7 that domestic milk intake by processors and cooperatives was an estimated 674.3 million litres in October, down 31.7 million litres or 4.5 percent from October 2025. Fat content rose to 5.08 percent from 4.87 percent and protein to 4.09 percent from 3.99 percent. Butter output was 26,000 tonnes against 25,800 a year earlier, while skim milk powder production fell to 8,000 tonnes from 8,500. Intake for January through October came to 7.87 billion litres, down 206.3 million litres or 2.6 percent.",
+      "why": "Ireland is a butter and powder exporter that bids against US product in the same export accounts, and this is less milk being steered into fat rather than skim: butter held while powder output was cut. A 2.6 percent smaller Irish year, with that mix, takes European skim powder out of the market faster than it takes out European butter.",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-ms/milkstatisticsoctober2026/",
+      "source_name": "Ireland's Central Statistics Office"
+    },
+    {
+      "section": "Global supply",
+      "headline": "New Zealand's biggest dairy region has consented 108,189 more cows in under two years",
+      "body": "Figures from DairyNZ and the farm consultancy Agri Intel, reported December 4, count 108,189 additional cows consented through discharge consents in Canterbury between January 1, 2025 and October 13, 2026, covering 74 existing farms and 100 new conversions. That is an 11 percent increase on the region's 2025/26 herd. Of the total, 85,812 cows, almost 80 percent, sit in the Ashburton and Selwyn districts, and only 16 percent of the consented cows are currently being milked. A rule change effective January 1, 2025 removed the need for a specific land use consent to convert to dairying, so conversions now run through discharge consents.",
+      "why": "Only one cow in six of that total is milking today, so this is a supply pipeline rather than milk already in the vat, and the people who compiled it expect it to build over the next one to three seasons. New Zealand milk is what your export customers price against, and this is the clearest count yet of how much additional New Zealand milk is already permitted.",
+      "url": "https://www.rnz.co.nz/news/environment/3006438/staggering-concern-as-canterbury-consents-108-000-more-cows",
+      "source_name": "RNZ"
+    },
+    {
+      "section": "Markets",
+      "headline": "Butter closed at $1.23 Monday while powder bounced 3 cents",
+      "body": "CME cash butter fell 1.75 cents on Monday, December 7, to $1.23 a pound on 10 sales ranging from $1.2275 to $1.24. Nonfat dry milk gained 3 cents to $1.95 on two sales. Forty-pound cheese blocks slipped three quarters of a cent to $1.55 on a single sale, while barrels held at $1.5650 and dry whey held at 90 cents, both without a trade. Thirteen sales were reported across the complex.",
+      "why": "Butter and powder are the two halves of Class IV and they moved opposite ways again, with the fat side setting fresh lows in the month that normally carries the strongest butter demand of the year. A butterfat check built on a $1.23 market is a different budget than one built on last winter's, and the powder gain came on two loads, which is a price without much depth behind it.",
+      "url": "https://brownfieldagnews.com/news/cheese-blocks-lower-while-nonfat-dry-milk-posts-gains-monday-at-cme/",
+      "source_name": "Brownfield Ag News"
+    }
+  ]
+}
