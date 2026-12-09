@@ -2368,5 +2368,59 @@
     "headline": "Butter closed at $1.23 Monday while powder bounced 3 cents",
     "url": "https://brownfieldagnews.com/news/cheese-blocks-lower-while-nonfat-dry-milk-posts-gains-monday-at-cme/",
     "topic": "markets"
+  },
+  {
+    "date": "2026-12-09",
+    "headline": "The Q4 supply call has US milk up 2% next year on a bigger herd",
+    "url": "https://www.dairyreporter.com/Article/2026/12/09/protein-rich-dairy-demand-surges-as-global-milk-supply-growth-slows/",
+    "topic": "global supply"
+  },
+  {
+    "date": "2026-12-09",
+    "headline": "The global dairy index rose 1.4% in November and is still 12.1% below last year",
+    "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
+    "topic": "milk price"
+  },
+  {
+    "date": "2026-12-09",
+    "headline": "A dog in Brewster County put the Big Bend under a new screwworm zone Tuesday",
+    "url": "https://www.tahc.texas.gov/regs/pdf/2026-12-08_NWS_EDO_BrewsterPresidio.pdf",
+    "topic": "animal health"
+  },
+  {
+    "date": "2026-12-09",
+    "headline": "A 4.8 meter gap between positive and negative cattle held BLV out for ten years",
+    "url": "https://doi.org/10.1007/s11259-026-11665-8",
+    "topic": "animal health"
+  },
+  {
+    "date": "2026-12-09",
+    "headline": "Cows flagged at ketosis risk gave 3.14 kilograms a day more milk, and 5.21 at the top end",
+    "url": "https://doi.org/10.1016/j.prevetmed.2026.107090",
+    "topic": "herd management"
+  },
+  {
+    "date": "2026-12-09",
+    "headline": "Resting calves 24 or 72 hours before processing bought nothing at the feedyard",
+    "url": "https://doi.org/10.1093/jas/skag395",
+    "topic": "beef on dairy"
+  },
+  {
+    "date": "2026-12-09",
+    "headline": "Measured downwind, dairies put out less than half the ammonia per unit of methane that feedlots do",
+    "url": "https://doi.org/10.1021/acs.est.6c13233",
+    "topic": "inputs"
+  },
+  {
+    "date": "2026-12-09",
+    "headline": "Two brands put $2.8 million into manure and soil projects on two Indiana dairies",
+    "url": "https://www.prnewswire.com/news-releases/mars-and-danone-usa-launch-regenerative-agriculture-partnership-to-invest-in-us-dairy-farms-302959723.html",
+    "topic": "processing"
+  },
+  {
+    "date": "2026-12-09",
+    "headline": "Dry whey traded up to 92 cents Tuesday and powder has gained 6.5 cents in two sessions",
+    "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+    "topic": "markets"
   }
 ]

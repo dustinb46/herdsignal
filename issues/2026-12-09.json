@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-09",
+  "intro": "Protein keeps getting bid up while fat keeps sliding, and Tuesday's board put another two cents on whey and three and a half on powder. The forecast side of the market is already answering: the supply calls out this week have US milk growing about 2% next year, which is the ceiling on how far this recovery runs.",
+  "items": [
+    {
+      "section": "Markets",
+      "headline": "Dry whey traded up to 92 cents Tuesday and powder has gained 6.5 cents in two sessions",
+      "body": "Extra grade dry whey closed at $0.9200 on Tuesday, up 2 cents, after sitting at 90 cents on Monday. Grade A nonfat dry milk closed at $1.9850, up 3.5 cents on top of Monday's 3 cent gain. Cheese went the other way, with 40 pound blocks down a cent to $1.5400 and barrels unchanged at $1.5650, and butter held at $1.2300 for a second session.",
+      "why": "Whey and powder are the two components that pay outside the cheese yield, and both moving up at once lifts Class III and Class IV together while blocks stall. If you are deciding whether to price December and January milk, the protein side of the board is doing the work right now and the fat side is not.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Global supply",
+      "headline": "The Q4 supply call has US milk up 2% next year on a bigger herd",
+      "body": "Rabobank's Global Dairy Quarterly for the fourth quarter forecasts US milk output growing about 2% in 2027, driven by herd expansion, after output rose 2.4% year over year in October. It puts EU growth at 0.2% for 2027, New Zealand at roughly 1% for the 2026/2027 season, Brazil near 1.5%, Argentina at up to 1%, and China at 1.2% despite a shrinking herd.",
+      "why": "A 2% US supply response is the number that caps how far a protein-led price recovery can run, because it is domestic milk, not imports, that fills the powder and whey plants bidding components up today. The rest of the world is adding well under 1%, so the balance in 2027 turns mostly on whether US cow numbers keep climbing.",
+      "url": "https://www.dairyreporter.com/Article/2026/12/09/protein-rich-dairy-demand-surges-as-global-milk-supply-growth-slows/",
+      "source_name": "DairyReporter"
+    },
+    {
+      "section": "Milk price",
+      "headline": "The global dairy index rose 1.4% in November and is still 12.1% below last year",
+      "body": "The FAO dairy price index averaged 119.7 points in November, up 1.6 points (1.4%) from October but 12.1% under the same month in 2025. Skim milk powder led the month at 5.4% and whole milk powder gained 5.3%, while butter prices kept falling across major exporting regions and cheese eased marginally.",
+      "why": "The split you see on the CME, powder firm and butter weak, is a global split rather than a domestic quirk, which means export demand is unlikely to come rescue butterfat values this quarter. The 12.1% gap to last year is also the honest frame on the recovery: November was an improvement off a low base, not a return to 2025 money.",
+      "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
+      "source_name": "the FAO"
+    },
+    {
+      "section": "Animal health",
+      "headline": "A dog in Brewster County put the Big Bend under a new screwworm zone Tuesday",
+      "body": "New World screwworm was detected in a canine in Brewster County on December 8, and Texas animal health officials responded the same day with an executive director order designating parts of Brewster and Presidio counties as Infested Zone 55. A second order dated December 8 covers Jim Hogg and Zapata counties. The state now counts 35 Texas counties with a confirmed detection and 143 premises with at least one, up from 34 counties and 137 premises reported a day earlier.",
+      "why": "The zones have been filling in along the lower border, and this one jumps the cluster west into the Big Bend on the back of a companion animal rather than a cow, which is a reminder that the trigger for a new zone does not have to be livestock. Any warm blooded animal leaving a zone still needs a certified inspection and a movement certificate carrying the treatment product and official ID, so a new order can strand a scheduled load with no notice.",
+      "url": "https://www.tahc.texas.gov/regs/pdf/2026-12-08_NWS_EDO_BrewsterPresidio.pdf",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Animal health",
+      "headline": "A 4.8 meter gap between positive and negative cattle held BLV out for ten years",
+      "body": "In a ten year study on one commercial breeding herd, researchers kept bovine leukemia virus positive and negative cattle in separate sections of the same barn with a 4.8 meter corridor and a 4.8 meter empty pen as buffers, alongside colostrum management, calf segregation and strict needle and equipment hygiene. Across 21 rounds of PCR testing over the decade, not one initially negative cow converted to positive, despite high proviral load animals remaining in the herd and seasonal biting fly pressure.",
+      "why": "BLV is endemic in most US dairy herds and the usual advice is test and cull, which is expensive when a quarter or more of the milking string is positive. This says a fixed physical buffer plus the basic needle and colostrum discipline can hold the line inside one barn, which turns eradication into a pen assignment and a facility decision instead of a cull list.",
+      "url": "https://doi.org/10.1007/s11259-026-11665-8",
+      "source_name": "Veterinary Research Communications"
+    },
+    {
+      "section": "Herd management",
+      "headline": "Cows flagged at ketosis risk gave 3.14 kilograms a day more milk, and 5.21 at the top end",
+      "body": "Across 44,678 German Holstein cows on 508 farms and 6,013 German Simmental cows on 222 farms, between 30 and 299 days in milk, cows flagged at ketosis risk averaged 3.14 kilograms a day more energy corrected milk than cows not flagged. A quantile model found the association was larger among the highest producing cows, at 5.21 kilograms a day at the 90th percentile. Lameness cut energy corrected milk in low yielding cows but was associated with more milk at the highest Holstein quantiles, and overconditioning was negative in both breeds.",
+      "why": "A ketosis flag is not picking out your sick cows, it is picking out your biggest ones, so a protocol that pulls or dries off every flagged animal is taking the milk out of the tank along with the risk. The same reversal shows up on lameness at the high end, which is why a herd level screening threshold set on the average cow will misclassify the cows carrying the milk check.",
+      "url": "https://doi.org/10.1016/j.prevetmed.2026.107090",
+      "source_name": "Preventive Veterinary Medicine"
+    },
+    {
+      "section": "Beef on dairy",
+      "headline": "Resting calves 24 or 72 hours before processing bought nothing at the feedyard",
+      "body": "In a two year trial using 240 newly weaned steers hauled 1,200 kilometers (16 hours), cattle were processed on arrival or rested 24 or 72 hours with hay, water and mineral before processing. Final body weight, average daily gain, intake and gain to feed did not differ. Respiratory disease signs ran 12.5%, 17.5% and 23.7% for no rest, 24 hours and 72 hours (standard error 5.4, not statistically different), and the rested groups showed higher cortisol and higher NEFA and beta-hydroxybutyrate at processing.",
+      "why": "If you sell day old or weaned beef cross calves, this is the receiving practice your buyer may be charging you for, and it did not pay in gain, feed conversion or pulls. The metabolite results point the other way, that holding freshly hauled calves off feed and off processing lets them keep mobilizing fat, which is an argument for getting them through the chute and onto feed rather than letting them sit.",
+      "url": "https://doi.org/10.1093/jas/skag395",
+      "source_name": "the Journal of Animal Science"
+    },
+    {
+      "section": "Inputs",
+      "headline": "Measured downwind, dairies put out less than half the ammonia per unit of methane that feedlots do",
+      "body": "A mobile lab sampled downwind of three dairies and three beef cattle facilities in the Denver-Julesburg Basin and found the ammonia to methane enhancement ratio was 0.42 at dairies against 0.95 at the beef yards. Fluxes across the facilities came to 820 plus or minus 600 grams per hectare per hour of methane and 883 plus or minus 500 grams per hectare per hour of ammonia. The ammonia had a near ground lifetime against deposition of 6.6 minutes, with a 95% confidence interval of 3.4 to 11.4 minutes.",
+      "why": "A 6.6 minute deposition lifetime means most of the nitrogen leaving your lagoon and alleys lands within sight of the barn, not downrange, which cuts both ways: it is your nitrogen loss to account for in a nutrient plan, and it is your neighbor's complaint. The two very different ratios also mean regulators can now separate dairy from feedlot in regional nitrogen attribution rather than assigning both a single cattle emission factor.",
+      "url": "https://doi.org/10.1021/acs.est.6c13233",
+      "source_name": "Environmental Science and Technology"
+    },
+    {
+      "section": "Processing",
+      "headline": "Two brands put $2.8 million into manure and soil projects on two Indiana dairies",
+      "body": "A yogurt company and a confectionery company that buy milk and cream off the same Indiana dairies announced a joint $2.8 million investment on December 8 covering manure management and soil health projects at two of those farms. The release says the money is meant to cover the upfront cost of the projects, and does not describe any per hundredweight payment or ongoing practice premium.",
+      "why": "This is the live question on practice change finance, which is who pays the capital cost, and the answer here is the brand at the far end of the supply chain rather than the farm or a cost share program. It is also the shape to watch for in your own contract talks: capital for a specific project on specific farms, not a premium on the milk price that every patron gets.",
+      "url": "https://www.prnewswire.com/news-releases/mars-and-danone-usa-launch-regenerative-agriculture-partnership-to-invest-in-us-dairy-farms-302959723.html",
+      "source_name": "PR Newswire"
+    }
+  ]
+}
