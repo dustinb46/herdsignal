@@ -2422,5 +2422,65 @@
     "headline": "Dry whey traded up to 92 cents Tuesday and powder has gained 6.5 cents in two sessions",
     "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
     "topic": "markets"
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Powder closed back over $2 after a third straight 3.5 cent gain",
+    "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+    "topic": "milk price"
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "The survey cheddar price fell 2.9 cents while the survey whey price rose again",
+    "url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
+    "topic": "milk check"
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Butter went back into the storage centers at 7.2 million pounds in one week",
+    "url": "https://www.ams.usda.gov/mnreports/ams_1095.pdf",
+    "topic": "inventories"
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Vaccinating the cow against rotavirus cut calf diarrhea deaths 83% in field trials",
+    "url": "https://doi.org/10.2460/javma.26.08.0647",
+    "topic": "animal health"
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Twelve weeks on clean feed cut PFOS in milk by only 45%",
+    "url": "https://doi.org/10.1080/19440049.2026.2754448",
+    "topic": "food safety"
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "FDA gives the mandatory GRAS rule another 30 days, to January 8",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/html/2026-24900.htm",
+    "topic": "policy"
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "EPA pulled refrigerated trailers out of the refrigerant leak repair rules",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/html/2026-24939.htm",
+    "topic": "policy"
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "California awarded $38.5 million for manure projects on 31 dairies",
+    "url": "https://www.prnewswire.com/news-releases/cdrf-and-cdfa-announce-38-5-million-in-dairy-plus-program-awards-to-advance-farm-innovation-and-long-term-dairy-viability-302959997.html",
+    "topic": "inputs"
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Slow growing heifers lost 796 kilograms of first lactation milk, fast growing ones lost two months of herd life",
+    "url": "https://doi.org/10.1017/s0022029926102891",
+    "topic": "herd management"
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "US whole milk powder is the dearest in the world while US butter is the cheapest",
+    "url": "https://agriculture.ec.europa.eu/document/download/c9474932-d061-4169-80f1-38951aa8615e_en?filename=dashboard-dairy_en.pdf",
+    "topic": "trade"
   }
 ]
