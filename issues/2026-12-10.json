@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-10",
+  "intro": "The two halves of the milk check moved apart again on Wednesday: powder added a third straight gain and closed back over $2, while the survey price for cheddar fell and butter piled back into the coolers. Two federal deadlines also now land on January 8, one on feed and ingredient approvals and one on refrigerated freight.",
+  "items": [
+    {
+      "section": "Milk price",
+      "headline": "Powder closed back over $2 after a third straight 3.5 cent gain",
+      "body": "Grade A nonfat dry milk closed at $2.0200 a pound at the CME on Wednesday, up another 3.5 cents. With Monday's 3 cent gain and Tuesday's 3.5 cents, powder has added 10 cents in three sessions off Friday's $1.9200 close. Butter sat unchanged at $1.2300 for a third day and dry whey held at 92 cents.",
+      "why": "Powder has been setting the Class I mover all year and it carries the protein side of Class IV, so a 10 cent run in three days is real money on a December check. It also means pricing January milk off last week's board understates where the market is.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Milk check",
+      "headline": "The survey cheddar price fell 2.9 cents while the survey whey price rose again",
+      "body": "For the sales week ending December 5, surveyed 40 pound cheddar blocks averaged $1.6200 a pound on 10,175,549 pounds, down 2.9 cents. Dry whey averaged 78.5 cents on 8,383,902 pounds, up 2.1 cents, and surveyed butter rose 1.7 cents to $1.3398 on 2,641,525 pounds.",
+      "why": "These are the prices that feed the Class III and Class IV formulas, not the spot board, and this week they pull opposite ways: cheese takes value off your protein pound while whey puts some back on other solids. The cheese sales volume held above 10 million pounds, so the drop is not a thin trade.",
+      "url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Inventories",
+      "headline": "Butter went back into the storage centers at 7.2 million pounds in one week",
+      "body": "Butter in the selected storage centers stood at 32,227,000 pounds on December 7, against 25,040,000 pounds on December 1, a gross build of 7,187,000 pounds, or 29%, in the first week of the month. Cheese in the same centers slipped 609,000 pounds, about 1%.",
+      "why": "November emptied those coolers for the holiday pull, and the first week of December put a large share of it straight back. Churns are running ahead of what the market is taking, which gives butterfat little reason to rally into January.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1095.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Vaccinating the cow against rotavirus cut calf diarrhea deaths 83% in field trials",
+      "body": "A systematic review and meta-analysis in the Journal of the American Veterinary Medical Association pooled 20 studies covering 33 trials of bovine rotavirus vaccination in cows. In field trials, cow vaccination was associated with a 63% reduction in neonatal calf diarrhea illness and an 83% reduction in mortality. In experimental infection studies the reductions were 35.6% and 13.1%. The authors flag low study enrollment and extraction bias as limitations.",
+      "why": "The gap between the two settings is the useful part: the vaccine performs far better on working farms than under deliberate challenge, which is the opposite of how most products read. That is an argument for defending the dry cow scours line when you cut the herd health budget.",
+      "url": "https://doi.org/10.2460/javma.26.08.0647",
+      "source_name": "the Journal of the American Veterinary Medical Association"
+    },
+    {
+      "section": "Food safety",
+      "headline": "Twelve weeks on clean feed cut PFOS in milk by only 45%",
+      "body": "Researchers at Wageningen Food Safety Research dosed four dairy cows daily for 28 days with a mixture of PFAS, roughly 10 micrograms of each compound and about 15 micrograms of PFOS. Two cows were then held on clean feed for 12 more weeks, and PFOS in their milk and tissues fell 45%. PFOS, PFNA, PFHxS, PFHpS and the longer chain carboxylic acids accumulated in tissue and milk, while PFOA and GenX did not accumulate at all and left through urine. Among the compounds that did accumulate, liver carried the highest levels, then kidneys, plasma and muscle.",
+      "why": "If a well, a field or a feed ingredient turns out to carry PFOS, cutting the exposure does not clear the bulk tank on any useful timetable: three months of clean feed left about half of it in the milk. The tissue ranking also puts cull cow revenue in the same problem.",
+      "url": "https://doi.org/10.1080/19440049.2026.2754448",
+      "source_name": "Food Additives and Contaminants: Part A"
+    },
+    {
+      "section": "Policy",
+      "headline": "FDA gives the mandatory GRAS rule another 30 days, to January 8",
+      "body": "FDA extended the comment period on its August 11 proposed rule, Substances Generally Recognized as Safe, by 30 days after requests for more time. Comments are now due January 8, 2027, under docket FDA-2025-N-3262. The proposal would require that GRAS notices be submitted to FDA for a human or animal food substance claimed to be generally recognized as safe under the conditions of its intended use.",
+      "why": "Self affirmed GRAS is how a large share of feed additives, processing aids and dairy ingredients reach the market today, with no filing at all. If notices become mandatory, some products get withdrawn rather than filed, and the ones that stay carry the filing cost in their price.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/html/2026-24900.htm",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Policy",
+      "headline": "EPA pulled refrigerated trailers out of the refrigerant leak repair rules",
+      "body": "EPA finalized an exemption for road and intermodal container transport refrigeration units from the leak repair requirements it set under the American Innovation and Manufacturing Act. The agency says its 2024 rule swept in any appliance holding 15 pounds or more of refrigerant without intending to cover these units. EPA puts the present value of the avoided cost at about $490 million at a 3% discount rate, or $320 million at 7%, across 2027 to 2050. The rule takes effect January 8, 2027.",
+      "why": "Every reefer load of cheese, butter, cream and packaged milk was on course for leak inspection, recordkeeping and repair deadlines on the trailer unit, and that cost would have arrived in your freight rate rather than on anyone's desk. General freight trucking and grocery wholesalers are both named among the affected sectors.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/html/2026-24939.htm",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Inputs",
+      "headline": "California awarded $38.5 million for manure projects on 31 dairies",
+      "body": "The California Dairy Research Foundation and the state agriculture department announced $38.5 million in federal awards for 31 on farm projects in the third Dairy Plus funding cycle, covering vermifiltration, flocculant assisted solid liquid separation and similar systems. Work is expected to begin in March 2027. Since 2023 the program has put $75.2 million into 61 projects against $53 million in farmer matching money, and the foundation estimates the new round at 157,720 metric tons of carbon dioxide equivalent a year.",
+      "why": "Across the program, farmers and partners have contributed about 70 cents for every dollar awarded, so these are co funded capital projects rather than grants that cover the job. The practices on the list, water quality and nitrogen and salt handling, are the ones regulators are moving toward requiring anyway.",
+      "url": "https://www.prnewswire.com/news-releases/cdrf-and-cdfa-announce-38-5-million-in-dairy-plus-program-awards-to-advance-farm-innovation-and-long-term-dairy-viability-302959997.html",
+      "source_name": "PR Newswire"
+    },
+    {
+      "section": "Herd management",
+      "headline": "Slow growing heifers lost 796 kilograms of first lactation milk, fast growing ones lost two months of herd life",
+      "body": "Across 1,344 Holstein heifers on three French research farms, born between 2000 and 2021 and all bred before 19 months, four growth patterns were identified from daily body weights. Slow growers calved about 44 days later and produced 796 kilograms less 305 day milk and 53 kilograms less fat plus protein than fast growers. Fast growers, in turn, were likelier to leave the herd and lived about two months less than intermediate growers. Lifetime milk yield did not differ between the patterns.",
+      "why": "The study puts the decisive window at birth to one year, and says growth pushed past that buys early milk at the cost of herd life. If lifetime yield lands in the same place either way, then what you spent on heifer feed to get there is the number that decides it.",
+      "url": "https://doi.org/10.1017/s0022029926102891",
+      "source_name": "the Journal of Dairy Research"
+    },
+    {
+      "section": "Trade",
+      "headline": "US whole milk powder is the dearest in the world while US butter is the cheapest",
+      "body": "In quotations dated December 6, the European Commission puts US whole milk powder at $5,401 a metric ton against $3,950 in Oceania and $4,236 in the EU. US butter is quoted at $2,763 against $4,363 in the EU and $4,038 in Oceania. US skim milk powder, at $4,324, also sits above both the EU and Oceania.",
+      "why": "That pair of numbers marks out where export volume can and cannot go. Butterfat is the one solid the country can place cheaply right now, and anyone counting on powder exports to clear a December surplus is bidding against buyers who can source whole milk powder $1,451 a ton cheaper.",
+      "url": "https://agriculture.ec.europa.eu/document/download/c9474932-d061-4169-80f1-38951aa8615e_en?filename=dashboard-dairy_en.pdf",
+      "source_name": "the European Commission"
+    }
+  ]
+}
