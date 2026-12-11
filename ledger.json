@@ -2482,5 +2482,59 @@
     "headline": "US whole milk powder is the dearest in the world while US butter is the cheapest",
     "url": "https://agriculture.ec.europa.eu/document/download/c9474932-d061-4169-80f1-38951aa8615e_en?filename=dashboard-dairy_en.pdf",
     "topic": "trade"
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "USDA raised 2027 cheese and cut 2027 butter, and the all milk price did not move",
+    "url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf",
+    "topic": "milk price"
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "Barrels gained again Thursday and now trade 8.25 cents over blocks",
+    "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+    "topic": "markets"
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "The House adopted the farm bill rule 404 to 17",
+    "url": "https://rules.house.gov/bill/119/hr-11270",
+    "topic": "policy"
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "Salt substitutes become legal in standardized dairy products on Monday",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25229.htm",
+    "topic": "policy"
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "A cooperative's cheese plant faces a $1.5 million Clean Water Act penalty in Iowa",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25226.htm",
+    "topic": "processing"
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "Five workers took anthrax prophylaxis after opening a cow that died suddenly",
+    "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a1.htm",
+    "topic": "animal health"
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "A new midge borne virus is in European dairy herds, with abortions and a first human case",
+    "url": "https://doi.org/10.1002/rmv.70233",
+    "topic": "animal health"
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "Europe's own forecast hands the United States the export growth through 2035",
+    "url": "https://agriculture.ec.europa.eu/document/download/533be9a0-54e7-4b29-a3a9-b884f4343f3c_en?filename=agricultural-outlook-2026-report_en.pdf",
+    "topic": "trade"
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "Two accepted milk fever risk models, same rations, different answers",
+    "url": "https://doi.org/10.3390/vetsci13121365",
+    "topic": "herd management"
   }
 ]
