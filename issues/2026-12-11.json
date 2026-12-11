@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-11",
+  "intro": "Washington moved on dairy in three places at once: the House cleared the way for a farm bill vote, FDA locked in Monday as the day salt substitutes become legal in standardized dairy products, and the Justice Department put a $1.5 million wastewater penalty on a cooperative's plant. USDA's December forecast moved 2027 value the other way across the check, raising cheese and cutting butter, and left the all milk price exactly where it was.",
+  "items": [
+    {
+      "section": "Milk price",
+      "headline": "USDA raised 2027 cheese and cut 2027 butter, and the all milk price did not move",
+      "body": "In the December World Agricultural Supply and Demand Estimates, released Thursday, USDA raised the 2027 cheese price forecast to $1.6150 a pound from $1.5900 and cut the 2027 butter forecast to $1.4450 from $1.4650, citing high inventories and slow drawdown. Class III for 2027 goes to $17.10 from $16.85 and Class IV to $19.05 from $19.10. The changes offset exactly, so the all milk forecast holds at $20.50 for 2027 and $20.10 for 2026. Milk production was lowered slightly for both years on lower cow inventories and lower output per cow.",
+      "why": "Value keeps shifting from the fat side of the check to the protein side, and this is USDA writing it into the annual numbers rather than a one-week board move. A flat all milk forecast with Class III up and Class IV down means where your milk gets used, not the headline price, decides whether 2027 reads better or worse than this year.",
+      "url": "https://www.usda.gov/oce/commodity/wasde/wasde1226.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Markets",
+      "headline": "Barrels gained again Thursday and now trade 8.25 cents over blocks",
+      "body": "Cheese barrels closed up 2.5 cents at $1.5900 a pound at the CME on Thursday while 40 pound blocks slipped a quarter cent to $1.5075, putting barrels 8.25 cents above blocks. Blocks have fallen four sessions running, down 5 cents from Friday's $1.5575. Nonfat dry milk held at $2.0200 after three straight gains, butter lost a cent to $1.2200 and dry whey stayed at 92 cents.",
+      "why": "Blocks normally carry the premium, so a widening barrel premium says the pull is in process cheese and the whey stream behind it rather than in the block trade. The survey price that feeds Class III averages both, so a barrel-led cheese market props up your protein pound while the block market that most plants quote off keeps sliding.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Policy",
+      "headline": "The House adopted the farm bill rule 404 to 17",
+      "body": "The House agreed to H. Res. 1693, the rule providing for floor consideration of H.R. 11270, the Farm, Food, and National Security Act of 2026, by a record vote of 404 to 17 on Thursday, after carrying the previous question 409 to 8. The Rules Committee had reported the rule by voice vote on December 9 and filed it as H. Rept. 119-928.",
+      "why": "A 404 to 17 rule vote is not how a contested bill reaches the floor, so the fight that has held a farm bill up since 2018 is largely settled on the House side and passage is the next step. The dairy subtitle rides on this bill, and none of it changes your Dairy Margin Coverage decision before the December 18 election deadline, because the Senate has to act too.",
+      "url": "https://rules.house.gov/bill/119/hr-11270",
+      "source_name": "the House Rules Committee"
+    },
+    {
+      "section": "Policy",
+      "headline": "Salt substitutes become legal in standardized dairy products on Monday",
+      "body": "FDA confirmed December 14, 2026 as the effective date for the dairy standards of identity amendments in its October 13 final rule allowing salt substitutes in standardized foods, under docket FDA-2022-N-2226. Those provisions, in 21 CFR parts 131 and 133, had been left open because proper objections would have stayed them. Interested parties had until November 12 to object or request a hearing, and FDA says it received general comments but no objections and no hearing requests.",
+      "why": "From Monday, cheese and other standardized dairy products can be made with potassium chloride and other salt substitutes in place of some of the sodium chloride and still carry the standard name. Salt in cheese is a processing input, not a seasoning: it pulls moisture, controls the culture and sets the body, so plants reformulating for sodium will be working on yield and make times, and that is where it reaches milk pricing.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25229.htm",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Processing",
+      "headline": "A cooperative's cheese plant faces a $1.5 million Clean Water Act penalty in Iowa",
+      "body": "The Justice Department lodged a proposed consent decree on December 7 in United States v. Associated Milk Producers, Inc. in the Northern District of Iowa. The complaint alleges the cooperative violated the national pretreatment standards at 40 CFR part 403, violated its own discharge permit, caused or contributed to the City of Sanborn's permit violations, and broke the treatment agreement Iowa's Department of Natural Resources approved for its Sanborn plant. The decree requires injunctive relief and a $1,500,000 civil penalty. Public comment runs 30 days from Friday's notice.",
+      "why": "A cooperative's plant wastewater is a cost its members carry, so a $1.5 million penalty plus court-ordered work at one plant lands on the same balance sheet as the milk check. The other half matters for anyone shipping to a plant on a small municipal system: the plant's discharge put the town's own permit in violation, which is how one plant becomes a town-wide problem and a capital project nobody budgeted.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25226.htm",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Five workers took anthrax prophylaxis after opening a cow that died suddenly",
+      "body": "CDC reported that five workers at the Utah Veterinary Diagnostic Laboratory were exposed to Bacillus anthracis on February 9, 2026 while performing a necropsy on a beef cow from a southern Idaho farm where numerous adult cattle had died suddenly. Anthrax was not suspected, so staff wore coveralls and gloves and no other protective equipment. The necropsy was stopped when the spleen was found grossly enlarged with multiple hemorrhagic foci, and a Wyoming laboratory confirmed encapsulated, virulent B. anthracis by PCR on February 11. All five started oral antimicrobials, four completed two doses of anthrax vaccine, and none developed disease.",
+      "why": "The exposure happened because the pre-necropsy blood smear showed bacilli 6 to 10 micrometers long, against the 3 to 5 micrometers expected for anthrax, so the finding read as something else. CDC's advice is to keep a high index of suspicion whenever ruminants die suddenly without explanation, and to use a rapid antigen test or PCR before opening a carcass with acute bloat or incomplete rigor mortis. That decision gets made at the pit on a working dairy, not in a laboratory.",
+      "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7548a1.htm",
+      "source_name": "the CDC's Morbidity and Mortality Weekly Report"
+    },
+    {
+      "section": "Animal health",
+      "headline": "A new midge borne virus is in European dairy herds, with abortions and a first human case",
+      "body": "A review in Reviews in Medical Virology traces Shamonda virus, a midge borne orthobunyavirus of the Simbu serogroup first isolated from Nigerian cattle in the 1960s, from African curiosity to European outbreak. It emerged in June 2026 as an acute, non fatal, herd level illness in dairy cattle in southern Germany, Switzerland and France, and two genetically distinct clades, SHAV-EU1 and SHAV-EU2, have since spread across much of Germany and France and into other countries. Viral RNA has been found in the placentas and fetal organs of aborted calves and in the brains of horses with neurological disease, and the host range now includes sheep, goats, horses and alpacas. French authorities reported the first documented human infection on October 22, 2026, in a severely ill immunocompromised patient who died in early October, with causation still under investigation and no person to person spread reported.",
+      "why": "This is the Schmallenberg pattern again: a vector borne virus that moves through the herd fast and shows up months later in abortions and deformed calves. If you buy semen, embryos or breeding stock out of Germany or France, the testing and certification questions arrive long before the disease would, and a confirmed human case is what turns a livestock problem into an export restriction.",
+      "url": "https://doi.org/10.1002/rmv.70233",
+      "source_name": "Reviews in Medical Virology"
+    },
+    {
+      "section": "Trade",
+      "headline": "Europe's own forecast hands the United States the export growth through 2035",
+      "body": "The European Commission's Agricultural Outlook 2026-35, published December 8, projects EU raw milk production rising only 0.2% a year over the decade while US milk supply grows 0.9% a year and New Zealand's 1.4%. On that path the US share of world dairy commodity exports, measured in milk equivalent volume, climbs from 13% now to 17% by 2035, the EU share slips from 28% to 27% and New Zealand holds 25%. The Commission also expects 1.7 million fewer EU dairy cows by 2035, and EU milk yield growth slowing to 1.3% a year from 2.1% in the previous decade.",
+      "why": "Every powder, cheese and whey plant going up in this country is built on that export share, and this is the competitor's own planning document conceding it. The second half is the warning: EU fat and non fat solids per hundredweight keep climbing even as the herd shrinks, so Europe is not leaving the market, it is moving up it and selling fewer, dearer loads.",
+      "url": "https://agriculture.ec.europa.eu/document/download/533be9a0-54e7-4b29-a3a9-b884f4343f3c_en?filename=agricultural-outlook-2026-report_en.pdf",
+      "source_name": "the European Commission"
+    },
+    {
+      "section": "Herd management",
+      "headline": "Two accepted milk fever risk models, same rations, different answers",
+      "body": "A Monte Carlo study in Veterinary Sciences ran eight published prepartum rations, a control and a negative DCAD diet from each of four Ontario farms, through two published logistic regression models for clinical hypocalcemia risk, at 100,000 iterations each. Pooled across farms, Model 1 predicted 4.69% risk on the control diets against 2.72% on the negative DCAD diets, while Model 2 predicted 2.20% and 1.58%. The trials themselves observed 7.46% and 1.92%, so both models understated the benefit, and on one farm the two models disagreed on which diet carried the higher risk. The authors say the outputs should not be read as validated clinical probabilities.",
+      "why": "When a ration program or a consultant hands you a fresh cow risk number off a prepartum diet, this is how much of that number is the equation rather than the cows: the same eight rations, two accepted models, different answers and a different ranking. Urine pH and blood calcium on your own fresh cows are still the cheaper way to find out whether the anionic diet is paying for itself.",
+      "url": "https://doi.org/10.3390/vetsci13121365",
+      "source_name": "Veterinary Sciences"
+    }
+  ]
+}
