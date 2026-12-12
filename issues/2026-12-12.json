@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-12",
+  "intro": "The House finished its half of a farm bill on Friday morning, 376 to 43, and the Senate now holds the only remaining step. The markets spent the same week contradicting themselves: Midwest plants are offering milk at a discount while mozzarella runs short, churns are running seven days with butter near its low, and the retail dairy case deflated in November while the rest of the grocery bill went up.",
+  "items": [
+    {
+      "section": "Policy",
+      "headline": "The farm bill passed the House 376 to 43, and every no vote was Republican",
+      "body": "The House passed H.R. 11270, the Farm, Food, and National Security Act, on Friday at 10:53 a.m. Eastern by a recorded vote of 376 to 43, with 12 members not voting. The majority split: Republicans went 168 yea to 43 nay with 6 not voting, while Democrats voted 207 to 0 with 6 not voting, and the one independent voted yes. That is roll call 355 of the second session.",
+      "why": "A bill that carries the dairy subtitle just cleared the chamber where farm bills have died since 2018, and it did it with four fifths of the floor. The party arithmetic is the part to watch: the only resistance is inside the majority, so the Senate's version of this bill gets written against the same 43 votes, and until the Senate acts nothing in the dairy subtitle is law, including your Dairy Margin Coverage election, which still closes December 18 under existing rules.",
+      "url": "https://clerk.house.gov/Votes/2026355",
+      "source_name": "the Clerk of the House"
+    },
+    {
+      "section": "Animal health",
+      "headline": "A pig in Wilson County put Bexar County inside a screwworm quarantine",
+      "body": "The Texas Animal Health Commission signed a corrected executive director order on December 11 establishing Infested Zone 56 across parts of Atascosa, Bexar, Karnes and Wilson Counties, after New World screwworm was detected in a swine in Wilson County on December 10. The correction was issued because Karnes County had been left out of the original order. Inside the zone no warm blooded animal may move out without prior Commission authorization, animals must be inspected and treated and carry a permit or certificate issued by a Commission representative, and hides, carcasses and animal parts capable of hosting the fly must be inspected and treated before removal. Unauthorized movement carries administrative penalties, criminal prosecution, or both. The order took effect immediately and runs until the Commission releases the quarantine.",
+      "why": "Bexar County is San Antonio, so a quarantine that was a South Texas ranch problem is now drawn around a metropolitan county with the truck routes and sale barns that go with it. The detection being in a pig matters too: the order covers all warm blooded animals, not cattle, which means a dairy inside or adjacent to a zone is permitting cull cows, calves, and even carcass pickup through a state inspector, and that is a scheduling problem before it is a disease problem.",
+      "url": "https://www.tahc.texas.gov/regs/pdf/2026-12-11_NWS_EDO_AtascosaBexarKarnesMedina.pdf",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Markets",
+      "headline": "Central spot milk is trading under Class while mozzarella runs short",
+      "body": "USDA puts Class III spot milk in the Central region at $3.00 under Class to flat Class for the week of December 7 to 11, and describes trade activity as slow. Milk supplies are steady and spot loads remain accessible, with demand called muted on steady farm level production. In the Southwest, spot milk demand is light and balancing facilities are taking limited volumes, while more milk is moving into the Southeast. At the same time the report says cheese demand is firm, mozzarella supplies are tight on strong demand, and barrel demand is robust.",
+      "why": "A discount this deep alongside tight mozzarella means the constraint is vat capacity and labor, not milk: plants that want more cheese cannot make it, so they will not bid for the load. If you ship into the Upper Midwest or the Southwest and your base program has give in it, this is the week the handler stops paying you to find extra milk, and the January balancing charges get set against a market with no premium in it.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1100.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Processing",
+      "headline": "Churns are running seven days a week and butter still closed at $1.2350",
+      "body": "USDA reports many butter producers are running production seven days a week, export demand is strong, 82 percent butterfat spot loads are somewhat tight, and bulk butter overages run from 3 cents below to 5 cents above market across all regions. Grade AA butter closed at $1.2350 a pound at the CME on Friday, up 1.5 cents, with a weekly average of $1.2290, down 2.45 cents from the week before. The survey price in the same report, covering sales in the week ending December 5, was $1.3398 a pound on 2,641,525 pounds, about 10.5 cents above Friday's board.",
+      "why": "Every physical signal here says tight, and the price is still sitting near the bottom of the year, which is what happens when the plants answer strong demand by running flat out instead of bidding for cream. The survey number is the one that pays you, and it is running a dime above the board, so the butterfat line on your December check will read better than the headline butter price suggests, and worse the moment the churns get a day off.",
+      "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Demand",
+      "headline": "Retail dairy fell 0.7% in November while the rest of the grocery bill rose 0.6%",
+      "body": "The Bureau of Labor Statistics reported on December 10 that its index for dairy and related products fell 0.7 percent in November, seasonally adjusted, while food at home rose 0.6 percent. Cheese and related products fell 2.6 percent in the month and are down 1.2 percent over twelve months. Butter and margarine fell 0.8 percent in the month and are down 5.2 percent over twelve months. Milk went the other way, up 1.1 percent in the month and up 4.0 percent over twelve months. Dairy as a whole is up 1.1 percent over the year against 3.1 percent for food at home.",
+      "why": "The split at retail is the same split that is reshaping your milk check: fluid milk is the only part of the case still inflating, and the fat based items are the ones being discounted. Cheese retreating 2.6 percent in a single month is the piece to watch, because retail price cuts that deep in December usually mean the retailer is clearing inventory rather than chasing a holiday, and a cheese case that got cheap before Christmas does not pull hard in January.",
+      "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+      "source_name": "the Bureau of Labor Statistics"
+    },
+    {
+      "section": "Global supply",
+      "headline": "Britain lost 280 dairy farms in a year, and the exit rate went back to 4%",
+      "body": "AHDB's survey of major milk buyers, updated December 9, puts Great Britain at an estimated 6,730 dairy producers in October 2026, down 280 from a year earlier, a 4.0 percent fall. That follows three straight readings near 2.6 percent, at 7,040 in April 2025, 7,010 in October 2025 and 6,850 in April 2026, so the exit rate has roughly doubled in six months. GB producer numbers stood at 8,720 in October 2019, which makes the seven year decline 1,990 farms, or 22.8 percent.",
+      "why": "Britain is the counterexample to the argument that a shrinking farm count means shrinking milk, because deliveries have held up as the remaining herds got bigger, and that is the same consolidation arithmetic playing out here. The number that travels is the exit rate doubling after a year of poor farmgate prices, because it tells you how quickly a dairy region's processing base can lose its milk shed when margins stay negative, and British plants are now bidding for milk from a fifth fewer suppliers than they had in 2019.",
+      "url": "https://ahdb.org.uk/dairy/GB-producer-numbers",
+      "source_name": "AHDB"
+    },
+    {
+      "section": "Inputs",
+      "headline": "South American whey protein concentrate is showing up in the US spot market",
+      "body": "USDA reports buyers now see more availability for spot loads of 34 percent whey protein concentrate produced in South America, and says typical specification differences on those loads are a stopping point for some prospective US buyers. Domestic WPC 34 prices fell at the bottom of the range and were unchanged at the top, leaving a range of $2.30 to $3.20 a pound and a mostly series of $2.70 to $2.95, which moved lower at both ends. Loads destined for infant formula remain firm, demand is called strong, and some manufacturers report buyer hesitation at prices in the high $2s. WPC 80 demand is somewhat stronger at the mid $5s to high $7s with spot loads available, while whey protein isolate inventories stay tight.",
+      "why": "The whey stream has been carrying cheese plant economics all autumn, and this is the first sign that the import side has noticed: a domestic market where buyers balk in the high $2s is a market where a cheaper offshore load gets a hearing, specification problems and all. That reaches the farm through the other solids price, because a plant that has to discount its 34 percent to move it has less whey return to put behind the milk it buys.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1053.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Milk from quarters that went on to get Klebsiella was already less diverse two weeks earlier",
+      "body": "Researchers sampled Holstein cows in Quebec at the quarter level every two weeks for 14 months and characterized the bacterial community in 512 milk samples from cows that experienced Klebsiella pneumoniae clinical mastitis. Two weeks before the clinical case, milk from the quarters that would become infected had lower Shannon diversity than milk from quarters that stayed healthy. At the moment of infection that difference was gone. The association networks put the Klebsiella group in negative association with organisms matching UCG-005, unclassified Ruminococcaceae and Bacteroides.",
+      "why": "Klebsiella is the mastitis you treat least successfully and bed against hardest, and this says the quarter was already losing its resident community before anything showed in the bucket. The practical read is narrow but real: a diversity loss that appears two weeks out and vanishes at diagnosis explains why a milk culture at the clinical case tells you so little about why that quarter and not the next one, and it puts the useful intervention window before the first flake of bedding goes in.",
+      "url": "https://doi.org/10.1128/msphere.00744-26",
+      "source_name": "mSphere"
+    }
+  ]
+}
