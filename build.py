@@ -79,9 +79,22 @@ font:700 .85rem/1.15 var(--display);padding:.5rem .7rem .5rem 1.7rem;border-radi
 .archive time{font:600 1rem/1.6 var(--display);color:var(--soft)}
 .archive h3{font:700 1.15rem/1.2 var(--display);margin:2rem 0 .25rem;color:var(--soft)}
 .archive .more{margin:1rem 0 0;font:600 1rem/1.4 var(--display)}
+.search{margin:1.5rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.search label{flex-basis:100%;font:600 .95rem/1.3 var(--display)}
+.search input{font:inherit;font-size:1rem;padding:.55rem .75rem;border:1px solid var(--soft);border-radius:4px;background:transparent;color:inherit;flex:1;min-width:0;max-width:26rem}
+.search button{font:700 1rem/1 var(--display);padding:.75rem 1rem;border:0;border-radius:4px;background:var(--link);color:var(--bg);cursor:pointer}
+#results{margin-top:1.5rem}
+#results .count{font:600 1rem/1.4 var(--display);color:var(--soft);margin:0 0 .5rem}
+#results ol{list-style:none;margin:0;padding:0}
+#results li{display:grid;grid-template-columns:9.5rem 1fr;gap:0 1.5rem;padding:.9rem 0;border-bottom:1px solid var(--rule)}
+#results time{font:600 1rem/1.6 var(--display);color:var(--soft)}
+#results a{font:700 1.1rem/1.3 var(--display)}
+#results p{margin:.3rem 0 0;font-size:1rem;color:var(--soft)}
+#results mark{background:var(--tag);color:#1D2830;padding:0 .1em}
+.item:target{background:color-mix(in srgb,var(--tag) 14%,transparent)}
 footer{margin-top:3rem;color:var(--soft);font-size:.95rem;max-width:38rem}
 footer .disclaimer{font-size:.8rem;line-height:1.45;margin-top:1rem}
-@media (max-width:40rem){.item,.archive li{grid-template-columns:1fr}.item .tag{margin-bottom:.8rem}.signup input{min-width:0;flex:1}}
+@media (max-width:40rem){.item,.archive li,#results li{grid-template-columns:1fr}.item .tag{margin-bottom:.8rem}.signup input{min-width:0;flex:1}}
 """
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
@@ -281,9 +294,9 @@ def long_date(day):
 
 def render_items(issue):
     out = []
-    for item in issue["items"]:
+    for n, item in enumerate(issue["items"], 1):
         out.append(
-            '<article class="item">'
+            f'<article class="item" id="item-{n}">'
             f'<span class="tag">{e(item["section"])}</span><div>'
             f'<h3>{e(item["headline"])}</h3>'
             f'<p>{e(item["body"])}</p>'
@@ -359,6 +372,72 @@ def signup(cfg, prefix):
     return f'<p class="note">Email delivery is not open yet.{feed}</p>'
 
 
+def search_form(prefix):
+    """GET form to the archive page; it works without JavaScript (lands on the full list)."""
+    return (f'<form class="search" role="search" action="{prefix}archive.html" method="get">'
+            '<label for="q">Search past issues</label>'
+            '<input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" '
+            'placeholder="Try: Class III, Leprino, H5N1, DMC">'
+            '<button type="submit">Search</button></form>')
+
+
+# Runs on the archive page. Loads search.json only once someone searches, so the page
+# itself stays as light as before. Every word typed must appear in an item; headline
+# matches rank first, then newest. Results are built with DOM text nodes, never innerHTML.
+SEARCH_JS = r"""
+(function(){
+var form=document.querySelector('form.search'),box=document.getElementById('q'),out=document.getElementById('results'),
+list=document.getElementById('all-issues');if(!form||!box||!out)return;
+var data=null,loading=null,timer=null;
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+function load(){if(data)return Promise.resolve(data);if(loading)return loading;
+loading=fetch('search.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
+data=j.items.map(function(it){it.hn=norm(it.h);it.all=norm([it.s,it.h,it.b,it.w,it.src].join(' '));return it;});return data;});
+loading.catch(function(){loading=null;});return loading;}
+function el(t,c,txt){var x=document.createElement(t);if(c)x.className=c;if(txt!=null)x.textContent=txt;return x;}
+function marked(parent,text,terms){var low=norm(text),i=0;
+while(i<text.length){var best=-1,len=0;
+terms.forEach(function(t){var k=low.indexOf(t,i);if(k>-1&&(best<0||k<best)){best=k;len=t.length;}});
+if(best<0){parent.appendChild(document.createTextNode(text.slice(i)));break;}
+if(best>i)parent.appendChild(document.createTextNode(text.slice(i,best)));
+parent.appendChild(el('mark',null,text.slice(best,best+len)));i=best+len;}}
+function snippet(it,terms){var src=[it.b,it.w].join(' '),low=norm(src),at=-1;
+terms.forEach(function(t){var k=low.indexOf(t);if(k>-1&&(at<0||k<at))at=k;});
+if(at<0)return it.b.slice(0,180)+(it.b.length>180?'…':'');
+var a=Math.max(0,src.lastIndexOf(' ',Math.max(0,at-70))),b=src.indexOf(' ',Math.min(src.length,at+130));if(b<0)b=src.length;
+return (a>0?'…':'')+src.slice(a,b).trim()+(b<src.length?'…':'');}
+function show(q){var terms=norm(q).split(/\s+/).filter(function(t){return t.length>0;});
+out.textContent='';if(!terms.length){if(list)list.hidden=false;return;}
+if(list)list.hidden=true;out.appendChild(el('p','count','Searching…'));
+load().then(function(items){if(norm(box.value).trim()!==norm(q).trim())return;
+var hits=items.filter(function(it){return terms.every(function(t){return it.all.indexOf(t)>-1;});});
+hits.sort(function(x,y){var hx=terms.filter(function(t){return x.hn.indexOf(t)>-1;}).length,
+hy=terms.filter(function(t){return y.hn.indexOf(t)>-1;}).length;return hy-hx||(x.d<y.d?1:x.d>y.d?-1:0);});
+out.textContent='';var shown=hits.slice(0,50);
+out.appendChild(el('p','count',hits.length?(hits.length+(hits.length===1?' item':' items')+' mention “'+q.trim()+'”'+(hits.length>50?'. Showing the first 50, headline matches on top.':'')):'Nothing in past issues mentions “'+q.trim()+'”.'));
+var ol=el('ol');shown.forEach(function(it){var li=el('li'),d=new Date(it.d+'T12:00:00Z');
+li.appendChild(el('time',null,d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})));
+var div=el('div'),a=el('a');a.href='issues/'+it.d+'.html#item-'+it.n;marked(a,it.h,terms);div.appendChild(a);
+var p=el('p');marked(p,it.s+'. '+snippet(it,terms),terms);div.appendChild(p);li.appendChild(div);ol.appendChild(li);});
+out.appendChild(ol);}).catch(function(){out.textContent='';out.appendChild(el('p','count','Search could not load. Check your connection and try again.'));});}
+function run(){var q=box.value;var u=new URL(location.href);if(q.trim())u.searchParams.set('q',q);else u.searchParams.delete('q');
+history.replaceState(null,'',u);show(q);}
+form.addEventListener('submit',function(ev){ev.preventDefault();box.blur();run();});
+box.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(run,250);});
+box.addEventListener('focus',function(){load().catch(function(){});},{once:true});
+var start=new URLSearchParams(location.search).get('q');if(start){box.value=start;show(start);}
+})();
+"""
+
+
+def search_index(issues):
+    """Every published item, as rendered (repeats dropped), for the archive page search."""
+    items = [{"d": i["date"], "n": n, "s": it["section"], "h": it["headline"], "b": it["body"],
+              "w": it["why"], "src": it["source_name"]}
+             for i in issues for n, it in enumerate(i["items"], 1)]
+    return json.dumps({"items": items}, ensure_ascii=False, separators=(",", ":"))
+
+
 def page(cfg, title, desc, body, prefix, path):
     site = cfg.get("site_url", "").rstrip("/")
     og_url = f'<meta property="og:url" content="{e(site + "/" + path)}">' if site else ""
@@ -419,7 +498,8 @@ def build():
             f'<p class="pitch">{e(cfg["tagline"])}</p>{signup(cfg, "")}</header>'
             f'<section class="issue"><h2 class="date">{e(long_date(latest["day"]))}</h2>'
             f'<p class="intro">{e(latest["intro"])}</p>{render_items(latest)}</section>'
-            + (f'<section class="archive"><h2>Recent issues</h2><ul>{recent}</ul>{more}</section>' if recent else ""))
+            + (f'<section class="archive"><h2>Recent issues</h2><ul>{recent}</ul>{more}{search_form("")}</section>'
+               if recent else ""))
     (OUT / "index.html").write_text(page(cfg, cfg["name"], cfg["tagline"], body, "", ""), encoding="utf-8")
 
     months, current = [], None
@@ -430,8 +510,11 @@ def build():
             current = label
         months.append(row(i))
     body = (f'<header class="mast small"><p class="name"><a href="./">{e(cfg["name"])}</a></p></header>'
-            f'<section class="archive"><h2>All issues</h2>{"".join(months)}</ul></section>'
-            '<p class="note"><a href="./">Latest brief</a></p>')
+            f'<section class="archive"><h2>All issues</h2>{search_form("")}<div id="results" aria-live="polite"></div>'
+            f'<div id="all-issues">{"".join(months)}</ul></div></section>'
+            '<p class="note"><a href="./">Latest brief</a></p>'
+            f'<script>{SEARCH_JS}</script>')
+    (OUT / "search.json").write_text(search_index(issues), encoding="utf-8")
     (OUT / "archive.html").write_text(
         page(cfg, f'{cfg["name"]}: all issues', cfg["tagline"], body, "", "archive.html"), encoding="utf-8")
 
