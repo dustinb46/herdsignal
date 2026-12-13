@@ -103,6 +103,9 @@ all of them can use it, without naming or addressing any of them.
 - No first person: no "I", "we" or "our", and no anecdote or figure from any one farm.
 - No second person and no audience callouts: no "you", "your", "farmers should",
   "producers need to" or "for co-op staff". State the consequence and let readers apply it.
+- Report, do not editorialize: state the concrete fact or consequence plainly and
+  objectively, and let readers draw their own conclusion. No clever framing, metaphors,
+  verdicts or advice on what to do.
 - Say plainly what changes and for whom: the milk check, plant margins, cooperative pay
   prices, costs, rules, trade or competition. Name the mechanism, and use a number when the
   source gives one.
