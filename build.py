@@ -39,10 +39,14 @@ BODY_FIGURE_SHARE = 0.6      # share of figures repeated when the headline has n
 HOME_RECENT = 4              # past issues listed on the home page; the rest live on archive.html
 
 CSS = """
-:root{--bg:#F6F8F9;--ink:#1D2830;--soft:#55646E;--rule:#D3DADF;--tag:#F4C52B;--link:#2A6A3C;
+:root{--bg:#151D23;--ink:#EEF2F4;--soft:#A3B0B8;--rule:#33414B;--tag:#F4C52B;--link:#8FCB9B;color-scheme:dark;
 --display:"Archivo","Arial Narrow","Helvetica Neue",Arial,sans-serif;
 --text:"Source Serif 4","Iowan Old Style",Georgia,serif}
-@media (prefers-color-scheme:dark){:root{--bg:#151D23;--ink:#EEF2F4;--soft:#A3B0B8;--rule:#33414B;--link:#8FCB9B}}
+:root[data-theme=light]{--bg:#F6F8F9;--ink:#1D2830;--soft:#55646E;--rule:#D3DADF;--link:#2A6A3C;color-scheme:light}
+.page{position:relative}
+.theme{position:absolute;top:1rem;right:1.25rem;font:600 .85rem/1 var(--display);padding:.45rem .75rem;
+background:transparent;color:var(--soft);border:1px solid var(--rule);border-radius:999px;cursor:pointer}
+.theme:hover{color:var(--ink);border-color:var(--soft)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 var(--text)}
 .page{max-width:54rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
@@ -438,6 +442,19 @@ def search_index(issues):
     return json.dumps({"items": items}, ensure_ascii=False, separators=(",", ":"))
 
 
+# Dark by default for every reader. The toggle switches to light and remembers the
+# choice in this browser. The head script runs before paint so a light reader sees no dark flash.
+# Without JavaScript the page stays dark and the button stays hidden.
+THEME_HEAD = ("<script>try{if(localStorage.getItem('hs-theme')==='light')"
+              "document.documentElement.dataset.theme='light'}catch(e){}</script>")
+THEME_BUTTON = '<button class="theme" type="button" id="theme-toggle" hidden>Light mode</button>'
+THEME_JS = ("<script>(function(){var b=document.getElementById('theme-toggle'),r=document.documentElement;"
+            "function label(){b.textContent=r.dataset.theme==='light'?'Dark mode':'Light mode';}"
+            "b.hidden=false;label();b.addEventListener('click',function(){"
+            "if(r.dataset.theme==='light'){delete r.dataset.theme;try{localStorage.removeItem('hs-theme')}catch(e){}}"
+            "else{r.dataset.theme='light';try{localStorage.setItem('hs-theme','light')}catch(e){}}label();});})();</script>")
+
+
 def page(cfg, title, desc, body, prefix, path):
     site = cfg.get("site_url", "").rstrip("/")
     og_url = f'<meta property="og:url" content="{e(site + "/" + path)}">' if site else ""
@@ -448,8 +465,8 @@ def page(cfg, title, desc, body, prefix, path):
             f'<title>{e(title)}</title><meta name="description" content="{e(desc)}">'
             f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
             f'<meta property="og:type" content="article">{og_url}{feed}{FONTS}'
-            f'<style>{CSS}</style></head><body><div class="page">{body}'
-            f'{footer(cfg)}</div></body></html>')
+            f'<style>{CSS}</style>{THEME_HEAD}</head><body><div class="page">{THEME_BUTTON}{body}'
+            f'{footer(cfg)}</div>{THEME_JS}</body></html>')
 
 
 def footer(cfg):
