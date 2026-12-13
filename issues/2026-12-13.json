@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-13",
+  "intro": "The farm bill the House passed Friday carries more for dairy outside its dairy subtitle than inside it, including a second school meal channel for whole milk, a bigger SNAP dairy incentive, a statutory definition of natural cheese and indemnity language written for unweaned calves. In the physical market the week's limits were logistical, with a shortage of truck drivers holding dried product on the West Coast and contract commitments leaving almost nothing on the spot market.",
+  "items": [
+    {
+      "section": "Demand",
+      "headline": "Whole milk would reach school breakfast, and the SNAP dairy incentive would go to $50 million",
+      "body": "Section 12611 of the bill the House passed on December 11 extends the whole milk allowance in the National School Lunch Act to breakfasts served under the school breakfast program, and lets those schools apply the Food and Nutrition Service memorandum of January 14, 2026 on nondairy beverage requirements starting 10 days after enactment, until a breakfast rule takes effect. Section 4118 renames the Healthy Fluid Milk Incentives program the Dairy Nutrition Incentive Program, adds cheese (including nonstandardized cheese) and yogurt or other cultured products made from pasteurized cow's milk and judged a good source of protein, and raises the authorization from $20,000,000 to $50,000,000.",
+      "why": "School breakfast becomes a second federal meal channel able to serve whole milk, which carries the butterfat the earlier restriction kept out of school service. The incentive program's eligibility text limits purchases to products made from pasteurized cow's milk, so the additional $30,000,000 in authorized spending is pointed at cow's milk cheese and yogurt.",
+      "url": "https://www.congress.gov/119/bills/hr11270/BILLS-119hr11270eh.pdf",
+      "source_name": "the text of H.R. 11270 as passed the House"
+    },
+    {
+      "section": "Processing",
+      "headline": "\"Natural cheese\" would become a defined term in federal food law",
+      "body": "Section 12627 adds a definition of natural cheese to the Federal Food, Drug, and Cosmetic Act, covering product made by coagulating the protein of milk, skimmed milk, partly skimmed milk, cream, whey cream or buttermilk, or made under the standards of identity in part 133 of title 21. It excludes pasteurized process cheeses, process cheese foods, cheese spreads, blended cheeses, cold pack cheeses and grated American cheese food, defines milk by reference to 21 CFR 133.3 as including lacteal secretions from animals other than cows, bars use of the term on a label for anything outside the definition, and adds that labeling provision to the list subject to national uniformity.",
+      "why": "Every route in the definition begins with milk or a product obtained from milk, and milk is anchored to a lacteal secretion, so cheese built from casein made by fermentation would sit outside the term. The national uniformity amendment also closes the path for individual states to legislate their own version of the label.",
+      "url": "https://www.congress.gov/119/bills/hr11270/BILLS-119hr11270eh.pdf",
+      "source_name": "the text of H.R. 11270 as passed the House"
+    },
+    {
+      "section": "Policy",
+      "headline": "Livestock Indemnity Payments would get a weight class under 400 pounds and cover unweaned animals",
+      "body": "Section 1302 inserts \"including unweaned livestock\" into the livestock definition in the supplemental agricultural disaster assistance statute and directs the Secretary to establish Livestock Indemnity Program weight categories of less than 400 pounds and such other weights above 400 pounds as appropriate. The same section tells the Secretary to treat documentation showing probability or confirmation of an eligible attack as sufficient to qualify for payment, to accept proof of death that does not rely predominantly on subcutaneous hemorrhaging, and adds Mexican gray wolves and panthers to the listed predators.",
+      "why": "Statute binds the program in a way an administrative payment table does not, so eligibility for unweaned animals and a weight class below 400 pounds would be fixed in law. The evidence provisions set what documentation is sufficient for a depredation claim.",
+      "url": "https://www.congress.gov/119/bills/hr11270/BILLS-119hr11270eh.pdf",
+      "source_name": "the text of H.R. 11270 as passed the House"
+    },
+    {
+      "section": "Trade",
+      "headline": "China set a 2030 target of 70% milk self-sufficiency and about 50% on functional dairy ingredients",
+      "body": "Guidelines issued on December 8 by the Ministry of Industry and Information Technology and four other departments set 2030 goals for China's dairy industry: milk self-sufficiency above 70 percent, self-sufficiency of around 50 percent in key functional dairy ingredients, per capita dairy consumption above 47 kilograms a year against about 41 kilograms in 2025, and more than 90 percent of the raw milk used by dairy enterprises above a designated size coming from stable sources. The document sets out 20 tasks across six areas, including channelling production capacity into competitive regions and lowering carbon emissions per unit of output value.",
+      "why": "The ingredient target is written at about half of domestic need, which keeps the whey and dairy protein streams that United States plants ship sitting in China's import column through 2030. A consumption goal six kilograms per person above the 2025 level adds volume that a 70 percent self-sufficiency figure leaves partly to imports.",
+      "url": "https://english.www.gov.cn/news/202612/08/content_WS6b180012c6d00ca5f9a0ecdd.html",
+      "source_name": "the State Council of China"
+    },
+    {
+      "section": "Markets",
+      "headline": "High heat powder is trading 20 cents over low heat, and Eastern inventories are called extremely tight",
+      "body": "USDA's Eastern and Central nonfat dry milk report for week 50 holds high heat at $2.2000 to $2.3000 per pound, unchanged on the week, against $2.0000 to $2.1100 for low and medium heat. Eastern inventories are described as extremely tight and Central inventories as relatively constrained, with confectionery manufacturers raising production ahead of the holidays and most high heat output committed to contractual obligations, leaving few spot loads on the market.",
+      "why": "High heat is a different dryer setting on the same skim stream, and the 20 cent spread is the premium a plant collects for running it. That premium widens when contract commitments take the output, which is what the report describes this week.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1049.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Processing",
+      "headline": "A shortage of truck drivers is holding buttermilk powder on the West Coast",
+      "body": "USDA's Western dry buttermilk report for week 50 says transportation constraints continue to limit product movement, with contacts naming a shortage of available drivers as a key bottleneck that is restricting movement to end users and supporting a firm market tone. The Western range moved back up at both ends to $1.8900 to $2.0800 per pound, recovering the previous week's declines, with demand strong, butter production active across California and much of the West, and buying interest from the Midwest plus production problems in the East drawing additional demand to the region.",
+      "why": "Transportation is the binding constraint on this stream this week, and the same driver shortage applies to other dried products leaving Western plants. Buttermilk powder is byproduct revenue on the butterfat side of the milk check, and USDA now calls the Western tone firm after a report two weeks earlier in which Central contacts expected a continued discount to nonfat dry milk.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1043.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Markets",
+      "headline": "Acid casein prices rose at both ends of the range, to a top of $5.30 a pound",
+      "body": "USDA's casein report for week 50 puts acid casein at $4.5500 to $5.3000 per pound, higher at both ends, with strong demand in Oceania, strengthening buyer interest elsewhere and seasonal milk output supporting very active production schedules. Rennet casein held at $4.6000 to $5.5000, with European prices picking up, inventories described as somewhat tight and contractual obligations taking a healthy share of production as European milk output seasonally lightens.",
+      "why": "Casein competes for the same milk protein that goes into cheese and milk protein concentrate, so a firmer price there adds an outlet for skim solids at plants equipped to run it. The rennet grade's tightness traces to the seasonal decline in European milk, which is the supply that normally sets that market.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1051.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Herd management",
+      "headline": "In 211 first lactation heifers, the white line lesion showed up before the lameness",
+      "body": "A cohort at a United Kingdom university research dairy recruited 228 pre-calved heifers between October 2022 and December 2024, scoring mobility weekly and checking hind feet for surface lesions every two weeks. Of those analysed, 121 of 211 (57.3 percent) became lame during first lactation, at a median of 84 days in milk. A white line lesion at one check raised the odds of lameness in the next two week interval (odds ratio 2.54, 95 percent confidence interval 1.33 to 5.51) and a higher share of previous checks carrying white line lesions raised it further (odds ratio 5.26, 2.14 to 14.42), while digital dermatitis at a single check was not significant and body condition gain from calving was associated with lower odds (odds ratio 0.35, 0.15 to 0.82).",
+      "why": "The lesion carrying the risk in this cohort was visible at a surface check without trimming, which puts the detection point ahead of any change in mobility score. White line lesions were present at about 46.6 percent of weekly checks on average, and sole ulcers were never visible on the surface at all.",
+      "url": "https://doi.org/10.3389/fvets.2026.2030307",
+      "source_name": "Frontiers in Veterinary Science"
+    }
+  ]
+}
