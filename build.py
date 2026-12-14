@@ -466,7 +466,18 @@ def page(cfg, title, desc, body, prefix, path):
             f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">'
             f'<meta property="og:type" content="article">{og_url}{feed}{FONTS}'
             f'<style>{CSS}</style>{THEME_HEAD}</head><body><div class="page">{THEME_BUTTON}{body}'
-            f'{footer(cfg)}</div>{THEME_JS}</body></html>')
+            f'{footer(cfg)}</div>{THEME_JS}{counter(cfg)}</body></html>')
+
+
+def counter(cfg):
+    # GoatCounter visit counter (no cookies). Set "goatcounter_code" in config.json; empty turns it off.
+    code = cfg.get("goatcounter_code", "").strip()
+    if not code:
+        return ""
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", code):
+        raise SystemExit("config.json: goatcounter_code should be the site code only, like herdsignal")
+    return (f'<script data-goatcounter="https://{code}.goatcounter.com/count" '
+            'async src="https://gc.zgo.at/count.js"></script>')
 
 
 def footer(cfg):
