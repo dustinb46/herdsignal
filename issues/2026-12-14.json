@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "intro": "The stopgap spending law that cleared the Senate on Friday carries a one year extension of the 2018 farm bill and keeps permanent price support law off milk through the end of 2027, so the five-year bill now faces its first Senate vote without a January deadline for dairy. A study of 155 million test-day records published today puts a national price on weather stress, with nighttime heat doing most of the damage.",
+  "items": [
+    {
+      "section": "Policy",
+      "headline": "The stopgap extends the 2018 farm bill to September 2027 and keeps permanent law off milk through 2027",
+      "body": "Section 102 of division E of H.R. 1520, the further continuing appropriations and extensions act that the House sent over on December 9 and the Senate agreed to 82 to 14 on December 11, continues the authorities of the Agriculture Improvement Act of 2018 as in effect on September 30, 2026 until September 30, 2027, or a later date where existing law already sets one. It states that the permanent price support provisions in section 1602 of the Agricultural Act of 2014 shall not be applicable to milk through December 31, 2027, and moves the end date of the Dairy Forward Pricing Program from 2029 to 2030.",
+      "why": "Dairy program authority now runs on this extension through the end of the 2027 fiscal year whether or not the Senate finishes the five-year bill before it adjourns, and the suspension of permanent price support law for milk covers all of calendar 2027. A cloture motion on the motion to proceed to that bill, H.R. 11270, was presented in the Senate on December 11, so its dairy provisions remain a separate vote.",
+      "url": "https://www.congress.gov/119/bills/hr1520/BILLS-119hr1520eah.pdf",
+      "source_name": "the text of H.R. 1520 as amended by the House"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Heat and cold stress cost an estimated $871 million a year, and nighttime heat drives most of it",
+      "body": "A study published today in Nature Food analysed 155 million test-day milk records from 9 million US cows between 2000 and 2024 using a causality-aware machine learning framework. Nationwide, heat stress reduced milk yield by 2.5 percent per cow per test day against 1.0 percent under cold stress, with the sharpest losses in late summer heat (4.3 percent) and spring cold (1.5 percent), and the authors found nighttime heat to be the dominant weather constraint on yield.",
+      "why": "The combined cost is estimated at $871 million a year, or 2.3 percent of national milk revenue. Because the binding variable in this data is nighttime temperature, the losses track how much cows cool down overnight more than how hot the afternoon gets.",
+      "url": "https://www.nature.com/articles/s43016-026-01472-4",
+      "source_name": "Nature Food"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Texas screwworm detections reach 163 premises in 39 counties",
+      "body": "The Texas Animal Health Commission now lists 163 Texas premises confirmed with at least one New World screwworm detection, across 39 counties, in the 2026 outbreak. It issued six executive director orders from December 10 to 12, covering Kenedy, Kleberg and Nueces counties, a third modification for Dimmit, Frio, La Salle and Zavala, a corrected order for Atascosa, Bexar, Karnes and Wilson, a new order for Atascosa, Bexar and Medina, and modified orders for Duval, Jim Wells, Kleberg and Nueces and for Medina and Uvalde.",
+      "why": "Animals in an infested zone may not move out of it without prior authorization from the commission, so each new order widens the area where cattle sales and transfers wait on that approval.",
+      "url": "https://www.tahc.texas.gov/emergency/nws.html",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Markets",
+      "headline": "Blocks lost 5.75 cents in the week to $1.50 while whey closed at 93.5 cents",
+      "body": "CME 40-pound blocks fell on every session of the week ending December 11 to close at $1.5000, a weekly average of $1.5215 (down 3.40 cents), while barrels finished at $1.5900. Nonfat dry milk gained 9.25 cents to close at $2.0125 (weekly average $1.9975, up 3.60 cents), dry whey gained 3.50 cents to $0.9350 (average $0.9190, up 3.10 cents), and butter slipped 1.25 cents to $1.2350 (average $1.2290, down 2.45 cents).",
+      "why": "Lower block and butter averages pull on the Class III and Class IV formulas, while the higher powder and whey averages push the other way. Barrels finished the week 9 cents over blocks.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1602.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Processing",
+      "headline": "Plant downtime left California with excess milk, and Idaho supplies are starting to run long",
+      "body": "USDA's Western fluid milk and cream report for week 50 says excess milk remains available in California because of facility downtime, which contacts expect to be resolved by week 51, and that supplies in Idaho are beginning to feel long. Strong spot sales have sent discounted cream out of state, with Western cream multiples for all classes at 1.0500 to 1.1900, while condensed skim stays limited against strong demand.",
+      "why": "Surplus milk and discounted cream are moving out of state, and the report says lower cream prices are offsetting elevated freight costs on those loads. Contacts expect the California surplus to clear by week 51, while Idaho's is building.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1102.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Global supply",
+      "headline": "Fonterra's first quarter profit rose to NZ$498 million on protein prices, with the payout forecast held at NZ$10.10",
+      "body": "Fonterra reported first quarter profit after tax of NZ$498 million, up NZ$230 million, and held its 2026/27 farmgate milk price forecast at NZ$9.60 to NZ$10.60 per kilogram of milksolids with a NZ$10.10 midpoint. The cooperative credited continued strong pricing for proteins in its ingredients business, said high milk flows set record production volumes at several sites, and said its NZ$150 million UHT cream plant at Edendale produced first commercial product in November.",
+      "why": "Fonterra is running record volumes and expanding its South Island protein network while protein pricing carries its profit. It also said pricing relativities have started to narrow and expects that to continue for the rest of the year.",
+      "url": "https://www.fonterra.com/nz/en/our-stories/media/fonterra-provides-q1-business-update-for-fy27.html",
+      "source_name": "Fonterra"
+    },
+    {
+      "section": "Herd management",
+      "headline": "Selective dry cow therapy cut dry-off antibiotic use by 38% to 46% in two large herds",
+      "body": "A study published today followed 835 cows in two large Chinese herds with low bulk tank somatic cell counts, allocating them by dry-off week to selective or blanket dry cow therapy, with all cows receiving an internal teat sealant. In the herd selecting cows by somatic cell count records, 45.8 percent of the selective group received no intramammary antimicrobial, and in the herd selecting by on-farm culture plus mastitis history the share was 37.8 percent.",
+      "why": "Post-calving somatic cell count and milk yield at 0 to 90 days in milk showed no clear difference between the selective and blanket groups, so the cut in cloxacillin use came without a measured production cost in these herds. The authors limit the finding to comparable herds with low bulk tank counts.",
+      "url": "https://doi.org/10.3390/antibiotics15121275",
+      "source_name": "Antibiotics"
+    }
+  ]
+}
