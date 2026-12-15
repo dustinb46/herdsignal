@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-15",
+  "intro": "The Senate cleared the first procedural vote on the farm bill Monday with 83 votes, and the cheese-heavy Upper Midwest order set its November statistical uniform price at $18.40. Texas issued five more screwworm orders, and British butter has lost its price premium over skim milk powder.",
+  "items": [
+    {
+      "section": "Policy",
+      "headline": "The Senate voted 83 to 6 to take up the farm bill",
+      "body": "On Monday, December 14, the Senate agreed 83 to 6 to invoke cloture on the motion to proceed to H.R. 11270, the bill that would reauthorize Department of Agriculture programs through fiscal year 2031. Three fifths of the Senate was required, and 11 senators did not vote.",
+      "why": "This vote only opens the bill for Senate consideration. The chamber still has to pass the bill itself before it can be sent to the President, and Monday's margin was 23 votes above the 60 this step required.",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00307.htm",
+      "source_name": "the U.S. Senate"
+    },
+    {
+      "section": "Milk check",
+      "headline": "Upper Midwest November milk pays $18.40, with a 65 cent differential",
+      "body": "The Upper Midwest order announced a November statistical uniform price of $18.40 per hundredweight and a producer price differential of 65 cents at the Cook County, Illinois base zone. Class III took 91.4% of the 2.48 billion pounds pooled, and Class I took 6.7%. Pooled milk tested 4.44% butterfat and 3.41% protein.",
+      "why": "With nine tenths of the pool in Class III, checks in this order follow the cheese formula. Protein was priced at $3.1882 a pound against $1.3460 for butterfat, and Class III protein carried $247.4 million of pool value against $125.9 million for Class III butterfat.",
+      "url": "https://www.fmma30.com/PPD/2026/PPD1126.pdf",
+      "source_name": "the Upper Midwest Market Administrator"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Five Texas screwworm orders dated Monday, with confirmed premises at 172",
+      "body": "The Texas Animal Health Commission now lists 172 Texas premises confirmed with at least one New World screwworm detection in the 2026 outbreak, across 39 counties. Five executive director orders dated December 14 modify zones covering Dimmit, Maverick, Webb and Zavala counties; Atascosa, Bexar and Medina; Atascosa, Frio, La Salle, Live Oak and McMullen; Duval, Jim Wells, Kleberg and Nueces; and DeWitt, Goliad and Karnes. The commission's notice lists infested zone movement restrictions in parts of 55 counties.",
+      "why": "Warm-blooded animals in an infested zone may not leave it without prior authorization from the commission. Moving out requires an inspection by a certified inspector and a movement and treatment certificate listing the product used and each animal's official ID.",
+      "url": "https://www.tahc.texas.gov/emergency/nws.html",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Markets",
+      "headline": "Blocks gained 5 cents Monday while powder slipped back under $2",
+      "body": "CME 40-pound cheese blocks rose 5 cents on Monday, December 14, to $1.55 a pound, while barrels held at $1.59. Nonfat dry milk fell 3 cents to $1.9825, butter lost a penny to $1.2250, and dry whey was unchanged at 93.5 cents.",
+      "why": "The block gain cut the barrel premium over blocks to 4 cents a pound. Butter's close leaves it 75.75 cents a pound below nonfat dry milk.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Global supply",
+      "headline": "British butter and skim powder reached price parity for the first time since 2008",
+      "body": "AHDB's November market review puts GB butter down £180 a tonne to £3,120, and skim milk powder up £190 to an average of £3,120, the first parity since December 2008. Cream fell £168 to £1,360 a tonne. GB milk deliveries for November are estimated at 1,025 million litres, down 4.5% on the year.",
+      "why": "A tonne of butter now earns British processors no more at wholesale than a tonne of skim powder, so the fat side of milk has lost its usual premium even as deliveries run 2.6% below last year for April to November.",
+      "url": "https://ahdb.org.uk/news/november-2026-dairy-market-review",
+      "source_name": "AHDB"
+    },
+    {
+      "section": "Herd management",
+      "headline": "Nearly a third of calves started on colostrum replacer had failed passive transfer",
+      "body": "In a single 550-cow spring-calving herd, 251 heifer and beef-cross calves were given 700 grams of spray-dried colostrum replacer within two hours of birth, then pooled pasteurized colostrum, and were sampled at 24 to 36 hours. Of these, 78 calves (31.08%) had failed transfer of passive immunity, defined as serum IgG below 10 g/L. ELISA was the most accurate test against the laboratory reference, and serum total protein by wet chemistry was the best indirect test.",
+      "why": "The authors conclude that Brix and refractometer serum total protein are practical on-farm checks for calves started on replacer, and they state that the cutpoints they derived still need external validation.",
+      "url": "https://doi.org/10.3389/fvets.2026.1997118",
+      "source_name": "Frontiers in Veterinary Science"
+    }
+  ]
+}
