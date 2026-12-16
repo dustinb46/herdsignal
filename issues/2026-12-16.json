@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "intro": "World dairy prices fell 3% at the last Global Dairy Trade auction of 2026, with skim milk powder down the most, and US cheese and powder followed lower on Tuesday. Two Irish cooperatives with a combined 5.35 billion litre milk pool opened merger talks, and US export value ran 16% ahead of last year in October.",
+  "items": [
+    {
+      "section": "Global markets",
+      "headline": "The last GDT auction of 2026 fell 3%, with skim powder down 4.3%",
+      "body": "Global Dairy Trade prices fell a further 3% at the year's final auction, after a 3.6% slide earlier in December, leaving the index at 1163. Skim milk powder fell 4.3%, whole milk powder 3.3%, butter 2.6%, cheddar 1.1% and anhydrous milk fat 0.7%, while mozzarella rose 0.1% and lactose 0.3%. The next event is January 5, 2027.",
+      "why": "Butter on the auction is at its lowest level since 2020 and now sells below skim milk powder. The index finished the year 15% above its mid-December 2025 level of 1008, but at the bottom of a five month decline.",
+      "url": "https://www.farmersweekly.co.nz/markets/dairy-markets/global-dairy-trade-prices-fall-in-final-auction-of-2026/",
+      "source_name": "Farmers Weekly NZ"
+    },
+    {
+      "section": "Markets",
+      "headline": "Blocks gave back 4.75 cents Tuesday and powder fell to $1.95",
+      "body": "CME 40-pound cheese blocks fell 4.75 cents on Tuesday, December 15, to $1.5025 a pound, and barrels fell 3 cents to $1.56. Nonfat dry milk lost 3.25 cents to $1.95, butter was unchanged at $1.2250, and dry whey rose 2 cents to 95.5 cents.",
+      "why": "Blocks gave back most of Monday's 5 cent gain, and the barrel premium over blocks widened back to 5.75 cents a pound. Nonfat dry milk has now lost 6.25 cents in two sessions.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Processing",
+      "headline": "Two Irish cooperatives with 7,500 suppliers opened merger talks",
+      "body": "Lakeland Dairies and Tirlán said on December 15 that their boards have unanimously agreed there is a strong rationale to fully explore a possible merger, and will now carry out a comprehensive analysis of its merits. The combined business would have revenue of roughly €4.4 billion, based on 2026 internal forecasts, a milk pool of 5.35 billion litres and about 7,500 farmer suppliers.",
+      "why": "The statement says a merger would combine milk pools, processing assets, product portfolios and routes to market under one farmer-owned cooperative. Tirlán reported €2.9 billion of revenue in 2025 and Lakeland €1.93 billion, and members will be informed once the analysis phase is complete.",
+      "url": "https://www.just-drinks.com/news/ireland-dairy-co-ops-lakeland-dairies-tirlan-enter-merger-talks/",
+      "source_name": "Just Drinks"
+    },
+    {
+      "section": "Trade",
+      "headline": "October export value rose 16% to $973.4 million while skim powder shipments fell 20%",
+      "body": "US dairy exports rose 3% from a year earlier in October on a milk solids basis, the fourth straight monthly gain, and export value rose 16% to $973.4 million. Cheese exports rose 13% to 62,311 tonnes, butter rose 40% and dry whey rose 42%, while nonfat dry milk and skim milk powder fell 20% to 49,695 tonnes.",
+      "why": "The growth came from cheese, low-protein whey and butter, while powder shipments dropped by 12,098 tonnes. USDEC says year-to-date export value could cross $10 billion once November data is published.",
+      "url": "https://blog.usdec.org/usdairyexporter/u.s.-exports-maintain-record-pace",
+      "source_name": "the U.S. Dairy Export Council"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Two Tuesday orders redraw the screwworm zone around Bee County",
+      "body": "The Texas Animal Health Commission issued two executive director orders dated December 15, one covering Bee and Goliad counties and one covering Atascosa, Bee, Karnes, Live Oak and Wilson counties. The commission now lists 186 Texas premises confirmed with at least one New World screwworm detection in the 2026 outbreak, across 41 counties.",
+      "why": "The confirmed count now covers 41 counties. Animals inside an established infested zone fall under the commission's movement restrictions, and each new order sets the counties and boundaries those rules apply to.",
+      "url": "https://www.tahc.texas.gov/emergency/nws.html",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Inputs",
+      "headline": "USDA asks whether WASDE and crop reports should move off their noon release time",
+      "body": "The National Agricultural Statistics Service and the Office of the Chief Economist are taking comment on moving the March, June and September Grain Stocks reports from the last business day of the quarter to the following month's Crop Production and WASDE release, around the 8th to 12th. They are also reassessing the 12 p.m. Eastern release time used since 2012 for market-sensitive reports, including Crop Production published with WASDE. Comments are due January 14, 2027.",
+      "why": "Quarterly corn and soybean stock numbers would arrive about ten days later than they do now, together with USDA's balance sheet update. The notice asks whether a pre-market or post-market release would make price discovery more orderly than the midday window.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/html/2026-25483.htm",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Herd management",
+      "headline": "Twin calvings carried 4.05 times the odds of postpartum disorders in a 12 year study",
+      "body": "A study of 8,340 calvings from 3,731 cows in 20 herds over 12 years compared female singletons, male singletons and twins. Against female singleton calvings, twins were tied to 4.05 times the odds of postpartum disorders, 1.79 times the odds of abortion and 1.35 times the odds of culling, and to lower likelihood of pregnancy by 400 days after calving.",
+      "why": "Milk yield did not differ by calving type, so the cost of twins showed up in health, fertility and culling. Male singleton calvings carried only mild effects, including 1.21 times the odds of postpartum disorders and slightly delayed first insemination.",
+      "url": "https://doi.org/10.1016/j.tvjl.2026.107007",
+      "source_name": "The Veterinary Journal"
+    }
+  ]
+}
