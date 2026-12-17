@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-17",
+  "intro": "The Senate is set to hold its cloture vote on the farm bill Thursday morning, while CME powder and cheese kept sliding and all four USDA weekly survey prices fell in the week to December 12. Texas added another screwworm zone after two cattle tested positive in Duval County, and Western churns are writing 2027 export contracts for 82% butter.",
+  "items": [
+    {
+      "section": "Policy",
+      "headline": "The Senate set its farm bill cloture vote for 11 a.m. Thursday",
+      "body": "Majority Leader John Thune filed cloture on Tuesday on H.R. 11270, the Farm, Food, and National Security Act of 2026, listing it first among the items queued for votes. Early Wednesday the Senate announced it would convene Thursday and vote on cloture on the farm bill at 11:00 a.m.",
+      "why": "The farm bill is first among the items on which cloture was filed Tuesday, ahead of several district judge nominations, so Thursday's vote is the next step for the bill on the Senate floor before the holiday recess.",
+      "url": "https://www.dailypress.senate.gov/wednesday-december-16-2026/",
+      "source_name": "the U.S. Senate Daily Press Gallery"
+    },
+    {
+      "section": "Markets",
+      "headline": "Powder fell 5.75 cents Wednesday to $1.8925 and blocks slipped to $1.4750",
+      "body": "CME Grade A nonfat dry milk fell 5.75 cents on Wednesday, December 16, to $1.8925 a pound, its third straight loss. Blocks lost 2.75 cents to $1.4750, barrels held at $1.56, dry whey fell 2.5 cents to 93 cents and butter was unchanged at $1.2250 for a third session.",
+      "why": "Nonfat dry milk has now dropped 12 cents in three sessions, from $2.0125 at the close of last week. Barrels now sit 8.5 cents over blocks.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Milk check",
+      "headline": "All four USDA survey prices fell in the week to December 12, led by powder and butter",
+      "body": "USDA's National Dairy Products Sales Report put butter at $1.3009 a pound for the week ending December 12, down 3.9 cents, and nonfat dry milk at $2.0225, down 4.1 cents. Block cheddar averaged $1.5948, down 2.5 cents, and dry whey 77.55 cents, down 0.9 cent.",
+      "why": "The block cheddar survey price has fallen four weeks in a row, from $1.7137 in the week ending November 14, a drop of 11.89 cents. Nonfat dry milk, at $2.0225, is the only one of the four still above $2 a pound.",
+      "url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
+      "source_name": "USDA Agricultural Marketing Service"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Two cattle in Duval County put a 61st screwworm zone on the map, and Texas premises reach 199",
+      "body": "The Texas Animal Health Commission says New World screwworm was detected in two bovines in Duval County on December 16, and an order the same day designated parts of Duval, Jim Wells, La Salle, McMullen and Webb counties as Infested Zone 61. It issued four orders dated December 16 and now lists 199 Texas premises with at least one detection, across 41 counties.",
+      "why": "Warm-blooded animals inside Infested Zone 61 may not leave it without prior authorization, inspection and treatment, and hides, carcasses and parts of host animals must also be inspected before moving out.",
+      "url": "https://www.tahc.texas.gov/emergency/nws.html",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Trade",
+      "headline": "Western churns are contracting 82% butter for 2027 export to South America, the Middle East and Asia",
+      "body": "Dairy Market News reports strong contracting in the West for 82% unsalted butter destined for export in 2027 to South America, the Middle East and Asia. Western churns are running at full capacity building 80% salted and unsalted butter, with no holiday downtime reported, and contacts say demand is high because prices are low.",
+      "why": "The report ties the contracting to U.S. butter exports running 40% above a year earlier in October, and notes butter inventories in selected storage centers rose 29% in the first half of December to 32.217 million pounds.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1091.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Herd management",
+      "headline": "On robotic milkers, 80% of cows dried themselves off within 40 days",
+      "body": "A University of Connecticut pilot study in JDS Communications removed the feed reward and stopped staff from fetching cows due for dry-off in an automatic milking system, leaving cows to visit the milker on their own. A cow counted as dry after 72 hours without a visit or three days under 4.5 kilograms of milk; cows started the study averaging more than 30 kilograms a day.",
+      "why": "Eighty percent met the dry criteria within 40 days, with the largest yield drop in the first nine days. Abrupt dry-off can cause milk leakage that opens the door to infection, and gradual dry-off takes extra labor, which this approach is designed to avoid.",
+      "url": "https://www.eurekalert.org/news-releases/1155261",
+      "source_name": "EurekAlert, reporting a University of Connecticut study"
+    }
+  ]
+}
