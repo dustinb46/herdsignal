@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-18",
+  "intro": "The Senate voted 92 to 7 to end debate on the farm bill, setting up a final passage vote, while CME blocks fell for a third straight session and powder buyers in Mexico pulled back. California milk has turned tighter than expected as reopened plants ramp up, and a Cornell benchmark of New York dairies found 2025 earnings down 32%.",
+  "items": [
+    {
+      "section": "Policy",
+      "headline": "The Senate invoked cloture on the farm bill 92 to 7, and a passage vote is next",
+      "body": "At 11:56 a.m. Thursday the Senate invoked cloture on H.R. 11270, the Farm, Food, and National Security Act of 2026, by a vote of 92 to 7. The Senate adjourned at 11:01 p.m. until 10 a.m. Friday, and the Daily Press Gallery lists a vote on passage of H.R. 11270 as the next item of business.",
+      "why": "Under the cloture rules the Senate cited, invoking cloture allows up to 30 hours of debate followed by a vote on passage. Seven senators voted no and one did not vote.",
+      "url": "https://www.dailypress.senate.gov/thursday-december-17-2026/",
+      "source_name": "the U.S. Senate Daily Press Gallery"
+    },
+    {
+      "section": "Markets",
+      "headline": "Blocks fell to $1.45 Thursday, a third straight loss, and barrels now sit 11 cents over",
+      "body": "CME 40-pound blocks lost 2.5 cents on Thursday, December 17, to $1.4500 a pound, after closing at $1.5500 on Monday. Barrels held at $1.5600 for a third session, nonfat dry milk slipped a quarter cent to $1.8900, and butter ($1.2250) and dry whey ($0.9300) were unchanged.",
+      "why": "Blocks have given up 10 cents in three sessions this week, and the barrel premium over blocks has widened to 11 cents from 4 cents at Monday's close.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Supply",
+      "headline": "California milk is tighter than expected for December as reopened plants ramp up",
+      "body": "Dairy Market News says milk availability in California is tighter than typically expected for this time of year, as recently reopened manufacturing facilities ramp up production and draw on available supplies. More milk is being directed to Class IV production in the region, while Idaho and the Pacific Northwest are described as balanced.",
+      "why": "Western cream multiples for all classes ranged from 1.09 to 1.19 this week, and the report says cream is becoming more readily available across the West while condensed skim supplies are also more available.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1102.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Trade",
+      "headline": "Powder demand eased this week, particularly from buyers in Mexico",
+      "body": "Dairy Market News says contacts describe a softening nonfat dry milk market in the Central and East as demand eases, particularly from buyers in Mexico, and that supplies have increased across the country. Low and medium heat powder ranged from $2.00 to $2.17 a pound, with the mostly range at $2.02 to $2.10.",
+      "why": "Contacts expect manufacturers to reduce contractual commitments entering the new year and lean more on spot sales, and expect holiday milk redistribution to add dryer production at balancing plants.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1049.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Farm economy",
+      "headline": "New York dairy earnings fell 32% in 2025, and the cost gap between top and bottom farms is $6.91",
+      "body": "Cornell's Dairy Farm Business Summary split its 124 participating farms for 2025 into quartiles by rate of return on all capital. Average earnings fell 32% from 2024, the top quartile returned 9.2% against about 2.4% for the bottom quartile, and the top quartile's total cost to produce milk averaged $20.46 per hundredweight.",
+      "why": "The top quartile produced milk for $6.91 per hundredweight less than the bottom quartile, and its milk sold per worker equivalent was 1,762,061 against 1,276,438. Average farm size rose from 773 in the bottom quartile to 2,561 in the top, with a wide range of herd sizes in every quartile.",
+      "url": "https://cals.cornell.edu/news/2026/12/comparing-new-york-dairy-farm-characteristics-costs-and-performance",
+      "source_name": "Cornell University PRO-DAIRY"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Two cattle in Goliad County created screwworm Infested Zone 63, and Texas premises reach 204",
+      "body": "The Texas Animal Health Commission says New World screwworm was detected in two bovines in Goliad County on December 17, and an order the same day designated parts of DeWitt, Goliad, Karnes and Victoria counties as Infested Zone 63. A third modified order for Duval, Jim Wells, Kleberg and Nueces counties was also issued December 17.",
+      "why": "Texas now lists 204 premises with at least one confirmed detection, up from 199 a day earlier, across 41 counties. Warm-blooded animals inside Zone 63 may not leave it without prior authorization from the Commission.",
+      "url": "https://www.tahc.texas.gov/emergency/nws.html",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Technology",
+      "headline": "An animal-free whey protein maker signed a 10-year deal for 1,000 tonnes a year from 2028",
+      "body": "Dutch precision fermentation company Vivici signed a 10-year agreement with India's Symbiotec Pharmalab to manufacture its recombinant whey proteins, including beta-lactoglobulin and lactoferrin. Production of several hundred tonnes starts next year at Symbiotec's existing Ujjain site, with first customer deliveries in the first quarter of 2027, and a dedicated plant is planned to reach 1,000 tonnes a year from 2028, with options above 5,000 tonnes.",
+      "why": "Vivici says its 2027 U.S. supply of beta-lactoglobulin is already allocated and it is contracting its remaining 2028 supply with food, beverage and nutrition brands, the same buyers that purchase whey protein made from cheese whey.",
+      "url": "https://www.greenqueen.com.hk/vivici-precision-fermentation-dairy-whey-proteins-india-symbiotec-pharmalab/",
+      "source_name": "Green Queen"
+    }
+  ]
+}
