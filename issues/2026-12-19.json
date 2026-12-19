@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-19",
+  "intro": "The Senate passed the farm bill 88 to 9 on Friday morning, and Texas confirmed screwworm in a bovine in Comal County, pushing a new quarantine zone into Hays County. On the markets, powder lost 12.25 cents on the week and blocks fell for a fourth straight session, while Western whey plants plan to shift output back toward dry whey in the first quarter.",
+  "items": [
+    {
+      "section": "Policy",
+      "headline": "The Senate passed the farm bill 88 to 9 on Friday",
+      "body": "At 10:46 a.m. Friday, December 18, the Senate passed H.R. 11270, the Farm, Food, and National Security Act of 2026, by a vote of 88 to 9. Senators Barrasso, Johnson, Kennedy, Lee, Lummis, Moody, Paul, Schmitt and Scott (FL) voted no, and Senators Alsobrooks, Blackburn and Murphy did not vote.",
+      "why": "The passage vote came the morning after the Senate invoked cloture, and Senator Thune spoke on the farm bill on the floor later that morning. The Senate Daily Press Gallery log lists no further floor action on the bill.",
+      "url": "https://www.dailypress.senate.gov/friday-december-18-2026/",
+      "source_name": "the U.S. Senate Daily Press Gallery"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Screwworm in a Comal County bovine puts a new quarantine zone into Hays County",
+      "body": "The Texas Animal Health Commission says New World screwworm was detected in a bovine in Comal County on December 17. An order signed December 18 designates areas of Bexar, Comal, Guadalupe and Hays counties as Infested Zone 64.",
+      "why": "Warm-blooded animals inside Zone 64 cannot leave it without Commission authorization, inspection, treatment and a movement permit, and hides, carcasses and animal parts must be inspected before removal. Unauthorized movement is subject to administrative penalties or criminal prosecution.",
+      "url": "https://www.tahc.texas.gov/regs/pdf/2026-12-18_NWS_EDO_BexarComalGuadalupeHays.pdf",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Markets",
+      "headline": "Powder lost 12.25 cents on the week and blocks fell a fourth straight day to $1.44",
+      "body": "CME Grade A nonfat dry milk closed Friday, December 18, at $1.8900 a pound, down 12.25 cents for the week, with a weekly average of $1.9210. Blocks fell a penny Friday to $1.4400, down 6 cents on the week, while barrels held at $1.5600 and butter gained a penny to $1.2350.",
+      "why": "The block weekly average fell 3.8 cents to $1.4835 and the powder average fell 7.65 cents to $1.9210, while dry whey averaged $0.9360, up 1.7 cents from the prior week.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1602.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Processing",
+      "headline": "Large Western whey plants plan to make more dry whey and less WPC 80 in the first quarter",
+      "body": "Dairy Market News says some large-scale facilities in the West will return to producing dry whey and minimize whey protein concentrate 80 output in the first quarter because WPC and isolate prices have come down. Contacts report twelve-month dry whey contracts through 2027 for many Western suppliers, and the Western price range rose 8 cents at the bottom to $0.78 and a penny at the top to $0.86.",
+      "why": "The report describes minimal spot availability in the West, buyers scrambling to secure product and freight costs limiting purchases from outside the region.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1046.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Demand",
+      "headline": "The November producer price index for fresh whole milk was up 12.6% while butter was down 17.5%",
+      "body": "The November producer price index for dairy products was 248.3, up 4.6% from a year earlier, against a 0.8% rise for all food manufacturing. Fresh whole milk was up 12.6%, cheese up 4.8%, dry milk products and mixtures up 12.8%, and butter down 17.5% at an index of 90.7.",
+      "why": "The butter index has run below year earlier levels in each of the three months the report shows, down 32.5% in September and 18.2% in October, while the fresh whole milk index has risen from a 0.7% gain in September to 12.6% in November.",
+      "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Trade",
+      "headline": "Some whole milk powder makers plan less contract-heavy production for 2027",
+      "body": "Dairy Market News says some dry whole milk manufacturers indicate less contractual heavy production plans for 2027, while spot loads of dry whole milk and whole milk powder are tight. Prices rose at both ends of the range, to $2.27 to $2.57 a pound.",
+      "why": "Stakeholders note that whole milk powder from South America and New Zealand is more available, which gives buyers an alternative to tight US spot supply.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1050.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Technology",
+      "headline": "Cornell will test BouMatic's inline mastitis prediction model in a new research parlor",
+      "body": "BouMatic has installed a milking parlor at the Cornell Dairy Research and Education Center with MilkGenius inline sensors that measure fat, protein and lactose for every cow at every milking. Cornell's CAST testbed will first validate the company's mastitis prediction model built on that data, and will also test the accuracy of BouMatic's Cow Seeker activity collars.",
+      "why": "BouMatic's staff veterinarian says the mastitis model has been tested on only a few farms so far, and the Cornell work is meant to check whether it catches all cases under commercial-like conditions. The parlor data will also feed Cornell's MyCow$ tool, which calculates real-time cash flow for individual cows.",
+      "url": "https://cals.cornell.edu/news/2026/12/industry-partnership-brings-dairy-technologies-cast-testbed",
+      "source_name": "Cornell CALS"
+    }
+  ]
+}
