@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-20",
+  "intro": "USDA's December outlook shows milkfat output growing a full point faster than milk through October, while Britain's November deliveries fell 4.2% on tight margins and short forage. Holiday milk is being redistributed ahead of plant downtime, a New Zealand forecaster trimmed its payout again after the last auction of the year, and Wisconsin closed out its 2027 processor grant round.",
+  "items": [
+    {
+      "section": "Supply",
+      "headline": "Milkfat output grew 3.6% through October, a point faster than milk",
+      "body": "USDA's Economic Research Service says milk production rose 2.6% from January through October, while milkfat production rose 3.6% and skim solids 2.9%. Over the same period butter output rose 6.4%, cottage cheese 10.6% and nonfat dry milk 9.6%, while skim milk powder fell 28.2% and dry buttermilk 10.6%.",
+      "why": "Year to date, imports on a milk-fat basis are up 20.2%, mainly cheese and butter from Europe and Oceania, while exports on that basis are up 24.3%. The outlook holds the 2026 and 2027 all milk price forecasts at $20.10 and $20.50 per hundredweight, with higher Class III forecasts offset by lower Class IV.",
+      "url": "https://ers.usda.gov/media/30538/ldp-m-390.pdf",
+      "source_name": "USDA's Economic Research Service"
+    },
+    {
+      "section": "Global supply",
+      "headline": "Britain's November milk deliveries fell 4.2%, to 1,025 million litres",
+      "body": "AHDB estimates Great Britain's November deliveries at 1,025.43 million litres, 4.2% below November 2025 but 1.8% above the five-year average. Deliveries from April 1 to November 30 total 8,489.45 million litres, down 2.6% on the year.",
+      "why": "AHDB says the autumn rise in deliveries was muted as farmers limit feed spending, with compound dairy feed production below the five-year average and short, poor-quality silage raising protein supplementation costs. It expects margins to stay tight in the near term and names bluetongue as a continuing risk to fertility.",
+      "url": "https://ahdb.org.uk/news/gb-milk-deliveries-milk-deliveries-continue-to-drop-with-tightening-margins",
+      "source_name": "AHDB"
+    },
+    {
+      "section": "Markets",
+      "headline": "Holiday milk is heading to Central balancing plants while Eastern spot milk stays short",
+      "body": "Dairy Market News says Central handlers are redistributing raw milk ahead of scheduled holiday downtime, with more milk expected at Midwest and Southwest balancing plants. In the East, spot milk remains short of demand as ultrafiltered Class I milk and eggnog draw on supplies and some milk from outside the region is directed into the Southeast.",
+      "why": "Central contacts expect lower spot milk prices in the coming weeks, from a current range of $3.00 under to flat Class III, and lower cream multiples as Class I and Class II production eases. Eastern contacts report no surplus condensed skim.",
+      "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Global supply",
+      "headline": "A New Zealand forecaster cut its season payout to NZ$10.02 after the last auction of the year",
+      "body": "Following Global Dairy Trade event 418, a New Zealand group that forecasts milk prices lowered its 2026/27 forecast to NZ$10.02 per kilogram of milk solids, in a range of NZ$9.91 to NZ$10.29. Its spot value of milk fell to NZ$10.58 from NZ$10.74.",
+      "why": "Dairy Market News attributes the move to lower auction prices overall, with a significant decrease for dry ingredients and a continued decline for fats. The September 2027 milk price futures contract last settled at NZ$10.09.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1037.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Processing",
+      "headline": "Wisconsin's processor grants drew 313 proposals for $13.4 million and have funded 163",
+      "body": "Wisconsin's governor and DATCP announced five more 2027 Dairy Processor Grants on December 17, totaling $161,605, after a first round of $438,395 to ten processors. Projects include a cream tempering system to expand butter output and a whey water polisher, with a $50,000 cap per project and a 20% match.",
+      "why": "Since 2014 the program has received 313 proposals requesting more than $13.4 million and funded 163 totaling $4.4 million. The 2025-27 state budget added $800,000, bringing program funding to $1.2 million over the biennium.",
+      "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/4368754",
+      "source_name": "the Office of the Governor of Wisconsin"
+    }
+  ]
+}
