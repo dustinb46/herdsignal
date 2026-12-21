@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-21",
+  "intro": "USDA renewed every organic substance up for 2027 sunset review, including the livestock drugs flunixin and oxytocin, and Europe's food safety authority found no substantial evidence to reverse its safety finding on the methane additive 3-NOP. Texas screwworm counts reached 209 premises in 43 counties, while holiday grocery ads put conventional block cheese well above last year's price and butter well below it.",
+  "items": [
+    {
+      "section": "Policy",
+      "headline": "USDA renews flunixin, oxytocin and 48 other organic substances to 2032",
+      "body": "A notice in today's Federal Register renews all 50 National List substances scheduled to sunset in 2027, setting a new sunset date of March 15, 2032. The ten livestock substances include butorphanol, flunixin, magnesium hydroxide, oxytocin, poloxalene, formic acid and excipients, and strychnine stays prohibited. AMS also kept nonorganic cornstarch on the list, declining the National Organic Standards Board's recommendation to remove it.",
+      "why": "Organic livestock operations keep their current treatment options for another five years without a gap at the March 2027 sunset date. AMS said removing the substances could disrupt organic production and handling, and the renewal is applicable March 15, 2027.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25937.htm",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Inputs",
+      "headline": "EFSA finds no substantial evidence of harm to cows from the methane additive 3-NOP",
+      "body": "In an opinion published December 18, EFSA's feed additives panel reviewed whether 3-nitrooxypropanol still meets EU safety conditions for dairy cows and cows for reproduction, using a literature search, a public call for data and farm-level data. It found that 3-NOP may reduce dry matter intake under some conditions, sometimes with lower milk yield or body weight gain, but those effects were not consistent and were not tied to consistent harm to health, reproduction or welfare.",
+      "why": "The panel concluded there is no substantial evidence to revisit its earlier safety conclusion, leaving the additive's EU authorisation basis in place. It recommended post-market monitoring of long-term effects on performance, reproduction, health, behaviour and welfare, and said the farm-level data had important limitations, including no confirmation of the 3-NOP doses actually fed.",
+      "url": "https://doi.org/10.2903/j.efsa.2026.11374",
+      "source_name": "the EFSA Journal"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Texas screwworm premises reach 209 in 43 counties after two more modified orders",
+      "body": "The Texas Animal Health Commission now lists 209 premises with at least one confirmed New World screwworm detection, across 43 counties. On December 18 it issued modified orders redrawing the infested zones covering parts of Atascosa, Frio, La Salle, Live Oak and McMullen counties and parts of Atascosa, Bexar and Medina counties, alongside the new Bexar, Comal, Guadalupe and Hays order.",
+      "why": "All warm-blooded animals in an infested zone, cattle included, may not move out of it without prior authorization from the Commission. The Commission now lists infested-zone movement restrictions in parts of 59 Texas counties.",
+      "url": "https://www.tahc.texas.gov/emergency/nws.html",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Demand",
+      "headline": "Holiday ads put block cheese at $4.01 against $2.45 a year ago",
+      "body": "USDA's weekly survey of grocery features shows conventional dairy ads up 31% from the prior week, with cheese the most advertised item at over 45,771 ads. The weighted average advertised price for conventional 6 to 8 ounce block cheese was $4.01, against $3.43 the week before and $2.45 a year ago, while 1 pound butter averaged $2.85 against $3.57 a year ago.",
+      "why": "Retail cheese is being promoted at prices well above last year while butter is featured below last year's price. Conventional gallon milk averaged $3.45 on ad, up 48 cents, while conventional milk ad counts fell 48% on the week.",
+      "url": "https://www.ams.usda.gov/mnreports/dybretail.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Trade",
+      "headline": "European skim milk powder slipped to $3,925 to $4,150 a tonne on a weaker euro",
+      "body": "Dairy Market News says European skim milk powder prices moved lower across the range for December 7 to 18, to $3,925 to $4,150 per metric ton. It attributes most of the move to the weaker euro against the dollar, with domestic market values showing little change.",
+      "why": "European buyers are maintaining steady purchases while international buyers show less interest in higher-priced offers. Seasonal declines in milk collections have slowed powder production, and manufacturers are meeting existing orders without difficulty.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1035.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Policy",
+      "headline": "Organic certification cost share applications for 2025 and 2026 now run to March 31",
+      "body": "A rule effective today extends the Organic Certification Cost Share Program deadline for the 2025 and 2026 program years from December 31, 2026 to March 31, 2027, for applications through both FSA county offices and State agencies. The deadline for 2027 and later program years is unchanged.",
+      "why": "Certified organic producers and handlers get three more months to apply for reimbursement of 2025 and 2026 certification costs. State agencies may still set earlier deadlines in their grant agreements.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/html/2026-25913.htm",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Technology",
+      "headline": "Rumen pH boluses logged a 24-fold gap in acid exposure among cows in one herd",
+      "body": "A PLOS One study fitted 60 lactating cows in a commercial herd with wireless reticuloruminal boluses that recorded pH every 10 minutes for 78 days. Cumulative exposure below pH 5.8 averaged 1.71 pH-hours in cows with no acidosis alerts, 8.08 in mild cases and 41.26 in moderate to severe cases.",
+      "why": "The authors found that a depth-by-duration measure from continuous sensor data describes acid exposure more completely than mean pH alone. They note the measure shares its threshold with the alert classes, so the results are descriptive and do not validate a diagnostic cutoff.",
+      "url": "https://doi.org/10.1371/journal.pone.0364758",
+      "source_name": "PLOS One"
+    }
+  ]
+}
