@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-22",
+  "intro": "FDA finalized the removal of 12 federal dairy standards of identity, and two trade fronts moved: a US-Colombia framework that keeps zero-tariff dairy access and protects common cheese names, and an EU challenge at the WTO against China's dairy duties. A citizen petition asks FDA for a warning label on raw-milk cheese, and CME blocks opened the holiday week at $1.3925.",
+  "items": [
+    {
+      "section": "Policy",
+      "headline": "FDA revokes 12 dairy standards of identity, effective February 22",
+      "body": "A final rule in today's Federal Register revokes 12 dairy standards, including acidified milk, low sodium cheddar, low sodium colby, high-moisture jack, goat's milk ice cream and mellorine. FDA had proposed revoking 18 in July 2025 and kept six after comments, including acidified sour cream, cream cheese with other foods and the process cheese standards with fruits, vegetables or meats. Objections and hearing requests are due January 21, 2027.",
+      "why": "Products that were made under the revoked standards fall under FDA's general labeling and safety rules instead of fixed recipes. FDA says low sodium cheddar and colby can still be sold using the \"low sodium\" nutrient content claim, and it certified the rule will not have a significant economic impact on small businesses.",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26055.htm",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Trade",
+      "headline": "The US-Colombia framework keeps zero-tariff dairy access and protects common cheese names",
+      "body": "The framework announced December 16 commits Colombia to eliminate its remaining tariffs and quotas on US agricultural imports, accept currently agreed certificates from US regulators, and remove barriers to US ethanol and dairy products. Colombia also agreed not to restrict market access for products that use certain cheese and meat terms. USTR on Monday circulated industry reaction, including the Dairy Export Council's note that Colombia imported $182 million in US dairy last year.",
+      "why": "The commitments cover export certificates and common cheese names, two of the non-tariff issues that can stop US dairy shipments even when tariffs are already zero. Final text is still to be negotiated before signature.",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/us-colombia-trade-deal-draws-praise-american-farmers-producers-and-manufacturers",
+      "source_name": "the Office of the US Trade Representative"
+    },
+    {
+      "section": "Trade",
+      "headline": "The EU takes China's 7.4% to 11.7% dairy duties to the WTO",
+      "body": "The European Commission requested WTO consultations on Monday over the countervailing duties China imposed on EU dairy on February 13, 2026, which run five years and mainly cover certain cheeses and cream above 10% fat. The two sides have up to two months to settle before the EU can ask for a panel, and both belong to the interim appeal arrangement that allows a binding outcome.",
+      "why": "The duties stay on EU cheese and cream sold into China while the case runs. Because China's duties target support programmes under the Common Agricultural Policy, the case tests whether farm support payments can be the basis for duties on dairy trade.",
+      "url": "https://policy.trade.ec.europa.eu/news/commission-launches-wto-dispute-against-chinas-imposition-definitive-countervailing-duties-dairy-2026-12-21_en",
+      "source_name": "the European Commission"
+    },
+    {
+      "section": "Food safety",
+      "headline": "A citizen petition asks FDA to require a warning label on raw-milk cheese",
+      "body": "Food safety attorney William Marler and Stop Foodborne Illness petitioned FDA for a mandatory warning on all domestic and imported cheese made from unpasteurized milk, with point-of-sale placards for small packages and cut-to-order cheese. The petition also asks FDA to finish its review of the 60-day aging rule and would require nonexempt cheesemakers to validate aging or other controls against E. coli, Listeria monocytogenes and salmonella. FDA has 180 days to respond once a docket is assigned.",
+      "why": "If FDA adopted it, raw-milk cheesemakers and importers would face new label text, revalidated food safety plans and retail placard requirements. Cheese pasteurized or treated by an equivalent pathogen-reduction process would be exempt.",
+      "url": "https://hoards.com/article-39070-fda-petitioned-on-raw-milk-cheese-labeling.html",
+      "source_name": "Hoard's Dairyman"
+    },
+    {
+      "section": "Markets",
+      "headline": "Blocks slipped to $1.3925 Monday, down 15.75 cents since last Monday",
+      "body": "CME 40-pound blocks fell 4.75 cents Monday to $1.3925, a fifth straight decline from $1.55 on December 14, while barrels held at $1.56. Butter gained 3 cents to $1.2650, and nonfat dry milk ($1.89) and dry whey ($0.93) were unchanged.",
+      "why": "Blocks now trade 16.75 cents under barrels after losing 15.75 cents in five sessions. Butter's 3-cent gain was its largest daily move since at least December 14.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Technology",
+      "headline": "A model read reproductive stage from feed intake alone with 90% accuracy within cows, 75% across them",
+      "body": "Researchers at Chungnam National University trained a random forest model on daily intake records from an automated feeding system to classify six reproductive stages across gestation. It reached a mean accuracy of 0.899 when tested within each cow's own data and 0.750 when applied to cows it had not seen, with an F1 score of 0.668 in that test.",
+      "why": "Feed intake data that automated feeders already collect could flag reproductive status without handling cows or added sensors. The lower accuracy on new animals shows the model works best once it has learned an individual cow's own pattern.",
+      "url": "https://doi.org/10.5713/ab.260630",
+      "source_name": "Animal Bioscience"
+    }
+  ]
+}
