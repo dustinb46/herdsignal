@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-23",
+  "intro": "November milk came in 2.5% above a year ago on a herd of 9.76 million cows, while block cheese kept sliding at the CME. USDA also published the proposed rule that would make plants report what it costs them to turn that milk into the products that set Federal order prices.",
+  "items": [
+    {
+      "section": "Supply",
+      "headline": "November milk rose 2.5% on 196,000 more cows, and the herd held at 9.76 million",
+      "body": "USDA counted 19.3 billion pounds of US milk in November, up 2.5% from November 2025, with output per cow up 9 pounds to 1,976. The herd was 9.76 million head, unchanged from October. Among the 24 major states, South Dakota rose 16.3%, Oregon 12.9% and Kansas 10.1%, while Arizona fell 7.6%, Utah 3.3% and Washington 2.2%.",
+      "why": "Growth came almost entirely from cow numbers: yield per cow rose about 0.5% while the herd was 2% larger than a year earlier. With the herd flat from October, the added supply is already in the barns going into winter.",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796202/mkpr1226.pdf",
+      "source_name": "USDA NASS"
+    },
+    {
+      "section": "Policy",
+      "headline": "USDA proposes mandatory plant cost and yield reporting for butter, blocks, whey and powder",
+      "body": "AMS published a proposed rule today for a Mandatory Cost of Manufacturing and Product Yield Survey. Every plant that reports prices under the dairy mandatory reporting program would report costs for all dairy products it makes, plus yields for butter, 40-pound cheddar blocks, dry whey and nonfat dry milk, with results published in a report every two years. Comments are open for 45 days; AMS estimates each plant would spend 55 to 80 hours a year on it, at $5,700 to $9,700.",
+      "why": "Those four products set Federal order class prices, and AMS says the report is meant to support its milk marketing order regulations. The proposal leaves make allowances unchanged; the agency says comments on make allowances fall outside this rule.",
+      "url": "https://www.federalregister.gov/d/2026-26181",
+      "source_name": "the Federal Register"
+    },
+    {
+      "section": "Markets",
+      "headline": "Blocks lost another 4.25 cents Tuesday to $1.35, now 21 cents under barrels",
+      "body": "CME 40-pound blocks closed at $1.3500 on Tuesday, down 4.25 cents, while barrels held at $1.5600. Nonfat dry milk gained 2.25 cents to $1.9125, dry whey rose 2 cents to 95 cents and butter added 0.75 cent to $1.2725.",
+      "why": "Blocks set the cheese value in the Class III formula, so a 9-cent drop over two sessions pulls December Class III lower. Whey's 2-cent gain lifts the other solids value in the same formula, and powder's gain supports Class IV.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Animal health",
+      "headline": "A trapped fertile screwworm fly in Medina County widens a Texas quarantine, and premises reach 220",
+      "body": "Texas animal health officials reported a trapped fertile wild screwworm fly in Medina County and a new detection in a bovine in Frio County on December 22. A third modified order redraws Infested Zone 39.C across Atascosa, Frio, Medina and Uvalde counties. Texas now counts 220 premises with at least one detection, in 43 counties.",
+      "why": "Warm-blooded animals inside the zone, dairy cattle and cull cows included, need inspection, treatment and a permit before leaving it. This expansion was triggered in part by a wild fly caught in a trap, apart from an infested animal.",
+      "url": "https://www.tahc.texas.gov/regs/pdf/2026-12-22_NWS_EDO-ThirdModified_AtascosaFrioMedinaUvalde.pdf",
+      "source_name": "the Texas Animal Health Commission"
+    },
+    {
+      "section": "Processing",
+      "headline": "Sargento plans a $350 million cheese plant in Plymouth, Wisconsin",
+      "body": "Sargento plans to invest more than $350 million, its largest single investment, in a 384,000-square-foot manufacturing plant in Plymouth to meet demand for refrigerated natural cheese shreds, slices and snacks. Wisconsin authorized up to $5 million in performance-based tax credits, and the project is expected to finish in the next few years.",
+      "why": "The plant adds natural cheese shredding, slicing and snack capacity in Wisconsin, a category the company says its new products have grown by a billion dollars over a decade. No new jobs are expected right away.",
+      "url": "https://wedc.org/family-owned-sargento-expanding-to-satisfy-consumer-demand/",
+      "source_name": "the Wisconsin Economic Development Corporation"
+    }
+  ]
+}
