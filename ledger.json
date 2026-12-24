@@ -3010,5 +3010,47 @@
   "headline": "Sargento plans a $350 million cheese plant in Plymouth, Wisconsin",
   "url": "https://wedc.org/family-owned-sargento-expanding-to-satisfy-consumer-demand/",
   "topic": "processing"
+ },
+ {
+  "date": "2026-12-24",
+  "headline": "The five-year farm bill is law, signed Wednesday",
+  "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
+  "topic": "policy"
+ },
+ {
+  "date": "2026-12-24",
+  "headline": "A memo signed with the farm bill seeks to restore EQIP funding for 2027 to 2029",
+  "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
+  "topic": "policy"
+ },
+ {
+  "date": "2026-12-24",
+  "headline": "Barrels dropped 13 cents Wednesday to $1.43, cutting their premium over blocks to 10 cents",
+  "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+  "topic": "markets"
+ },
+ {
+  "date": "2026-12-24",
+  "headline": "Cheese stocks hit a November record of 1.44 billion pounds, up 6% from a year ago",
+  "url": "https://esmis.nal.usda.gov/sites/default/release-files/796205/cost1226.pdf",
+  "topic": "inventories"
+ },
+ {
+  "date": "2026-12-24",
+  "headline": "The survey cheddar price fell a fourth straight week, to $1.5774",
+  "url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
+  "topic": "milk check"
+ },
+ {
+  "date": "2026-12-24",
+  "headline": "Western milk is becoming burdensome, and some plants cannot take more cream",
+  "url": "https://www.ams.usda.gov/mnreports/ams_1102.pdf",
+  "topic": "supply"
+ },
+ {
+  "date": "2026-12-24",
+  "headline": "Using one Mycoplasma bovis positive semen lot raised a farm's odds of infection 6.3 times",
+  "url": "https://doi.org/10.1017/s0022029926102957",
+  "topic": "animal health"
  }
 ]
