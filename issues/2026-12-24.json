@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-24",
+  "intro": "The five-year farm bill became law on Wednesday, and a White House memo signed with it seeks to restore EQIP conservation money for 2027 to 2029. At the CME, barrels fell 13 cents while November cold storage showed cheese stocks at a record for the month.",
+  "items": [
+    {
+      "section": "Policy",
+      "headline": "The five-year farm bill is law, signed Wednesday",
+      "body": "The President signed the Farm, Food, and National Security Act of 2026 into law on December 23, the first five-year farm bill since 2018. The White House says it strengthens crop insurance, updates USDA farm ownership and operating loans, codifies year-round E15 and establishes mandatory price reporting for fertilizer.",
+      "why": "The White House says the law ends the cycle of short-term extensions that farm programs had been running on. The fertilizer provision adds a mandatory public price series for one of the larger crop input costs.",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/",
+      "source_name": "the White House"
+    },
+    {
+      "section": "Policy",
+      "headline": "A memo signed with the farm bill seeks to restore EQIP funding for 2027 to 2029",
+      "body": "A presidential memorandum dated December 23 directs USDA to work with OMB on legislation restoring Environmental Quality Incentives Program funding for fiscal years 2027 to 2029 to the levels in place just before the farm bill was enacted. It also directs EPA to set completion dates, no later than the end of the current term, for pending registration reviews of glyphosate, atrazine, paraquat and chlorpyrifos, and tells USDA to expand loans for advanced equipment and prioritize precision agriculture technology.",
+      "why": "The memo indicates the new law reduced EQIP money for those three years, and any restoration depends on Congress passing new legislation. EPA must set the pesticide review dates no later than the end of the current term, while the farm bill delayed deadlines for certain reviews to 2031.",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
+      "source_name": "the White House"
+    },
+    {
+      "section": "Markets",
+      "headline": "Barrels dropped 13 cents Wednesday to $1.43, cutting their premium over blocks to 10 cents",
+      "body": "CME barrels closed at $1.4300 on Wednesday after two unchanged sessions at $1.5600, and 40-pound blocks slipped 2 cents to $1.3300, a third straight loss. Butter gained 2.75 cents to $1.3000, nonfat dry milk rose 1.75 cents to $1.9300 and dry whey held at 95 cents.",
+      "why": "Blocks have lost 11 cents in the week's first three sessions while butter has gained 6.5 cents. The barrel premium over blocks narrowed from 21 cents on Tuesday to 10 cents on Wednesday.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Inventories",
+      "headline": "Cheese stocks hit a November record of 1.44 billion pounds, up 6% from a year ago",
+      "body": "NASS counted 1,441,990 thousand pounds of natural cheese in cold storage on November 30, down 1% from October and up 6% from a year earlier, the highest for the month in records back to 1917. Butter stocks were 213.3 million pounds, down 20% from October and up 1% from November 2025.",
+      "why": "Most of the gain is in cheese outside the American category, which reached 614.5 million pounds, up 11% and a record for the month, while American cheese was up 2% at 805.2 million pounds. Butter stocks drew down 53.7 million pounds in a month and are close to last year's level.",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796205/cost1226.pdf",
+      "source_name": "USDA NASS"
+    },
+    {
+      "section": "Milk check",
+      "headline": "The survey cheddar price fell a fourth straight week, to $1.5774",
+      "body": "USDA's mandatory price survey put 40-pound cheddar blocks at $1.5774 for the week ending December 19, down 1.7 cents. Butter averaged $1.2874, down 0.6 cent, nonfat dry milk $2.0034, down 1.9 cents, and dry whey 78.78 cents, up 1.5 cents.",
+      "why": "The survey cheddar average has fallen 11.8 cents since the week ending November 21, while dry whey gained 3.1 cents over the same five weeks. Butter sales in the survey reached 3.68 million pounds, the largest weekly volume of the five.",
+      "url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Supply",
+      "headline": "Western milk is becoming burdensome, and some plants cannot take more cream",
+      "body": "Dairy Market News says Western milk supplies are increasingly burdensome, with limited processing capacity and some loads moving long distances to find a plant. Cream is in excess across much of the region, some manufacturers are unable to accept more loads, and Western cream multiples fell to a range of 0.70 to 1.14.",
+      "why": "At the low end of the range, Western cream traded at $0.8589 per pound of butterfat. Dairy Market News also reports Idaho haulers are getting harder to find, a problem contacts expect to worsen with winter weather.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1102.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Using one Mycoplasma bovis positive semen lot raised a farm's odds of infection 6.3 times",
+      "body": "A Finnish study in the Journal of Dairy Research, published December 21, followed 329,577 cows, of which 2,006 were bred to a bull known to carry M. bovis and 269 with a known positive semen lot. Farms where at least one cow received semen from that lot had 6.3 times the odds of becoming M. bovis positive.",
+      "why": "The study points to commercial semen as a route for M. bovis into dairy farms. The authors call for better ways to ensure semen used in commercial insemination is free of the bacterium.",
+      "url": "https://doi.org/10.1017/s0022029926102957",
+      "source_name": "the Journal of Dairy Research"
+    }
+  ]
+}
