@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-25",
+  "intro": "The holiday week closed with butter and cheese moving in opposite directions by the same amount, while plants across the East and Central regions ran out of room for spot milk. Federal agencies used the last workdays before Christmas to site a screwworm fly facility in Arizona and push back a school meal comment deadline.",
+  "items": [
+    {
+      "section": "Markets",
+      "headline": "Butter gained 12.5 cents in the holiday week while blocks lost 12.5 cents",
+      "body": "Butter rose 6 cents Thursday to $1.36 a pound on 11 sales, up from $1.2350 at the close a week earlier. Blocks slipped 1.5 cents to $1.3150 on one sale, down from $1.44, while barrels ended at $1.42, powder at $1.92 and dry whey at 94 cents. The CME spot market is closed Friday for Christmas.",
+      "why": "Blocks drive the Class III price and butter drives the butterfat value, so the week moved cheese-heavy milk checks down and butterfat value up at the same time. Barrels finished the week 10.5 cents over blocks.",
+      "url": "https://brownfieldagnews.com/news/cash-dairy-markets-close-holiday-week-lower/",
+      "source_name": "Brownfield Ag News"
+    },
+    {
+      "section": "Supply",
+      "headline": "Eastern balancing plants are at capacity, and condensed skim is selling well below Class",
+      "body": "USDA's Eastern fluid report says holiday downtime is putting large volumes of milk and cream on the spot market, most balancing plants are at max capacity and cannot take more product, and condensed skim is very sloppy, with prices falling well below Class value in some cases. Northeast Class III condensed skim traded from 50 cents to $1.45 per pound of solids, and cream multiples dropped significantly.",
+      "why": "Milk sold below Class on the spot market lowers the returns cooperatives and handlers earn on surplus loads, and condensed skim that cannot move adds to the solids that must be dried into powder.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1101.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Supply",
+      "headline": "Central spot milk is trading as much as $6 under Class ahead of the holiday",
+      "body": "USDA's Central fluid report puts Class III spot milk at $6.00 under to $1.00 under Class, as unscheduled plant downtime adds to spot availability and balancing facilities are extremely active receiving milk and cream. Contacts expect Class I processors to ease production after the holiday weeks.",
+      "why": "A $6 discount on a spot load is a direct loss against the Federal Order minimum for whoever holds the surplus milk, and lower Class I runs after the holidays would keep more milk in manufacturing channels.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1100.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Processing",
+      "headline": "A large cheddar tender below CME block values is drawing limited buyers in the West",
+      "body": "USDA's Western cheese report says cheddar demand is limited and contacts report a large tender offering cheddar below CME block values with limited buyer interest. Most Western plants plan 24/7 production through the holidays, and mozzarella and Monterey Jack remain comparatively tight. The report cites a Foreign Agricultural Service forecast that US cheese output rises 1% in 2027 and accounts for 21% of global trade.",
+      "why": "Cheddar offered under the block price with few takers adds pressure on the CME block, which sets the Class III cheese value. The tight mozzarella market means plants making Italian styles are in a stronger position than cheddar makers.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1085.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Inventories",
+      "headline": "Butter in the selected storage centers is up 25% so far in December, to 31.3 million pounds",
+      "body": "Butter holdings in USDA's selected storage centers reached 31.334 million pounds on December 21, up 6.294 million pounds from December 1. Cheese holdings fell 1% over the same period, to 84.124 million pounds.",
+      "why": "More butter entering storage during the holiday weeks adds to inventory carried into 2027, which weighs on the CME butter price that sets butterfat value in the milk check.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1095.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Markets",
+      "headline": "Western butter traders expect the January switch to new-crop butter to tighten the spot market",
+      "body": "USDA's Western butter report says market participants are preparing for the January CME transition from old-crop to new-crop butter inventories, and some expect it could tighten spot availability and support prices. Several Western manufacturers report first-quarter contracts for 82% unsalted butter are fully committed to large export orders.",
+      "why": "USDA reports the old-crop to new-crop switch and full first-quarter export books as support for the CME butter price, which feeds the butterfat value and Class IV.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1091.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Animal health",
+      "headline": "USDA picks a Douglas, Arizona airport for a screwworm sterile fly dispersal facility",
+      "body": "USDA selected Bisbee-Douglas International Airport in Cochise County, Arizona, for a modular sterile insect dispersal facility expected to handle more than 50 million sterile flies a week at first, with completion expected in spring 2027. Until then, Arizona coverage continues from temporary dispersal operations in Hermosillo, Mexico.",
+      "why": "A US dispersal site moves sterile fly releases for Arizona and the Southwest off temporary operations in Mexico, the main tool for keeping screwworm out of US cattle herds.",
+      "url": "https://hpj.com/2026/12/23/usda-selects-arizona-airport-for-screwworm-dispersal-facility/",
+      "source_name": "High Plains Journal"
+    },
+    {
+      "section": "Policy",
+      "headline": "USDA gives the school meal sugar proposal 30 more days, to February 2",
+      "body": "USDA extended the comment period on its proposal to align child nutrition programs with the 2025-2030 Dietary Guidelines from January 4 to February 2. Starting July 1, 2028, the proposal would hold added sugars under 5% of calories at lunch and under 8% at breakfast, averaged over the school week, while keeping the existing product limits for flavored milk and yogurt.",
+      "why": "A weekly added sugar cap could limit how often schools offer flavored milk and yogurt, which affects school volumes for fluid milk and cultured product processors.",
+      "url": "https://www.agproud.com/articles/64624-weekly-digest-president-signs-the-farm-bill-usda-proposes-dairy-product-manufacturing-cost-survey-plans",
+      "source_name": "Progressive Dairy"
+    }
+  ]
+}
