@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-26",
+  "intro": "January's federal Class I price opens the year 86 cents lower, as protein products stay tight and cheddar and butterfat stay heavy. Overseas, British milk output is forecast to keep shrinking into late 2027 while European cheese buyers brace for higher January prices.",
+  "items": [
+    {
+      "section": "Milk price",
+      "headline": "January's base Class I price drops 86 cents to $20.25",
+      "body": "USDA set the January 2027 base Class I price at $20.25 per hundredweight, down $0.86 from December. The base skim milk price for Class I fell $0.61 to $16.32, matching the advanced Class IV skim factor, while the advanced Class III skim factor was $12.93 and the advanced butterfat factor $1.2868 a pound.",
+      "why": "The base Class I price plus each order's location differential sets the minimum handlers pay for fluid milk in January, so pool values fall most in orders with heavy Class I use. The Class IV side set the skim price, $3.39 above the Class III skim factor.",
+      "url": "https://www.ams.usda.gov/mnreports/dymadvancedprices.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Markets",
+      "headline": "Mozzarella stays tight while heavy cheddar inventories hold back output",
+      "body": "USDA's Central cheese report says cheddar makers are holding production steady because demand is moderate to light and inventories are heavy. Mozzarella producers report good demand and tight inventories with little improvement in availability, and export demand for mozzarella is good.",
+      "why": "Cheddar block prices feed the Class III formula, so heavy cheddar stocks weigh on Class III milk even as mozzarella makers sell into a tight market with good export demand.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1083.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Markets",
+      "headline": "Some Western whey suppliers have contracted their output through 2027",
+      "body": "USDA's Western dry whey report says several suppliers have secured contract coverage through 2027, while others have left part of their 2027 output uncontracted to keep spot sales open. Contacts say added Western drying capacity could come online in the first quarter, and the price range moved to 78 to 89 cents a pound with the top end higher.",
+      "why": "Dry whey sets the other solids value in the Class III price, so firm, contracted whey demand supports cheese plant returns into 2027. Contacts say added drying capacity would ease supply constraints while demand stays robust.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1046.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Processing",
+      "headline": "WPC 34 prices widened to $2.40 to $4.00 a pound, with some loads in the $5s",
+      "body": "USDA reports the whey protein concentrate 34% range widened, with a lower bottom and a considerable increase at the top, and prices in the $5s noted for loads with specific uses. Spot loads remain hard to find through the holidays, while WPC 80 demand is mixed as some European buyers hold off.",
+      "why": "The gap between protein-rich whey products and dry whey is drawing whey streams into concentrates, which shapes how much dry whey is made and what cheese plants earn from each pound of whey.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1053.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Supply",
+      "headline": "Western surplus milk is moving into powder dryers, and some plants are shifting toward protein concentrates",
+      "body": "USDA's Western nonfat dry milk report says heavier milk supplies are moving into Class IV channels, condensed skim is widely available, and most dryers are running full schedules. Some Mountain region makers say they are sold out of low and medium heat powder, and contacts expect some plants to move volume toward milk protein concentrates. The mostly price range fell to $1.95 to $1.99.",
+      "why": "Class IV drying is absorbing the West's year-end surplus, and a shift of skim toward milk protein concentrates would trim nonfat dry milk output, which feeds the Class IV skim price. The report also cites a strong U.S. dollar as a headwind for powder exports.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1048.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Global supply",
+      "headline": "Britain's milk output is forecast to fall 3% this season, to 12.64 billion litres",
+      "body": "AHDB forecasts Great Britain's 2026/27 milk production at 12,637 million litres, down 3.0% from 13,021 million last season, with deliveries from April to December 5 running 2.6% behind. It projects April to December 2027 output at 9,410 million litres, down a further 1.4%.",
+      "why": "AHDB ties the decline to herd cuts after poor forage, a milking herd 2.2% smaller at 1.59 million head, and farm input prices up 7.6% on the year. It also notes that dairy fat markets remain subdued while protein demand is strong.",
+      "url": "https://ahdb.org.uk/news/dairy-december-forecast-update-gb-milk-production-to-ease",
+      "source_name": "AHDB"
+    },
+    {
+      "section": "Trade",
+      "headline": "European cheese buyers expect higher prices in January as spot stocks run tight",
+      "body": "USDA's foreign cheese report says European spot inventories are tight, some buyers cannot find loads with near-term ship dates, and contacts expect cheese prices to rise in January. European milk output is picking up slightly but remains below last year.",
+      "why": "Contacts attribute the expected January increase to limited availability and strong demand, including from buyers outside Europe, which raises the price level competing cheese exporters sell against.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1092.pdf",
+      "source_name": "USDA Dairy Market News"
+    }
+  ]
+}
