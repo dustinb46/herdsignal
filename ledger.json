@@ -3142,5 +3142,47 @@
   "headline": "European cheese buyers expect higher prices in January as spot stocks run tight",
   "url": "https://www.ams.usda.gov/mnreports/ams_1092.pdf",
   "topic": "trade"
+ },
+ {
+  "date": "2026-12-27",
+  "headline": "November dairy cow slaughter rose 5% from last year, to 214,300 head",
+  "url": "https://esmis.nal.usda.gov/sites/default/release-files/796207/lstk1226.txt",
+  "topic": "supply"
+ },
+ {
+  "date": "2026-12-27",
+  "headline": "Congress sends a bill making xylazine a Schedule III drug to the President",
+  "url": "https://www.cortezmasto.senate.gov/news/press-releases/passed-cortez-mastos-combatting-illicit-xylazine-act/",
+  "topic": "policy"
+ },
+ {
+  "date": "2026-12-27",
+  "headline": "EU agencies rate further Shamonda virus spread as highly likely within 12 months",
+  "url": "https://doi.org/10.2903/j.efsa.2026.12476",
+  "topic": "animal health"
+ },
+ {
+  "date": "2026-12-27",
+  "headline": "Central and Eastern buttermilk powder plants are struggling to fill contracts",
+  "url": "https://www.ams.usda.gov/mnreports/ams_1044.pdf",
+  "topic": "processing"
+ },
+ {
+  "date": "2026-12-27",
+  "headline": "Ceftiofur for metritis raised a resistance gene in cow manure for at least two weeks",
+  "url": "https://doi.org/10.1128/spectrum.02300-26",
+  "topic": "animal health"
+ },
+ {
+  "date": "2026-12-27",
+  "headline": "Brazil's whole milk powder imports are up 23.85% this year, and US makers report strong South American demand",
+  "url": "https://www.ams.usda.gov/mnreports/ams_1040.pdf",
+  "topic": "trade"
+ },
+ {
+  "date": "2026-12-27",
+  "headline": "Casein made by precision fermentation kept native casein's main phosphorylation sites in lab tests",
+  "url": "https://doi.org/10.1186/s12896-026-01244-9",
+  "topic": "technology"
  }
 ]

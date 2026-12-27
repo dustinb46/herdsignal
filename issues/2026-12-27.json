@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-27",
+  "intro": "Dairy cow slaughter ran 5% above last year in November, while buttermilk powder in the Central and Eastern regions stayed too short to fill contracts. Congress sent a xylazine scheduling bill to the President, and EU agencies expect Shamonda virus to keep spreading through European cattle.",
+  "items": [
+    {
+      "section": "Supply",
+      "headline": "November dairy cow slaughter rose 5% from last year, to 214,300 head",
+      "body": "USDA's Livestock Slaughter report puts federally inspected dairy cow slaughter at 214,300 head in November, up from 204,100 a year earlier and down from 234,300 in October. January to November slaughter reached 2.47 million head, 3.2% above the same months of 2025. November 2026 had one more weekday than November 2025.",
+      "why": "Dairy cows made up 9.7% of federally inspected cattle slaughter in November, up from 9.1% a year earlier, while total cattle slaughter fell 1%. That leaves cull dairy cows a larger share of a shrinking beef supply.",
+      "url": "https://esmis.nal.usda.gov/sites/default/release-files/796207/lstk1226.txt",
+      "source_name": "USDA NASS"
+    },
+    {
+      "section": "Policy",
+      "headline": "Congress sends a bill making xylazine a Schedule III drug to the President",
+      "body": "The Combating Illicit Xylazine Act has passed Congress and heads to the President's desk, Senator Catherine Cortez Masto's office said on Monday, December 21. The bill lists xylazine, a veterinary tranquilizer also used to cut fentanyl, as a Schedule III controlled substance and keeps its legal use by veterinarians, farmers and ranchers, including for treating large animals.",
+      "why": "Once signed, the bill brings xylazine, a sedative used on large animals, under federal controlled substance law. Its carve-out keeps legal use open to veterinarians, farmers and ranchers.",
+      "url": "https://www.cortezmasto.senate.gov/news/press-releases/passed-cortez-mastos-combatting-illicit-xylazine-act/",
+      "source_name": "Senator Cortez Masto's office"
+    },
+    {
+      "section": "Animal health",
+      "headline": "EU agencies rate further Shamonda virus spread as highly likely within 12 months",
+      "body": "A joint EFSA and ECDC risk assessment published December 21 says Shamonda virus, first detected in Europe in 2026, is highly likely to reach unaffected EU areas within a year, spread by Culicoides midges. France had confirmed cattle outbreaks in 53 of its 96 metropolitan departments by October 15. On infected farms, the agencies judged that more than 10% of dairy cows suffer short-lived milk losses, with low mortality.",
+      "why": "The virus is not a listed disease under EU animal health law, so detections do not have to be reported to the European Commission. The agencies say the full reproductive cost of the 2026 season may not show until later in gestation or at birth.",
+      "url": "https://doi.org/10.2903/j.efsa.2026.12476",
+      "source_name": "the EFSA Journal"
+    },
+    {
+      "section": "Processing",
+      "headline": "Central and Eastern buttermilk powder plants are struggling to fill contracts",
+      "body": "USDA's Eastern and Central buttermilk powder report says inventories are tight in both regions and some contacts are struggling to fill contracted orders, leaving little to no product for the spot market. The bottom of the price range slipped, putting the range at $1.85 to $2.00 a pound, and most plants are favoring contracts over spot sales.",
+      "why": "Contracted volumes come first, so buyers without contract coverage have little buttermilk powder available in the Central and Eastern regions. Spot demand is described as steady to light.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1044.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Ceftiofur for metritis raised a resistance gene in cow manure for at least two weeks",
+      "body": "A randomized trial from the University of Minnesota and Texas Tech compared metritic cows given ceftiofur crystalline free acid with untreated metritic cows in the same herd. The fecal microbiome changed little, while 24 resistance genes were more abundant in treated cows at day 5 and 21 at day 14. The beta-lactamase gene cmy rose most, at log2 fold changes of 6.2 and 7.8.",
+      "why": "Metritis is a common condition in dairy herds, and because both groups had the disease, the trial ties the rise in cmy to ceftiofur exposure. Most of the cmy-carrying sequences were predicted to be plasmid-borne, though the authors say their data could not confirm where the genes sat.",
+      "url": "https://doi.org/10.1128/spectrum.02300-26",
+      "source_name": "Microbiology Spectrum"
+    },
+    {
+      "section": "Trade",
+      "headline": "Brazil's whole milk powder imports are up 23.85% this year, and US makers report strong South American demand",
+      "body": "USDA's South American overview, citing CLAL.it, puts Brazil's January to November whole milk powder imports at 150,700 metric tons, up 23.85% from 2025, while its skim powder imports slipped 1.81%. Some US manufacturers report strong demand from South American buyers this year, and drought has cut milk output in parts of Colombia.",
+      "why": "Brazil is buying more whole milk powder while heavy rain and humidity slow its milk production, which keeps South America an active outlet for US manufacturers. Crop planting delays in parts of the region could add pressure on local feed prices and margins.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1040.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Technology",
+      "headline": "Casein made by precision fermentation kept native casein's main phosphorylation sites in lab tests",
+      "body": "Macquarie University researchers, with a co-founder of fermentation company Change Foods among the authors, compared two recombinant alpha-s1 caseins with a bovine reference. The fermented proteins kept largely conserved canonical phosphorylation sites, picked up extra sites from the expression system, and produced varied peptide profiles in simulated digestion.",
+      "why": "Precision fermentation aims to make dairy proteins without livestock, and this industry-affiliated analysis found the fermented casein keeps key molecular features of the native protein. Its bioactivity findings came from computer prediction and were not tested.",
+      "url": "https://doi.org/10.1186/s12896-026-01244-9",
+      "source_name": "BMC Biotechnology"
+    }
+  ]
+}
