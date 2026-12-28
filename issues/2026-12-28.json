@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-28",
+  "intro": "Wisconsin cheesemakers say the high fat tests that component pricing rewards are now hurting aged cheese, while Iowa State puts beef calf sales at a fifth to a quarter of dairy farm income. Two new studies look at microbes shared between feed and drinking water, and at how close portable milk scanners are to routine farm use.",
+  "items": [
+    {
+      "section": "Processing",
+      "headline": "Wisconsin cheesemakers say rising milk fat is hurting aged cheddar",
+      "body": "Harvest Public Media reports that Wisconsin cheesemakers say high fat levels in milk are hurting cheddar and Monterey Jack, especially during aging. Nasonville Dairy spent roughly $2 million importing a separator from Europe to remove excess fat from raw milk and send it to a nearby butter plant. A UW-Madison Center for Dairy Research specialist says milk fat began rising about a decade ago, driven by breeding for fat and new feed supplements.",
+      "why": "Farmers are paid more for higher fat tests, while the report cites USDA data showing butter prices down close to 30% from a year ago as butter makers absorb the extra fat. A UW-Madison reproduction specialist says weak butter prices and demand for high-protein foods could push breeding toward protein, which is harder to select for and costly to feed for.",
+      "url": "https://wpr.org/news/cows-bigger-isnt-always-better-beef-dairy-industries",
+      "source_name": "WPR"
+    },
+    {
+      "section": "Farm economy",
+      "headline": "Iowa State puts beef-related income at 20% to 25% of dairy farm revenue",
+      "body": "An Iowa State Extension dairy field specialist says beef-cross calves that brought $100 to $200 a head a decade ago can now sell for $1,000 to $1,500 or more, depending on market conditions. Beef-related revenue is estimated at 20% to 25% of total dairy farm income, up from under 10% four years earlier.",
+      "why": "The release puts added calf revenue at the equivalent of $4 per hundredweight of milk for some operations, set against an all-milk price near $20 in 2026. That income rides on beef markets, which the release notes can change the price a calf brings.",
+      "url": "https://hpj.com/2026/12/26/beef-on-dairy-revenue/",
+      "source_name": "the High Plains Journal"
+    },
+    {
+      "section": "Animal health",
+      "headline": "Feed and drinking water on 18 dairies shared 29% of potentially pathogenic microbes",
+      "body": "A Journal of Dairy Research study used nanopore sequencing on feed and drinking water from 18 commercial dairy farms in northern Portugal. Feed and water shared 15% of detected species overall and 29% of potentially pathogenic taxa. Forage type shaped the feed microbiome, while farm size had no detectable effect.",
+      "why": "The authors describe feed and water as distinct but connected microbial habitats on the farm, which places drinking water alongside feed as a source of shared pathogens. Farms with high biosecurity had higher bacterial diversity in feed, with a Shannon index of 3.8 against 3.2.",
+      "url": "https://doi.org/10.1017/s0022029926103021",
+      "source_name": "the Journal of Dairy Research"
+    },
+    {
+      "section": "Technology",
+      "headline": "Portable near-infrared milk scanners test well in studies but are unproven for routine farm use",
+      "body": "A systematic review in the Journal of Dairy Research pooled 14 studies covering 2,905 raw milk samples analyzed with near-infrared instruments. Reported error ranged from 0.06 to 0.30 percentage points for fat and 0.08 to 0.33 for protein. Lactose results were inconsistent, and evidence for somatic cell count and milk urea nitrogen was insufficient.",
+      "why": "Handheld units are aimed at on-farm checks of fat, protein and added water, but the authors conclude that readiness for routine on-farm use has not been demonstrated and call for multi-farm, multi-instrument validation. Only two of the studies compared portable and benchtop instruments directly, and neither came out consistently ahead.",
+      "url": "https://doi.org/10.1017/s0022029926102982",
+      "source_name": "the Journal of Dairy Research"
+    }
+  ]
+}
