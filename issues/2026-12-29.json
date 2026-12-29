@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-29",
+  "intro": "The money keeps following protein: a private equity fund put $2.1 billion behind the largest whey protein isolate maker, and CoBank's dairy economist says skim is moving out of powder into higher-value uses. Margin forecasts for January stay strong on paper while Class III futures slipped again Monday, and a new study tests two H5 vaccines in calves and milking cows.",
+  "items": [
+    {
+      "section": "Processing",
+      "headline": "A $2.1 billion fund backs Actus Nutrition, which calls itself the largest whey protein isolate maker",
+      "body": "Butterfly closed a $2.1 billion single-asset continuation fund for Actus Nutrition, led by Ares Private Equity Secondaries funds with commitments from Canada Pension Plan Investment Board and Blue Owl. Actus revenue grew from just over $1 billion at Butterfly's 2023 acquisition to about $3 billion. Past projects include a domestic casein and caseinate platform, the purchase and repurposing of a Sparta, Wisconsin, plant from Foremost Farms, a Darigold partnership to expand milk protein production and secure whey supply, and the purchase of Erie Foods International.",
+      "why": "The new money is earmarked for more production capacity and entry into new high-margin ingredient markets as protein demand rises. That adds buying power for whey streams and milk protein at a company already tied to cooperative supply through its Darigold partnership.",
+      "url": "https://www.nutritioninsight.com/news/butterfly-actus-nutrition-continuation-fund-protein.html",
+      "source_name": "Nutrition Insight"
+    },
+    {
+      "section": "Markets",
+      "headline": "CoBank's dairy economist says skim is leaving powder for ultrafiltered milk",
+      "body": "CoBank lead dairy economist Corey Geiger told Brownfield that skim that would have gone into nonfat dry milk is being sent to products such as ultrafiltered milk, and that tight supplies have pushed prices up. He said production of 34% protein dry whey has also been converted to higher uses to meet consumer demand.",
+      "why": "Geiger said the protein side is being kept at home while the fat side grows: more cheese will be made and will need export homes, and the same holds for butterfat. That leaves cheese and butter prices more dependent on export demand.",
+      "url": "https://brownfieldagnews.com/news/geiger-reflects-on-protein-demand-impacts-to-dairy-processing/",
+      "source_name": "Brownfield"
+    },
+    {
+      "section": "Milk check",
+      "headline": "January's Dairy Margin Coverage margin is forecast at $10.39",
+      "body": "Progressive Dairy's January risk management calendar puts the January all-milk price forecast at $20.60 per hundredweight and feed costs at $10.21, for a DMC margin forecast of $10.39, as of December 24. The 2027 average DMC margin is forecast at $10.18, with January among the highest months of the year.",
+      "why": "The forecasts show milk falling and feed rising into January, narrowing the margin from both sides. Dairy Revenue Protection endorsements in January cover the first three quarters of 2027 and cannot be bought on days USDA releases Milk Production, Cold Storage or Dairy Products reports.",
+      "url": "https://www.agproud.com/articles/64630-dairy-risk-management-calendar-january-2027",
+      "source_name": "Progressive Dairy"
+    },
+    {
+      "section": "Markets",
+      "headline": "January Class III futures closed Monday at $15.66, down 18 cents",
+      "body": "January Class III milk futures settled at $15.66 on Monday, December 28, down 18 cents, as nearly all listed markets closed lower. March corn fell 8¼ cents to $4.37½ and January soybean meal lost $9.10 to $334.10.",
+      "why": "The same session took value off both sides of the margin: the January cheese milk contract and the two main purchased feeds all moved lower.",
+      "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-28-2026/",
+      "source_name": "Brownfield"
+    },
+    {
+      "section": "Animal health",
+      "headline": "An mRNA H5 vaccine put antibodies into the milk of every vaccinated cow at five and six weeks",
+      "body": "A study published December 26 in Vaccines tested an inactivated PR8-H5N8 vaccine and an mRNA H5 vaccine in 23 calves and 32 lactating Holstein and Jersey cows, with a prime dose and a booster at day 28. Neither vaccine caused systemic adverse effects or a drop in milk production, and no vaccine virus RNA was found in nasal swabs or milk. In cows, 100% of the mRNA group tested above the milk antibody cutoff at 35 and 42 days, while the inactivated vaccine groups showed only marginal, transient milk responses.",
+      "why": "Antibody titers waned by 60 to 90 days and no challenge test was run, so the study does not show protection against infection or shedding. The authors say a third dose or periodic boosters may be needed, and that the next step is testing whether the responses cut viral shedding and transmission.",
+      "url": "https://www.mdpi.com/2076-393X/15/1/23",
+      "source_name": "the journal Vaccines"
+    }
+  ]
+}
