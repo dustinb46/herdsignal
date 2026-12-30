@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-30",
+  "intro": "Blocks slipped under $1.30 on Tuesday while powder kept climbing, and September mailbox pay fell in every federal order area but one. Zisk's 2027 projections put herd size ahead of region in sorting profits, and a New York fluid plant that takes milk from 155 farms is in court over its sewer permit.",
+  "items": [
+    {
+      "section": "Markets",
+      "headline": "Blocks fell to $1.2950 Tuesday while powder gained for a second day",
+      "body": "CME 40-pound blocks closed Tuesday at $1.2950, down half a cent, after losing 1.5 cents Monday. Butter dropped 5 cents to $1.31 and dry whey lost a cent to 93 cents, while nonfat dry milk rose 2 cents to $1.97 after a 3 cent gain Monday. Barrels held at $1.40, 10.5 cents over blocks.",
+      "why": "Cheese and whey prices drive the Class III formula while butter and powder drive Class IV. Tuesday's losses in cheese, whey and butter weigh on both classes, and powder is the one product moving up, inside Class IV.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Milk check",
+      "headline": "September mailbox pay averaged $18.51, and only the Northwest went up",
+      "body": "Mailbox milk prices across federal order reporting areas averaged $18.51 per hundredweight in September, down $0.38 from August and $1.04 from September 2025. The Northwest States rose to $18.13 from $17.64, while every other area fell, including Wisconsin to $17.80, California to $17.82 and the Appalachian States to $20.94. Florida was highest at $22.96 and New Mexico lowest at $16.30; tests averaged 4.24% butterfat and 3.34% protein.",
+      "why": "Mailbox prices are net of all marketing costs and premiums, so they show what actually reached the farm. The $6.66 gap between the highest and lowest areas is a spread in net pay, which formula prices alone do not show.",
+      "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Farm economy",
+      "headline": "Zisk's 2027 projections show herds over 1,000 cows earning several times more per cow than small herds",
+      "body": "Zisk's 2027 report, based on about 3,900 herds, projects profit of $119 per cow for herds under 100 cows, $240 for 251 to 500 cows and $610 for 751 to 1,000 cows, rising to $880 for 1,001 to 2,500 cows and $922 above 5,000. By region, projected profit runs from $682 per cow in the Northeast to $1,020 in the Southeast.",
+      "why": "The $803 per cow gap between the smallest and largest herds is more than twice the $338 spread between the best and worst regions. On those numbers, herd size separates projected returns more than location does.",
+      "url": "https://www.agproud.com/articles/64599-size-beats-geography-when-it-comes-to-2027-dairy-profit-projections",
+      "source_name": "Progressive Dairy"
+    },
+    {
+      "section": "Processing",
+      "headline": "The owners of a New York fluid plant that takes milk from 155 farms sued to keep its sewer permit",
+      "body": "The owners of the Garelick Farms plant in East Greenbush, New York, asked a state court judge last week to keep their permit to use the town sewer system. The town paid more than $100,000 in state fines over violations at its wastewater plant that officials blamed on the dairy plant, and gave the company until February to produce a plan. The owners say a temporary pretreatment device installed this month worked and that the town denied their appeal anyway.",
+      "why": "The lawsuit says the plant takes raw milk from 155 dairy farmers in the region and it employs about 200 people, so losing sewer access would put that milk supply and those jobs in question. A connection to the county system would need a new line and an easement through the town.",
+      "url": "https://www.wamc.org/news/2026-12-29/east-greenbush-dairy-plant-garelick-farms-wastewater-lawsuit",
+      "source_name": "WAMC"
+    },
+    {
+      "section": "Organic",
+      "headline": "The new farm bill orders an organic all milk price survey within 180 days",
+      "body": "USDA Dairy Market News notes that the Farm, Food, and National Security Act of 2026 creates an Organic All Milk Price Survey within 180 days of enactment. It will be modeled on the NASS All Milk Prices survey and gather monthly data on what organic farmers are paid for organic milk and what organic dairy cows bring.",
+      "why": "The survey would add a monthly public series for organic milk and organic cow prices alongside the existing all milk price. That gives organic producers and buyers a federal benchmark to set against contract pay.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1054.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Demand",
+      "headline": "A gallon of whole milk averaged $3.98 in December, 39 cents under a year ago",
+      "body": "USDA's December retail survey put conventional whole milk at a simple average of $3.98 a gallon across selected cities, against $4.37 in December 2025. Reduced fat 2% averaged $3.95 a gallon, and organic whole milk $5.14 a half gallon. City averages ranged from $2.42 in Phoenix to $6.28 in Chicago.",
+      "why": "Retail whole milk has priced below every month of 2025 throughout 2026. The lower shelf price comes as packaged fluid milk shipments ran 1.9% below a year earlier in October, the latest federal order sales estimate.",
+      "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+      "source_name": "USDA Dairy Market News"
+    }
+  ]
+}
