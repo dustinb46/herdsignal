@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-31",
+  "intro": "December's federal order prices closed the year with Class III down 68 cents to $17.07 and Class IV $3.26 above it, and a new estimate puts the cost of higher make allowances at over $1 billion in pool value in a year. Survey butter and cheddar prices fell again, while powder gained on the CME and a Dutch cooperative trimmed its January pay.",
+  "items": [
+    {
+      "section": "Milk price",
+      "headline": "December Class III fell 68 cents to $17.07, and Class IV finished $3.26 higher at $20.33",
+      "body": "USDA announced December class prices on Wednesday: Class III at $17.07 per hundredweight, down $0.68 from November, and Class IV at $20.33, down $0.60. Class II rose $0.66 to $21.54, the butterfat price was $1.2866 a pound and the protein price $2.9710. For the full year, Class III averaged $16.13 against $18.01 in 2025, while Class IV averaged $19.06 against $17.38.",
+      "why": "Class III averaged $1.88 less in 2026 than in 2025 while Class IV averaged $1.68 more, and December ended with Class IV milk worth $3.26 a hundredweight more than cheese milk in federal order pools.",
+      "url": "https://www.ams.usda.gov/mnreports/dymclassprices.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Milk check",
+      "headline": "Higher make allowances took over $1 billion out of federal order pools in 12 months, an AFBF economist estimates",
+      "body": "An American Farm Bureau Federation estimate cited by Progressive Dairy puts the effect of the higher make allowances at about 86 to 92 cents per hundredweight off class prices. AFBF economist Danny Munch said that adds up to over $1 billion in lower pool value across all 11 orders over 12 months, including about $245 million in the Northeast, $214 million in the Upper Midwest, $201 million in California and $187 million in the Mideast. Southeast Milk's Travis Senn said the return to the higher-of Class I mover ran about 63 cents per hundredweight better than the average-of in the first three quarters of 2026.",
+      "why": "The make allowance change lowered class prices in every order, while the Class I mover change offset part of it only on fluid milk. Edge Dairy Farmer Cooperative's CEO said the reforms did not change the incentive to depool, and he now sees Class IV processors depooling because Class IV prices are substantially higher.",
+      "url": "https://www.agproud.com/articles/64541-industry-organizations-evaluate-impact-of-fmmo-changes-on-producer-milk-checks",
+      "source_name": "Progressive Dairy"
+    },
+    {
+      "section": "Milk check",
+      "headline": "Survey butter fell 5.2 cents to $1.2347, and survey cheddar slid to $1.5650",
+      "body": "USDA's National Dairy Products Sales Report for the week ending December 26 put the butter price at $1.2347 a pound, down 5.2 cents, on 2.4 million pounds of sales. Forty-pound cheddar blocks averaged $1.5650, down 1.4 cents, and nonfat dry milk fell 3.4 cents to $1.9690, while dry whey rose 1.5 cents to 80.49 cents.",
+      "why": "Federal order class prices are calculated from these survey prices. The cheddar series is down 8.4 cents since the week ending November 28 and survey whey is up 4.2 cents over the same weeks, so the two Class III inputs are moving in opposite directions.",
+      "url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Markets",
+      "headline": "Nonfat dry milk rose 8 cents in three sessions as butter recovered to $1.34",
+      "body": "CME nonfat dry milk closed Wednesday at $2.00, up 3 cents, after gains of 3 cents Monday and 2 cents Tuesday. Butter rose 3 cents to $1.34 after Tuesday's 5 cent loss, 40-pound blocks slipped half a cent to $1.29, and barrels held at $1.40 for a third day. Dry whey was unchanged at 93 cents.",
+      "why": "Butter and powder set Class IV and both closed higher Wednesday, while blocks, a Class III input, closed lower for the third session this week and sit 11 cents under barrels.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Food safety",
+      "headline": "FDA samples led a California cheesemaker to recall three soft-ripened cheeses sold nationwide",
+      "body": "Robert Giacomini Dairy, doing business as Point Reyes Farmstead Cheese Co., recalled its Brie, Truffle Brie and Quinta cheeses in 5 to 10 ounce packages on December 30 after two product samples collected by FDA tested positive for Listeria monocytogenes. The cheeses were distributed nationwide and shipped directly to consumers, with best-by dates running from December 12, 2026 through April 7, 2027.",
+      "why": "The recall was triggered by FDA's own product sampling, and the recall notice does not report any illnesses. It covers batches with best-by dates as late as April 2027, so product still in distribution is affected.",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+      "source_name": "FDA"
+    },
+    {
+      "section": "Global supply",
+      "headline": "FrieslandCampina lowers its January guaranteed price to €46.75 per 100 kilograms",
+      "body": "The Dutch cooperative said on December 28 that its guaranteed price decreases to €46.75 per 100 kilograms of milk for January 2027, with its integral milk price at €50.46. Its organic guaranteed price decreases to €66.50, with an organic integral price of €72.08.",
+      "why": "The guaranteed price is the cooperative's base pay to its member farmers, so the decrease carries lower European farmgate pay into the first month of 2027.",
+      "url": "https://www.frieslandcampina.com/news/integral-milk-price-frieslandcampina-january-2027/",
+      "source_name": "FrieslandCampina"
+    }
+  ]
+}
