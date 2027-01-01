@@ -1,0 +1,70 @@
+{
+  "date": "2027-01-01",
+  "intro": "November's all milk price jumped $2.20 to $22.20, lifting the Dairy Margin Coverage margin to its best level since February 2025, while replacement cow prices slipped in the fall quarter. Heading into January, holiday milk is trading far under Class in the Central region and futures point to the widest Class IV over Class III gap since the pandemic.",
+  "items": [
+    {
+      "section": "Milk price",
+      "headline": "November's all milk price rose $2.20 to $22.20, with every listed state higher",
+      "body": "USDA's Agricultural Prices report, released December 30, put the November US all milk price at $22.20 per hundredweight, up $2.20 from October and $2.60 from November 2025, with a 4.51% fat test. Every state in the table rose from October, with gains ranging from 80 cents in Idaho to $3.40 in South Dakota. Wisconsin and Kansas were lowest at $20.60, and Georgia highest at $27.10.",
+      "why": "The biggest October to November gains came in the Midwest and Plains states that had trailed in October: Wisconsin rose $2.80, Iowa $2.90 and Minnesota $2.80, narrowing their gap to California's $23.20.",
+      "url": "https://release.nass.usda.gov/reports/agpr1226.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Milk check",
+      "headline": "The November Dairy Margin Coverage margin reached $11.67, the highest since February 2025",
+      "body": "Progressive Dairy calculated the November margin at $11.67 per hundredweight, up $2.58 from October, as feed costs fell 38 cents to $10.53. Corn dropped 15 cents to $4.32 a bushel and soybean meal fell $35.49 to $339.97 a ton, while dairy alfalfa hay rose $3 to $248 a ton. December is forecast at an $11.92 margin, which would put the 2026 average at $9.85.",
+      "why": "The magazine notes the November margin is well above any level that triggers indemnity payments, so the program pays nothing for the month. A realized December forecast would make it two months in a row above $11.",
+      "url": "https://www.agproud.com/articles/64650-november-dmc-margin-healthiest-to-date-in-2026",
+      "source_name": "Progressive Dairy"
+    },
+    {
+      "section": "Markets",
+      "headline": "January futures put Class IV $4.52 above Class III, possibly the widest gap since the pandemic",
+      "body": "As of December 29, January Class III futures settled at $15.63 per hundredweight and Class IV at $20.15. Class IV has been the higher-of price for 11 consecutive months, and the December gap was $3.26. Progressive Dairy said a $4.52 January spread would potentially be the largest since the COVID-19 era.",
+      "why": "The magazine says the spread gives handlers an incentive to depool Class IV milk from some federal orders, which can lower the blend price producers receive in those orders. January class prices are announced February 3.",
+      "url": "https://www.agproud.com/articles/64648-december-class-iii-iv-milk-prices-bring-annual-average-down",
+      "source_name": "Progressive Dairy"
+    },
+    {
+      "section": "Supply",
+      "headline": "Central spot milk discounts widened to as much as $8 under Class III over the New Year week",
+      "body": "USDA's Dairy Market News said Central Class III spot milk loads ranged from $8.00 under Class to flat as of its December 30 report, with holiday plant downtime cutting spot demand. Cheese manufacturers were seeking help redistributing excess loads, and contacts called distribution challenging in the Upper Midwest, while southern balancing plants had more success.",
+      "why": "The discount is $2 deeper than the $6 under Class reported the week before Christmas, and it cuts the return on surplus loads sold into the spot market. Mozzarella supplies remain tight and barrel demand strong, so the surplus is landing on cheese plants that are still running steady schedules.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1083.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Herd economics",
+      "headline": "Replacement cows averaged $3,160 in October, down $100 from July",
+      "body": "NASS put the October US price for milk cows sold for herd replacement at $3,160 a head, down from $3,260 in July and up $50 from October 2025. Wisconsin fell to $3,240 from $3,420 in July, Oregon dropped $400 and Idaho $200, and Michigan was the highest state at $3,360.",
+      "why": "Replacement cow values fell $100 over the quarter while the milk price climbed into November, so the cost of buying replacements moved opposite to milk revenue.",
+      "url": "https://release.nass.usda.gov/reports/agpr1226.pdf",
+      "source_name": "USDA"
+    },
+    {
+      "section": "Global supply",
+      "headline": "Arla holds its January price and says skim milk powder rose more than 70% in 2026",
+      "body": "Arla, owned by about 11,200 farmers in seven Northern European countries, left its January base price unchanged. In Sweden, currency and settlement adjustments put the on-account price at 502.3 öre per kilo for conventional milk, 1.0 öre lower. The cooperative said milk production is rising in the US and New Zealand while EU intake has fallen, and that ample milk fat is pressuring butter prices.",
+      "why": "Arla describes global supply and demand as broadly balanced at year end, with limited skim powder supply supporting protein prices while ample milk fat weighs on butter.",
+      "url": "https://via.tt.se/pressmeddelande/4704390/oforandrat-mjolkpris-till-arlabonderna-i-januari",
+      "source_name": "Arla"
+    },
+    {
+      "section": "Markets",
+      "headline": "Blocks jumped 4.25 cents to $1.3325 on the last trading day of 2026",
+      "body": "CME 40-pound blocks rose 4.25 cents Thursday to $1.3325 after three straight losses, while barrels held at $1.4000. Nonfat dry milk stayed at $2.0000, butter at $1.3400 and dry whey at 93 cents. Markets were closed Friday for New Year's Day.",
+      "why": "The 4.25-cent gain was the only daily increase for either cheese contract this week, and blocks still finished the year 6.75 cents under barrels.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1603.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Policy",
+      "headline": "A veto blocks new landowner protections for farms in the path of federal transmission projects",
+      "body": "President Trump vetoed a bipartisan permitting bill whose manager's amendment would have barred power companies from coercive tactics with landowners, required logs of landowner communications and a code of conduct, and required public hearings at locations accessible to farmers and ranchers. The veto message cited added review under the National Historic Preservation Act. A possible override vote could come after the new Congress is sworn in Sunday.",
+      "why": "Without an override or a new bill, easement negotiations for federally permitted power lines crossing farmland proceed without the communication and hearing requirements the amendment would have added.",
+      "url": "https://brownfieldagnews.com/news/trump-vetoes-legislation-aimed-at-protecting-landowner-rights/",
+      "source_name": "Brownfield Ag News"
+    }
+  ]
+}
