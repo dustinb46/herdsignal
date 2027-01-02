@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-02",
+  "intro": "A winter storm, damaged plants and holiday closures left Northeast milk with nowhere to go this week, and the federal order there agreed to pool milk dumped on farms through January 2. Across the country, churns and dryers are running full while whey protein prices keep climbing.",
+  "items": [
+    {
+      "section": "Milk check",
+      "headline": "The Northeast order will pool milk dumped on farms from December 28 through January 2",
+      "body": "In a December 29 memo, the Northeast market administrator temporarily authorized pooling of milk dumped at farms or other non-plant locations for December 28, 2026, through January 2, 2027. The memo cites a winter storm, recent damage at multiple plants and scheduled holiday closures for disrupting pickup and delivery. Only handlers and producers pooled on the order from July through November 2026 qualify, and the milk must be picked up, measured and sampled at the farm.",
+      "why": "Milk that meets the conditions is included as pooled producer milk for the period, priced at the location where it was dumped. Handlers must notify the market administrator by the next business day and list each producer whose milk was dumped, and the dumps are subject to audit.",
+      "url": "https://www.fmmone.com/Misc_Docs/Holiday_2026_Temporary_Pooling%20of%20Dump%20Milk%20Authorization.pdf",
+      "source_name": "the Northeast Market Administrator"
+    },
+    {
+      "section": "Supply",
+      "headline": "Eastern haulers are backed up as much as a day and a half at plant receiving bays",
+      "body": "USDA's Dairy Market News said Eastern butter churns and dryers are operating at maximum capacity for the week of December 28, and some facilities are behind schedule taking in raw milk and cream. Contacts said haulers are backlogged up to a day and a half at receiving bays. Unplanned downtime at some cheese plants is adding milk to the spot market, and condensed skim is very heavy at $0.30 under to flat Class.",
+      "why": "Class IV plants are the outlet for the region's surplus, and with them full, loads wait at the bays while condensed skim sells at or below Class. Dairy Market News also reports Class I demand is light until schools return from break.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1101.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Supply",
+      "headline": "Winter weather is holding up milk movement in California and the Pacific Northwest",
+      "body": "Dairy Market News said winter weather is making it difficult to move milk in parts of California and to nearby states, and throughout the northern Pacific Northwest, where New Year plant downtime left plenty of milk with few transport options. Western cream multiples for all classes fell to 0.50 to 1.00 with few homes for spot loads. California output is steady to lighter and below some contacts' expectations, though still above last year.",
+      "why": "Contacts expect Class I, II and IV demand to pick up after the holiday and cream multiples to rise in the new year, which would ease the surplus now selling at low multiples.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1102.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Processing",
+      "headline": "WPC 34 rose to $2.50 to $4.50 a pound, and some makers are blending WPC 80 down to fill orders",
+      "body": "Whey protein concentrate 34% prices rose at both ends of the range in Dairy Market News' December 31 report, to $2.50 to $4.50 a pound, with the mostly series at $3.00 to $3.50. The largest increase came at the top of the range. Some manufacturers are blending WPC 80 down to 34% protein, though variations in fat and protein limit some blended product for infant formula use.",
+      "why": "Dairy Market News says the price gap between WPC 34 and WPC 80 keeps narrowing as WPC 34 moves higher, on strong demand and limited spot availability.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1053.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Processing",
+      "headline": "Western dryers are turning away condensed skim even at discounted prices",
+      "body": "Dairy Market News said downtime at other Western plants left plenty of condensed skim for drying, and some plant managers are unable to take more despite offers at discounted prices. Low and medium heat nonfat dry milk ranged $1.92 to $2.06 a pound, with the bottom of the range lower. High heat production remains limited, with prices at $2.10 to $2.20 and inventories tight.",
+      "why": "Some Western dryers have no room for more skim this week even at a discount, and the report says export interest in Western powder is light.",
+      "url": "https://www.ams.usda.gov/mnreports/ams_1048.pdf",
+      "source_name": "USDA Dairy Market News"
+    },
+    {
+      "section": "Herd management",
+      "headline": "Cows treated topically for digital dermatitis gave 5.33 kilograms a day more milk within a month",
+      "body": "A study published December 31 in the Journal of Research in Veterinary Medicine followed 51 Holstein cows diagnosed with digital dermatitis at routine hoof trimming on a commercial farm in Türkiye, using herd management system data. Milk yield rose from 35.46 kilograms a day before treatment to 40.79 kilograms 25 to 30 days after, and lying time rose from 539 to 603 minutes a day. Daily steps, which fell before treatment, had not returned to baseline within 30 days.",
+      "why": "The authors' partial budget put the herd-level benefit at $4,740.77 over 30 days. The design compared each cow with herself before and after treatment, without an untreated comparison group.",
+      "url": "https://doi.org/10.30782/jrvm.2015320",
+      "source_name": "the Journal of Research in Veterinary Medicine"
+    },
+    {
+      "section": "Technology",
+      "headline": "Thermal cameras did not separate unhealthy udders in a 49 cow rotary parlor pilot",
+      "body": "Researchers from the Universities of Bologna and Padua, publishing December 30 in Animals, tested facial expression, behavior and hindquarter thermography as non-invasive udder health indicators in 49 cows milked on a rotary parlor. Cows were classed unhealthy by intramammary infection, somatic cell count above 200,000 cells/mL or differential cell count above 65%. Thermographic measurements showed no significant differences, while unhealthy cows spent more time standing with their heads lowered at both observation times.",
+      "why": "The result is an early negative test of infrared thermography for udder health screening in a rotary parlor, while a simple behavior measure did separate the groups. The authors call the findings preliminary.",
+      "url": "https://doi.org/10.3390/ani0004777734",
+      "source_name": "Animals"
+    }
+  ]
+}
